@@ -1,0 +1,112 @@
+{
+ "id": "loot-tier-gacha",
+ "name": "掉落分级",
+ "enName": "Tiered Loot Table & Variable-Ratio Reward",
+ "layer": "L3",
+ "category": "随机",
+ "mda": [
+  "Sensation",
+  "Fantasy",
+  "Submission"
+ ],
+ "genreDNA": [
+  "ARPG",
+  "Looter-Shooter",
+  "MMO",
+  "Gacha"
+ ],
+ "problemSolved": "掉落按稀有度分级、各有一定概率，玩家为了稀有掉落反复去刷。",
+ "formalSpec": {
+  "verb": "SAMPLE_LOOT(TreasureClass) -> ROLL_RARITY -> ROLL_AFFIXES(k)",
+  "inputSignal": "击杀/开箱按嵌套掉落表(TreasureClass)逐层抽取品类、稀有度(白/蓝/黄/橙/暗金)与随机词条范围。",
+  "stateTransition": "KillBoss -> DropBeamAndChime -> IdentifyMystery -> [Upgrade? DopaminePeak : Salvage]",
+  "resourceFlow": "Machinations: CombatEffort -> StochasticLootTable -> GearPower↑ -> HarderContent"
+ },
+ "parameters": [
+  {
+   "key": "legendaryDropRate",
+   "label": "核心高光掉落间隔",
+   "range": {
+    "text": "每 15–30 分钟 1 次高光视觉反馈",
+    "status": "pending"
+   },
+   "reference": {
+    "text": "Diablo III Loot 2.0 大幅抬升掉率频率，把深度移向词条构筑",
+    "status": "pending",
+    "correction": ""
+   }
+  },
+  {
+   "key": "smartLootBias",
+   "label": "智能职业偏向权重",
+   "range": {
+    "text": "80%–85% 契合当前职业",
+    "status": "pending"
+   },
+   "reference": {
+    "text": "防止连出 10 件别职业废装引发弃坑",
+    "status": "pending",
+    "correction": ""
+   }
+  }
+ ],
+ "synergies": [
+  "soft-pity-curve",
+  "deterministic-crafting-converter",
+  "socket-combinatorics",
+  "seasonal-ladder-reset"
+ ],
+ "conflicts": [
+  "free-market-auction",
+  "permadeath-run"
+ ],
+ "degenerateTrap": "掉率过低触发非酋枯竭（圣歌惨案）；掉率过高且无词条筛选器则引发“垃圾鉴定疲劳症”。",
+ "counterPatch": "必须绑定「保底/定点合成安全网 + 智能过滤拾取器 + 词条转化构筑价值（而非纯加 1% 攻击）」。",
+ "killCriteria": "玩家连续 60 分钟刷图无任何有感知进度提升的比例必须 < 5%。",
+ "lineage": [
+  {
+   "year": {
+    "value": 1996,
+    "status": "pending"
+   },
+   "game": "Diablo / Diablo II",
+   "mutation": {
+    "text": "TreasureClassEx 嵌套掉落表+彩光音效定义全球刷宝心理学",
+    "status": "pending"
+   }
+  },
+  {
+   "year": {
+    "value": 2014,
+    "status": "pending"
+   },
+   "game": "Diablo III: Reaper of Souls",
+   "mutation": {
+    "text": "Smart Loot 2.0 拯救口碑，确立现代刷宝掉率体感标准",
+    "status": "pending"
+   }
+  }
+ ],
+ "primarySources": [
+  "Diablo II Original Data File: TreasureClassEx.txt & ItemRatio.txt",
+  "GDC 2015 Travis Day《Loot 2.0: Smart Drops & Reward Pacing》"
+ ],
+ "review": "ai-draft",
+ "layerName": "信息与不确定性",
+ "sources": [
+  {
+   "text": "Diablo II Original Data File: TreasureClassEx.txt & ItemRatio.txt",
+   "status": "pending",
+   "correction": "",
+   "evidence": ""
+  },
+  {
+   "text": "GDC 2015 Travis Day《Loot 2.0: Smart Drops & Reward Pacing》",
+   "status": "pending",
+   "correction": "",
+   "evidence": ""
+  }
+ ],
+ "codeStub": "export function rollLootRarity(r = Math.random()): 'COMMON' | 'RARE' | 'EPIC' | 'LEGENDARY' {\n  if (r < 0.03) return 'LEGENDARY';\n  if (r < 0.16) return 'EPIC';\n  if (r < 0.48) return 'RARE';\n  return 'COMMON';\n}",
+ "markdown": "mechanics/loot-tier-gacha.md"
+}

@@ -1,0 +1,110 @@
+{
+ "id": "oxygen-depth-tether",
+ "name": "氧气与深度",
+ "enName": "Oxygen / Fuel Depth Tether Tension",
+ "layer": "L4",
+ "category": "节奏控制",
+ "mda": [
+  "Discovery",
+  "Sensation",
+  "Challenge"
+ ],
+ "genreDNA": [
+  "Survival",
+  "Exploration",
+  "Roguelike",
+  "Horror"
+ ],
+ "problemSolved": "用一个只减不增的计时器，把“再往深处探一点拿宝藏”和“马上回头保命”绑在一起。",
+ "formalSpec": {
+  "verb": "DIVE_DEEP(depth) => DRAIN_RATE(depth)↑; MUST_RETURN_BEFORE(O2 == 0)",
+  "inputSignal": "离开安全锚点（水面/潜艇/营火）后持续消耗氧气或火把；越深收益越丰厚且返航所需预留时间越长。",
+  "stateTransition": "SafeAnchor -> PushDeeper(Greed) -> HalfTankWarning -> EmergencyAscent -> BreathRelief",
+  "resourceFlow": "Machinations: DistanceFromHome -> AsymmetricDrain -> PushYourLuck Tension"
+ },
+ "parameters": [
+  {
+   "key": "depthPressureCurve",
+   "label": "深度消耗加速曲线",
+   "range": {
+    "text": "浅层 1x / 100m 1.5x / 200m+ 2.5x",
+    "status": "pending"
+   },
+   "reference": {
+    "text": "Subnautica 随水深增大耗氧倍增，倒逼升级载具与氧气瓶",
+    "status": "pending",
+    "correction": ""
+   }
+  },
+  {
+   "key": "audioHeartbeat",
+   "label": "30秒警报听觉锚点",
+   "range": {
+    "text": "语音提示 \"30 Seconds\" + 低沉窒息滤镜",
+    "status": "pending"
+   },
+   "reference": {
+    "text": "把剩余资源转化为强烈生理紧张体验",
+    "status": "pending",
+    "correction": ""
+   }
+  }
+ ],
+ "synergies": [
+  "extraction-wipe",
+  "deterministic-crafting-converter",
+  "ability-gate-metroidvania"
+ ],
+ "conflicts": [
+  "passive-regen"
+ ],
+ "degenerateTrap": "如果往返安全点毫无变化且耗时 5 分钟，就会沦为极其折磨人的“往返跑腿模拟器”。",
+ "counterPatch": "让装备升级不断前移你的“移动安全锚点”（如《深海迷航》先做海蛾号、再造独眼巨人号移动基地），拓展探索半径。",
+ "killCriteria": "玩家在氧气剩余 < 15% 时惊险脱险的“擦边球体验”每小时至少出现 2 次。",
+ "lineage": [
+  {
+   "year": {
+    "value": 2018,
+    "status": "pending"
+   },
+   "game": "Subnautica 深海迷航",
+   "mutation": {
+    "text": "把氧气、水深和载具耐压深度做成不带战斗的恐怖探索",
+    "status": "pending"
+   }
+  },
+  {
+   "year": {
+    "value": 2023,
+    "status": "pending"
+   },
+   "game": "Dave the Diver 潜水员戴夫",
+   "mutation": {
+    "text": "用“氧气即血条 + 负重减速”打造轻松上头的深海捕鱼撤离环",
+    "status": "pending"
+   }
+  }
+ ],
+ "primarySources": [
+  "Unknown Worlds Subnautica Depth Efficiency & Crush-Depth Progression Curves",
+  "GDC 2019 Jonas Boetel on Environmental Tension Without Combat"
+ ],
+ "review": "ai-draft",
+ "layerName": "空间与节奏",
+ "sources": [
+  {
+   "text": "Unknown Worlds Subnautica Depth Efficiency & Crush-Depth Progression Curves",
+   "status": "pending",
+   "correction": "",
+   "evidence": ""
+  },
+  {
+   "text": "GDC 2019 Jonas Boetel on Environmental Tension Without Combat",
+   "status": "pending",
+   "correction": "",
+   "evidence": ""
+  }
+ ],
+ "codeStub": "export function oxygenDrainPerSec(depthMeters: number): number {\n  return depthMeters > 200 ? 3.0 : depthMeters > 100 ? 1.8 : 1.0;\n}",
+ "markdown": "mechanics/oxygen-depth-tether.md"
+}

@@ -1,0 +1,109 @@
+{
+ "id": "interest-compound-economy",
+ "name": "利息与连胜",
+ "enName": "Interest Compounding & Streak Economy",
+ "layer": "L2",
+ "category": "局内经济",
+ "mda": [
+  "Challenge",
+  "Discovery"
+ ],
+ "genreDNA": [
+  "Auto-Battler",
+  "Strategy",
+  "Roguelike",
+  "4X"
+ ],
+ "problemSolved": "存钱有利息，花钱能保血量，玩家每回合都要在两者之间选。",
+ "formalSpec": {
+  "verb": "ROUND_INCOME = Base + min(Cap, floor(Gold * 0.1)) + StreakBonus(Win | Loss)",
+  "inputSignal": "每存 10 金币每回合额外生息 1 金币(上限 5)；连胜与连败均给递增补贴，断连收益暴跌。",
+  "stateTransition": "HoldGold(Greed) vs RollDown(Tempo) -> HP_vs_Economy Tradeoff",
+  "resourceFlow": "Machinations: Pool(Gold) -> PositiveFeedback(10% Interest) <-> Drain(HP Loss Risk)"
+ },
+ "parameters": [
+  {
+   "key": "interestRate",
+   "label": "每回合利率与封顶",
+   "range": {
+    "text": "10% 利率 / 50 金封顶 (+5/回合)",
+    "status": "pending"
+   },
+   "reference": {
+    "text": "Auto Chess / TFT 黄金参数：防无限复利崩坏",
+    "status": "pending",
+    "correction": ""
+   }
+  },
+  {
+   "key": "lossStreakSubsidy",
+   "label": "连败经济补贴",
+   "range": {
+    "text": "2–3连 +1g / 4连 +2g / 5+连 +3g",
+    "status": "pending"
+   },
+   "reference": {
+    "text": "把劣势转化成可控“空城卖血”追赶通道",
+    "status": "pending",
+    "correction": ""
+   }
+  }
+ ],
+ "synergies": [
+  "shared-pool-draft",
+  "rubber-banding-comeback",
+  "turn-based-phase-split"
+ ],
+ "conflicts": [
+  "free-market-auction"
+ ],
+ "degenerateTrap": "如果前期掉血太少，全员都会无脑“空城卖血存 50 块”，前 10 分钟彻底失去对抗意义。",
+ "counterPatch": "随阶段提高玩家战败扣血基数 + 连胜同时保留血量容错与免费刷新收益。",
+ "killCriteria": "高段位吃鸡阵容中，早期走连胜压制与早期走连败理财的占比稳定在 45%–55% 动态平衡。",
+ "lineage": [
+  {
+   "year": {
+    "value": 2019,
+    "status": "pending"
+   },
+   "game": "Dota Auto Chess 刀塔自走棋",
+   "mutation": {
+    "text": "把麻将共享池与 50 块 10% 利息模型结合，诞生自走棋品类",
+    "status": "pending"
+   }
+  },
+  {
+   "year": {
+    "value": 2019,
+    "status": "pending"
+   },
+   "game": "Teamfight Tactics 云顶之弈",
+   "mutation": {
+    "text": "精细化连胜连败阶梯与阶段伤害公式",
+    "status": "pending"
+   }
+  }
+ ],
+ "primarySources": [
+  "Riot Games TFT Economy & Player Damage Scaling Patch Tables",
+  "Joris Dormans《Machinations》Positive Feedback Loop Capping Theory"
+ ],
+ "review": "ai-draft",
+ "layerName": "资源与成长经济",
+ "sources": [
+  {
+   "text": "Riot Games TFT Economy & Player Damage Scaling Patch Tables",
+   "status": "pending",
+   "correction": "",
+   "evidence": ""
+  },
+  {
+   "text": "Joris Dormans《Machinations》Positive Feedback Loop Capping Theory",
+   "status": "pending",
+   "correction": "",
+   "evidence": ""
+  }
+ ],
+ "codeStub": "export function calcRoundIncome(gold: number, streak: number): number {\n  const interest = Math.min(5, Math.floor(gold / 10));\n  const streakBonus = streak >= 5 ? 3 : streak >= 4 ? 2 : streak >= 2 ? 1 : 0;\n  return 5 + interest + streakBonus;\n}",
+ "markdown": "mechanics/interest-compound-economy.md"
+}

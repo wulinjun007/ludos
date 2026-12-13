@@ -1,0 +1,81 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ludos.invalid/api/v1/mechanic.schema.json",
+  "title": "LUDOS mechanic (v0.1)",
+  "type": "object",
+  "required": ["id", "name", "enName", "layer", "category", "problemSolved", "review"],
+  "properties": {
+    "id": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+    "name": { "type": "string" },
+    "enName": { "type": "string" },
+    "layer": { "enum": ["L0", "L1", "L2", "L3", "L4", "L5"] },
+    "layerName": { "type": "string" },
+    "category": { "type": "string" },
+    "mda": { "type": "array", "items": { "type": "string" } },
+    "genreDNA": { "type": "array", "items": { "type": "string" } },
+    "problemSolved": { "type": "string" },
+    "review": {
+      "const": "ai-draft",
+      "description": "v0.1 only has AI-drafted entries; no human review has happened."
+    },
+    "formalSpec": { "type": "object" },
+    "parameters": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["key", "label", "range", "reference"],
+        "properties": {
+          "key": { "type": "string" },
+          "label": { "type": "string" },
+          "range": { "$ref": "#/$defs/claim" },
+          "reference": { "$ref": "#/$defs/claim" }
+        }
+      }
+    },
+    "synergies": { "type": "array", "items": { "type": "string" } },
+    "conflicts": { "type": "array", "items": { "type": "string" } },
+    "lineage": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["year", "game", "mutation"],
+        "properties": {
+          "year": { "$ref": "#/$defs/claim" },
+          "game": { "type": "string" },
+          "mutation": { "$ref": "#/$defs/claim" }
+        }
+      }
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["text", "status"],
+        "properties": {
+          "text": { "type": "string" },
+          "status": { "$ref": "#/$defs/status" },
+          "correction": { "type": "string" },
+          "evidence": { "type": "string" }
+        }
+      }
+    },
+    "degenerateTrap": { "type": "string" },
+    "counterPatch": { "type": "string" },
+    "killCriteria": { "type": "string", "description": "AI-drafted hypothesis. Numeric thresholds have no empirical basis." },
+    "codeStub": { "type": "string", "description": "Illustrative pseudo-code. Never executed or tested." },
+    "markdown": { "type": "string" }
+  },
+  "$defs": {
+    "status": { "enum": ["confirmed", "corrected", "partial", "wrong", "not-found", "unverifiable", "pending"] },
+    "claim": {
+      "type": "object",
+      "required": ["status"],
+      "properties": {
+        "status": { "$ref": "#/$defs/status" },
+        "text": { "type": "string" },
+        "value": { "type": "number" },
+        "correction": { "type": "string" }
+      }
+    }
+  }
+}

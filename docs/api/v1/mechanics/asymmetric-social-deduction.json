@@ -1,0 +1,109 @@
+{
+ "id": "asymmetric-social-deduction",
+ "name": "隐藏身份推理",
+ "enName": "Asymmetric Hidden-Role Social Deduction",
+ "layer": "L3",
+ "category": "信息",
+ "mda": [
+  "Fellowship",
+  "Narrative",
+  "Challenge"
+ ],
+ "genreDNA": [
+  "Social-Deduction",
+  "Party",
+  "Asymmetric-PvP"
+ ],
+ "problemSolved": "少数人知道身份，多数人靠观察、对质和投票来找出他们。",
+ "formalSpec": {
+  "verb": "INFORMED_MINORITY(Impostors) vs UNINFORMED_MAJORITY(Crew)",
+  "inputSignal": "少数派掌握完整身份信息并拥有破坏/暗杀能力；多数派靠物理任务进度、空间目击证词与定时公投会议推理抓鬼。",
+  "stateTransition": "RoamAndTasks(SpatialAlibi) -> BodyFound -> EmergencyDebate -> MajorityVote -> Eject",
+  "resourceFlow": "Machinations: InformationAsymmetry -> SocialSignal/Deception -> GroupTrustDynamics"
+ },
+ "parameters": [
+  {
+   "key": "impostorRatio",
+   "label": "少数派黄金占比",
+   "range": {
+    "text": "18% – 25% (如 10 人局 2 狼)",
+    "status": "pending"
+   },
+   "reference": {
+    "text": "人数比过高 1 轮速杀，过低狼人无任何操作空间",
+    "status": "pending",
+    "correction": ""
+   }
+  },
+  {
+   "key": "alibiMechanics",
+   "label": "物理证据锚点",
+   "range": {
+    "text": "监控/心率/任务条/通风管",
+    "status": "pending"
+   },
+   "reference": {
+    "text": "让发言有客观空间时间轴可盘，而非纯口水战",
+    "status": "pending",
+    "correction": ""
+   }
+  }
+ ],
+ "synergies": [
+  "fog-of-war-vision",
+  "cognitive-rule-escalation",
+  "objective-zone-control"
+ ],
+ "conflicts": [
+  "meta-progression-unlock"
+ ],
+ "degenerateTrap": "野人房极易出现“开局乱票、暴躁互喷、早死玩家挂机无聊、场外语音作弊”等社交生态溃败。",
+ "counterPatch": "给已死亡玩家留幽灵任务保留参与感 + 缩短单局至 6–10 分钟 + 引入第三方中立阵营(Goose Goose Duck 呆呆鸟)打破固定套路。",
+ "killCriteria": "好人阵营与隐藏阵营的长期胜率维持在 46%–54%，且平均每局会议有效信息引用 ≥ 3 次。",
+ "lineage": [
+  {
+   "year": {
+    "value": 1986,
+    "status": "pending"
+   },
+   "game": "Mafia / Werewolf 狼人杀",
+   "mutation": {
+    "text": "Dmitry Davidoff 莫斯科大学心理学实验诞生隐藏身份博弈范式",
+    "status": "pending"
+   }
+  },
+  {
+   "year": {
+    "value": 2018,
+    "status": "pending"
+   },
+   "game": "Among Us",
+   "mutation": {
+    "text": "加入 2D 空间实时跑图、监控与物理任务，引爆全球破圈现象",
+    "status": "pending"
+   }
+  }
+ ],
+ "primarySources": [
+  "InnerSloth Among Us Role Ratio & Emergency Sabotage Design Breakdown",
+  "Game Theory Analysis of Mafia: Informed Minority vs Uninformed Majority (Braverman et al. 2008)"
+ ],
+ "review": "ai-draft",
+ "layerName": "信息与不确定性",
+ "sources": [
+  {
+   "text": "InnerSloth Among Us Role Ratio & Emergency Sabotage Design Breakdown",
+   "status": "pending",
+   "correction": "",
+   "evidence": ""
+  },
+  {
+   "text": "Game Theory Analysis of Mafia: Informed Minority vs Uninformed Majority (Braverman et al. 2008)",
+   "status": "pending",
+   "correction": "",
+   "evidence": ""
+  }
+ ],
+ "codeStub": "export function checkVictory(aliveCrew: number, aliveImpostors: number, tasksPct: number) {\n  if (aliveImpostors === 0 || tasksPct >= 1) return 'CREW_WIN';\n  if (aliveImpostors >= aliveCrew) return 'IMPOSTOR_WIN';\n  return 'ONGOING';\n}",
+ "markdown": "mechanics/asymmetric-social-deduction.md"
+}

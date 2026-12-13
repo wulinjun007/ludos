@@ -1,0 +1,121 @@
+{
+ "id": "coyote-input-buffer",
+ "name": "土狼时间与输入缓冲",
+ "enName": "Coyote Time, Input Buffering & Corner Correction",
+ "layer": "L0",
+ "category": "手感宽容",
+ "mda": [
+  "Sensation",
+  "Challenge"
+ ],
+ "genreDNA": [
+  "Platformer",
+  "Action",
+  "Metroidvania",
+  "Fighting"
+ ],
+ "problemSolved": "刚离开平台的一瞬间还能跳，落地前按的跳跃也会生效，手感比物理判定更宽容。",
+ "formalSpec": {
+  "verb": "FORGIVE_TIMING(coyote_ms, buffer_ms, nudge_px)",
+  "inputSignal": "离地后短时允许起跳(Coyote)；落地前短时预存跳跃/攻击指令(Buffer)；头顶擦边自动微推(Corner Nudging)。",
+  "stateTransition": "Airborne(t < coyoteMs) + Jump -> ValidJump; PreLand(t < bufferMs) + Jump -> AutoJumpOnTouch",
+  "resourceFlow": "Machinations: HumanLatencyNoise -> BufferFilter -> PerceivedResponsiveness(+100%)"
+ },
+ "parameters": [
+  {
+   "key": "coyoteTimeMs",
+   "label": "土狼时间",
+   "range": {
+    "text": "80 – 150ms (5–9f)",
+    "status": "pending"
+   },
+   "reference": {
+    "text": "Celeste: 100ms (6f) | Hollow Knight: ~120ms",
+    "status": "pending",
+    "correction": ""
+   }
+  },
+  {
+   "key": "jumpBufferMs",
+   "label": "预输入缓冲窗",
+   "range": {
+    "text": "80 – 150ms (5–9f)",
+    "status": "pending"
+   },
+   "reference": {
+    "text": "Celeste: 83ms (5f) | Super Mario Odyssey: 133ms",
+    "status": "pending",
+    "correction": ""
+   }
+  },
+  {
+   "key": "cornerNudgePx",
+   "label": "擦边自动修正像素",
+   "range": {
+    "text": "3 – 6px",
+    "status": "pending"
+   },
+   "reference": {
+    "text": "Celeste 上冲撞天花板边缘自动横移 4px 滑过",
+    "status": "pending",
+    "correction": ""
+   }
+  }
+ ],
+ "synergies": [
+  "parry-deflection",
+  "iframes-dodge-roll",
+  "momentum-portal-conservation",
+  "hitstop-cancel-chain"
+ ],
+ "conflicts": [],
+ "degenerateTrap": "缓冲窗超过 250ms 会导致“幽灵输入”(玩家已改变主意却仍触发旧指令)；土狼时间超过 200ms 会被肉眼察觉像“踩空气”。",
+ "counterPatch": "严格将两项宽容窗控制在 80–150ms（人类隐式感知阈值以内），并在受击/死亡状态瞬间清零缓冲。",
+ "killCriteria": "平台跳跃首关 100 次边缘起跳中，因「晚按 1–4 帧掉坑」导致的非预期死亡需降低 80% 以上。",
+ "lineage": [
+  {
+   "year": {
+    "value": 1994,
+    "status": "pending"
+   },
+   "game": "Donkey Kong Country",
+   "mutation": {
+    "text": "早期主机平台利用离地宽容帧实现丝滑边沿起跳",
+    "status": "pending"
+   }
+  },
+  {
+   "year": {
+    "value": 2018,
+    "status": "pending"
+   },
+   "game": "Celeste",
+   "mutation": {
+    "text": "把 7 项隐藏的手感辅助参数写进游戏自带的说明文件里公开，后来被广泛引用",
+    "status": "pending"
+   }
+  }
+ ],
+ "primarySources": [
+  "Maddy Thorson (Celeste) Official Twitter Thread & Source Code (Player.cs: jumpGraceTimer = 0.1f)",
+  "GDC 2016 Kyle Pittman《Math for Game Programmers: Building a Better Jump》"
+ ],
+ "review": "ai-draft",
+ "layerName": "核心动词与手感",
+ "sources": [
+  {
+   "text": "Maddy Thorson (Celeste) Official Twitter Thread & Source Code (Player.cs: jumpGraceTimer = 0.1f)",
+   "status": "pending",
+   "correction": "",
+   "evidence": ""
+  },
+  {
+   "text": "GDC 2016 Kyle Pittman《Math for Game Programmers: Building a Better Jump》",
+   "status": "pending",
+   "correction": "",
+   "evidence": ""
+  }
+ ],
+ "codeStub": "// Celeste-inspired Jump Grace + Input Buffer\nif (onGround) coyoteTimer = 0.10; else coyoteTimer -= dt;\nif (jumpPressed) bufferTimer = 0.10; else bufferTimer -= dt;\nif (coyoteTimer > 0 && bufferTimer > 0) { executeJump(); coyoteTimer = 0; bufferTimer = 0; }",
+ "markdown": "mechanics/coyote-input-buffer.md"
+}

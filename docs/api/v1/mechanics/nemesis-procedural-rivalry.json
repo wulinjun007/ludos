@@ -1,0 +1,95 @@
+{
+ "id": "nemesis-procedural-rivalry",
+ "name": "宿敌系统",
+ "enName": "Nemesis Procedural Rivalry & Memory Graph",
+ "layer": "L5",
+ "category": "个人叙事",
+ "mda": [
+  "Narrative",
+  "Discovery",
+  "Fantasy"
+ ],
+ "genreDNA": [
+  "Open-World",
+  "Action",
+  "Roguelike",
+  "Strategy"
+ ],
+ "problemSolved": "打败过你的敌人会被记住，他可能升职、变强，下次再回来找你。",
+ "formalSpec": {
+  "verb": "ON_ENEMY_KILLS_PLAYER(orc) => PROMOTE(orc) + MUTATE_TRAITS(resist_last_tactic) + RECORD_HISTORY",
+  "inputSignal": "小兵击杀玩家后晋升为有名有姓的队长并进化出针对你常用打法的抗性；你用火烧死他后，他可能毁容复活并畏火或免疫火，记住全部历史恩怨。",
+  "stateTransition": "RandomGrunt -> KillsPlayer -> PromotedCaptain -> PersonalGrudge -> Betrayal/Return",
+  "resourceFlow": "Machinations: CombatEventMemory -> ProceduralHierarchyMutation -> UniquePlayerStory"
+ },
+ "parameters": [
+  {
+   "key": "traitMemorySlots",
+   "label": "宿敌记忆槽与弱点平衡",
+   "range": {
+    "text": "每增长 1 项抗性必伴随可利用的恐惧/弱点",
+    "status": "pending"
+   },
+   "reference": {
+    "text": "防止后期进化出全免疫无敌怪卡死流程",
+    "status": "pending",
+    "correction": ""
+   }
+  }
+ ],
+ "synergies": [
+  "sandbox-emergent-affordance",
+  "chemistry-state-engine",
+  "meta-progression-unlock"
+ ],
+ "conflicts": [],
+ "degenerateTrap": "法律壁垒注意：华纳持有该系统的具体实现专利(US10926179B2，2036 年到期)，且若反派无限制叠免疫会产生打不死的噩梦怪。",
+ "counterPatch": "架构上必须保持「可攻破弱点守恒」（每次进化免疫需保留至少 1 个环境或交互弱点）；商业项目需围绕动态阵营/记忆图谱做差异化独立创新规避专利权利要求。",
+ "killCriteria": "通关玩家在问卷中能自发讲出至少 1 段“属于自己独一无二、编剧从未写过”的宿敌恩怨故事占比 ≥ 75%。",
+ "lineage": [
+  {
+   "year": {
+    "value": 2014,
+    "status": "pending"
+   },
+   "game": "Middle-earth: Shadow of Mordor",
+   "mutation": {
+    "text": "Monolith 发明复仇女神系统，震撼业界十余年",
+    "status": "pending"
+   }
+  },
+  {
+   "year": {
+    "value": 2021,
+    "status": "pending"
+   },
+   "game": "Warframe (Kuva Lich) / Watch Dogs: Legion",
+   "mutation": {
+    "text": "不同变体探索动态宿敌与角色记忆网络",
+    "status": "pending"
+   }
+  }
+ ],
+ "primarySources": [
+  "US Patent US10926179B2 (Warner Bros. / Monolith: Nemesis Characters & Social Vendettas)",
+  "GDC 2015 Michael de Plater《The Design of the Nemesis System》"
+ ],
+ "review": "ai-draft",
+ "layerName": "长线、对抗与生态",
+ "sources": [
+  {
+   "text": "US Patent US10926179B2 (Warner Bros. / Monolith: Nemesis Characters & Social Vendettas)",
+   "status": "pending",
+   "correction": "",
+   "evidence": ""
+  },
+  {
+   "text": "GDC 2015 Michael de Plater《The Design of the Nemesis System》",
+   "status": "pending",
+   "correction": "",
+   "evidence": ""
+  }
+ ],
+ "codeStub": "export function promoteNemesis(rival: Rival, killMethod: string) {\n  rival.rank += 1; rival.memory.push(`killed_player_via_${killMethod}`);\n  if (!rival.immunities.includes(killMethod) && rival.immunities.length < 2) rival.immunities.push(killMethod);\n}",
+ "markdown": "mechanics/nemesis-procedural-rivalry.md"
+}

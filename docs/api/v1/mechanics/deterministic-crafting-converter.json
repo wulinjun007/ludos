@@ -1,0 +1,108 @@
+{
+ "id": "deterministic-crafting-converter",
+ "name": "保底合成",
+ "enName": "Deterministic Crafting & Bad-Luck Converter",
+ "layer": "L2",
+ "category": "经济平衡",
+ "mda": [
+  "Discovery",
+  "Submission"
+ ],
+ "genreDNA": [
+  "ARPG",
+  "Survival",
+  "Card-Game",
+  "Monster-Hunter"
+ ],
+ "problemSolved": "重复的废掉落可以拆成材料，攒够就能直接合成想要的装备，给随机掉落兜底。",
+ "formalSpec": {
+  "verb": "DISENCHANT(unwanted_drops) -> Dust -> CRAFT_EXACT(target_item)",
+  "inputSignal": "任何重复或不适配流派的随机掉落均可按比例转化为通用素材，凑齐定额后 100% 定点合成目标核心件。",
+  "stateTransition": "RandomDrop(Miss) -> SalvageToCurrency -> Accumulate -> DeterministicTargetCraft",
+  "resourceFlow": "Machinations: HighVarianceLoot -> Converter(Salvage) -> LinearGuaranteedProgress"
+ },
+ "parameters": [
+  {
+   "key": "salvageRatio",
+   "label": "拆合转化比",
+   "range": {
+    "text": "4:1 (炉石奥术之尘) – 10:1",
+    "status": "pending"
+   },
+   "reference": {
+    "text": "炉石传说明确把最高方差收敛在 4 张橙卡必换任意指定橙",
+    "status": "pending",
+    "correction": ""
+   }
+  },
+  {
+   "key": "targetRunsCap",
+   "label": "纯保底合成所需局数",
+   "range": {
+    "text": "期望掉落局数的 2.5x – 3.5x",
+    "status": "pending"
+   },
+   "reference": {
+    "text": "既保留直出惊喜，又消灭极端非酋",
+    "status": "pending",
+    "correction": ""
+   }
+  }
+ ],
+ "synergies": [
+  "loot-tier-gacha",
+  "part-break-stagger",
+  "automation-belt-throughput",
+  "soft-pity-curve"
+ ],
+ "conflicts": [],
+ "degenerateTrap": "如果直接合成太便宜，开箱出稀有的惊喜就没了，会变成按部就班地攒材料。",
+ "counterPatch": "将定点锻造定在“基础毕业可用”，保留极品词条/异画外观依赖高光直出或高风险二次洗练。",
+ "killCriteria": "随机掉落直出占比维持在 55%–70%，保底合成占比 30%–45%（惊喜与兜底黄金分割）。",
+ "lineage": [
+  {
+   "year": {
+    "value": 2004,
+    "status": "pending"
+   },
+   "game": "Monster Hunter",
+   "mutation": {
+    "text": "部位素材+保底天麟交换券构建确定性刷怪盼头",
+    "status": "pending"
+   }
+  },
+  {
+   "year": {
+    "value": 2014,
+    "status": "pending"
+   },
+   "game": "Hearthstone 炉石传说",
+   "mutation": {
+    "text": "奥术之尘 4:1 拆合系统成为数字卡牌标准方差安全网",
+    "status": "pending"
+   }
+  }
+ ],
+ "primarySources": [
+  "Hearthstone Dust Economy Ratio Analysis (1600 Craft / 400 Disenchant)",
+  "Diablo III Kanai’s Cube & Loot 2.0 Deterministic Agency Postmortem"
+ ],
+ "review": "ai-draft",
+ "layerName": "资源与成长经济",
+ "sources": [
+  {
+   "text": "Hearthstone Dust Economy Ratio Analysis (1600 Craft / 400 Disenchant)",
+   "status": "pending",
+   "correction": "",
+   "evidence": ""
+  },
+  {
+   "text": "Diablo III Kanai’s Cube & Loot 2.0 Deterministic Agency Postmortem",
+   "status": "pending",
+   "correction": "",
+   "evidence": ""
+  }
+ ],
+ "codeStub": "export function salvageAndCraft(dust: number, dupes: number, cost = 1600, yieldPer = 400) {\n  const totalDust = dust + dupes * yieldPer;\n  return { canCraftExact: totalDust >= cost, remainingDust: totalDust - (totalDust >= cost ? cost : 0) };\n}",
+ "markdown": "mechanics/deterministic-crafting-converter.md"
+}

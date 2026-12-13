@@ -1,0 +1,108 @@
+{
+ "id": "rally-regain",
+ "name": "受击后反击回血",
+ "enName": "Rally / Regain Counter-Attack Window",
+ "layer": "L1",
+ "category": "战斗循环",
+ "mda": [
+  "Sensation",
+  "Challenge"
+ ],
+ "genreDNA": [
+  "Souls-like",
+  "Action",
+  "Fighting"
+ ],
+ "problemSolved": "让玩家挨打后不急着后退喝药，而是马上反击，把刚掉的血抢回来。",
+ "formalSpec": {
+  "verb": "RECOVER_RALLY_POOL(dmg_dealt, window_sec)",
+  "inputSignal": "受到伤害后，扣除血量变为白色虚血保留 4–5 秒；窗口内反击命中敌人可按比例把虚血转回实血。",
+  "stateTransition": "HitTaken -> RallyPoolActive(4.5s) -> [CounterHit? RegainHP : TimeoutDecay]",
+  "resourceFlow": "Machinations: DamageTaken -> TemporaryBuffer(RallyHP) -> CounterHitConverter -> RealHP"
+ },
+ "parameters": [
+  {
+   "key": "rallyWindowSec",
+   "label": "虚血留存窗",
+   "range": {
+    "text": "3.5 – 5.0s",
+    "status": "pending"
+   },
+   "reference": {
+    "text": "Bloodborne: ~4.5s，且连打倒地尸体仍可回血 0.5s",
+    "status": "pending",
+    "correction": ""
+   }
+  },
+  {
+   "key": "regainCap",
+   "label": "最大可抢回比例",
+   "range": {
+    "text": "70% – 100%",
+    "status": "pending"
+   },
+   "reference": {
+    "text": "重武器单刀抢回量远高于轻武器",
+    "status": "pending",
+    "correction": ""
+   }
+  }
+ ],
+ "synergies": [
+  "stamina-commitment",
+  "corpse-run-tension",
+  "iframes-dodge-roll"
+ ],
+ "conflicts": [
+  "passive-regen"
+ ],
+ "degenerateTrap": "若反抢回血量大于敌方 DPS 且霸体过强，玩家会退化成“无脑对撸换血”，无视一切闪避操作。",
+ "counterPatch": "再次受击时立刻清空上一轮未抢回的虚血池，防止无脑站桩换血。",
+ "killCriteria": "玩家在受击后 3 秒内选择立刻反击而非后退喝药的比例达到 40%–65%。",
+ "lineage": [
+  {
+   "year": {
+    "value": 1995,
+    "status": "pending"
+   },
+   "game": "Vampire Hunter / Tekken Tag",
+   "mutation": {
+    "text": "格斗游戏红血可恢复机制雏形",
+    "status": "pending"
+   }
+  },
+  {
+   "year": {
+    "value": 2015,
+    "status": "pending"
+   },
+   "game": "Bloodborne",
+   "mutation": {
+    "text": "取消盾牌 + 虚血反抢，重塑魂系进攻侵略性",
+    "status": "pending"
+   }
+  }
+ ],
+ "primarySources": [
+  "Bloodborne Wiki Rally Potential Table per Weapon Move",
+  "Hidetaka Miyazaki Interviews on Shifting from Shield to Aggression"
+ ],
+ "review": "ai-draft",
+ "layerName": "技能原子与微循环",
+ "sources": [
+  {
+   "text": "Bloodborne Wiki Rally Potential Table per Weapon Move",
+   "status": "pending",
+   "correction": "",
+   "evidence": ""
+  },
+  {
+   "text": "Hidetaka Miyazaki Interviews on Shifting from Shield to Aggression",
+   "status": "pending",
+   "correction": "",
+   "evidence": ""
+  }
+ ],
+ "codeStub": "export function onTakeDamage(p: Player, dmg: number) {\n  p.rallyPool = dmg; // Previous unrecovered rallyPool is overwritten to prevent face-tanking\n  p.rallyTimer = 4.5;\n  p.hp = Math.max(0, p.hp - dmg);\n}",
+ "markdown": "mechanics/rally-regain.md"
+}

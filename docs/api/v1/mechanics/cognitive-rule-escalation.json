@@ -1,0 +1,110 @@
+{
+ "id": "cognitive-rule-escalation",
+ "name": "规则逐日叠加",
+ "enName": "Cognitive Rule Escalation & Bureaucratic Tension",
+ "layer": "L1",
+ "category": "决策结构",
+ "mda": [
+  "Challenge",
+  "Narrative"
+ ],
+ "genreDNA": [
+  "Simulation",
+  "Puzzle",
+  "Narrative",
+  "Time-Management"
+ ],
+ "problemSolved": "规则一天比一天多，时间又紧，查证件本身变成了游戏的压力来源。",
+ "formalSpec": {
+  "verb": "VERIFY_ARTIFACT(doc_fields, active_rules[], timer)",
+  "inputSignal": "每天新增 1–2 条互斥或繁琐的审查细则；玩家需在有限桌面空间与倒计时内交叉比对多份证件，出错扣薪。",
+  "stateTransition": "NewDayRuleAdded -> InspectDocs -> [Error? CitationFine : Paycheck] -> FamilySurvivalBill",
+  "resourceFlow": "Machinations: DailyRuleCount↑ -> CognitiveLoad↑ -> ErrorRate↑ -> MoralDilemma(Bribe vs Duty)"
+ },
+ "parameters": [
+  {
+   "key": "ruleAddRate",
+   "label": "规则递增频率",
+   "range": {
+    "text": "+1 条核心规则 / 关卡日",
+    "status": "pending"
+   },
+   "reference": {
+    "text": "Papers, Please 31 天从 1 条核查滚雪球至 9 种证件联动",
+    "status": "pending",
+    "correction": ""
+   }
+  },
+  {
+   "key": "timePressure",
+   "label": "计件经济倒逼",
+   "range": {
+    "text": "每审 1 人 +$5，家庭日支出固定",
+    "status": "pending"
+   },
+   "reference": {
+    "text": "把“为了养家追求速度”与“为了不罚款追求精准”做成死结冲突",
+    "status": "pending",
+    "correction": ""
+   }
+  }
+ ],
+ "synergies": [
+  "turn-based-phase-split",
+  "stress-affliction-spiral",
+  "asymmetric-social-deduction"
+ ],
+ "conflicts": [
+  "parry-deflection",
+  "iframes-dodge-roll"
+ ],
+ "degenerateTrap": "如果缺乏道德抉择或叙事爆点，纯核对文字会退化为枯燥的“上班打零工”。",
+ "counterPatch": "必须嵌入「规则与良知的正面冲突」（比如证件过期却哀求逃命的夫妻）让机制张力升华为伦理戏剧。",
+ "killCriteria": "第 10 天后玩家的“失误率”稳定在 10%–25%，且面对道德贿赂事件时选择分化率接近 50/50。",
+ "lineage": [
+  {
+   "year": {
+    "value": 2013,
+    "status": "pending"
+   },
+   "game": "Papers, Please",
+   "mutation": {
+    "text": "Lucas Pope 开创“官僚审查即核心玩法+反乌托邦叙事”奇迹",
+    "status": "pending"
+   }
+  },
+  {
+   "year": {
+    "value": 2016,
+    "status": "pending"
+   },
+   "game": "Overcooked",
+   "mutation": {
+    "text": "把规则叠加与空间拥堵带入多人合作高压喜剧",
+    "status": "pending"
+   }
+  }
+ ],
+ "primarySources": [
+  "Lucas Pope《Papers, Please》DevLog (TIGSource 2012–2013 Primary Archive)",
+  "GDC 2014 Microtalk on UI Space as Cognitive Budget"
+ ],
+ "review": "ai-draft",
+ "layerName": "技能原子与微循环",
+ "sources": [
+  {
+   "text": "Lucas Pope《Papers, Please》DevLog (TIGSource 2012–2013 Primary Archive)",
+   "status": "pending",
+   "correction": "",
+   "evidence": ""
+  },
+  {
+   "text": "GDC 2014 Microtalk on UI Space as Cognitive Budget",
+   "status": "pending",
+   "correction": "",
+   "evidence": ""
+  }
+ ],
+ "codeStub": "export function auditDiscrepancy(docA: Record<string, string>, docB: Record<string, string>, rules: Rule[]) {\n  return rules.filter(r => !r.validate(docA, docB)).map(r => r.code);\n}",
+ "markdown": "mechanics/cognitive-rule-escalation.md"
+}

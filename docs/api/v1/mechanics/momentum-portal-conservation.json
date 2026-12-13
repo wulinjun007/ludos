@@ -1,0 +1,121 @@
+{
+ "id": "momentum-portal-conservation",
+ "name": "动量保持",
+ "enName": "Momentum Conservation & Movement Chaining",
+ "layer": "L0",
+ "category": "手感宽容",
+ "mda": [
+  "Sensation",
+  "Expression",
+  "Discovery"
+ ],
+ "genreDNA": [
+  "FPS",
+  "Platformer",
+  "Puzzle",
+  "Parkour"
+ ],
+ "problemSolved": "跑、滑、跳之间保留速度，移动本身成为值得练的技术，而不只是赶路。",
+ "formalSpec": {
+  "verb": "TRANSFER_VELOCITY(v_in -> v_out_transformed)",
+  "inputSignal": "坠落/滑铲/抓钩/火箭跳/传送门保留速度矢量标量，叠加空中微调与墙跑延长动量衰减。",
+  "stateTransition": "GravityAccel -> Portal/Slide/Wallrun -> VectorRedirect(Preserve |v|) -> HighSpeedLaunch",
+  "resourceFlow": "Machinations: PotentialEnergy(Height) -> Converter(PhysicsSurface) -> KineticEnergy(Speed)"
+ },
+ "parameters": [
+  {
+   "key": "speedCapRatio",
+   "label": "技巧超速上限倍率",
+   "range": {
+    "text": "1.8x – 3.5x 基础移速",
+    "status": "pending"
+   },
+   "reference": {
+    "text": "Titanfall 2 滑铲跳墙可维持 50+ km/h | Quake Strafe-Jump 无硬顶",
+    "status": "pending",
+    "correction": ""
+   }
+  },
+  {
+   "key": "airAccel",
+   "label": "空中转向加速度",
+   "range": {
+    "text": "高可控转向 + 低空气阻力",
+    "status": "pending"
+   },
+   "reference": {
+    "text": "Source Engine sv_airaccelerate 参数体系",
+    "status": "pending",
+    "correction": ""
+   }
+  }
+ ],
+ "synergies": [
+  "coyote-input-buffer",
+  "kishotenketsu-level-arc",
+  "sandbox-emergent-affordance"
+ ],
+ "conflicts": [
+  "commitment-animation"
+ ],
+ "degenerateTrap": "PVP 中高端位移技巧（如 Apex Tap-Strafe）会拉大新老玩家断层至无法命中，导致休闲玩家被虐退。",
+ "counterPatch": "关卡设计提供「保底低门槛通行路线 + 高速进阶捷径」，竞技场里给动量衰减设上限，或者用听得出来的音效提示。",
+ "killCriteria": "单人空地图测试中，玩家在没有敌人的情况下仅靠跑酷/位移仍愿意自发游玩 ≥ 5 分钟。",
+ "lineage": [
+  {
+   "year": {
+    "value": 1996,
+    "status": "pending"
+   },
+   "game": "Quake",
+   "mutation": {
+    "text": "火箭跳与 Bunny-Hop 物理 Bug 意外催生高速竞技美学",
+    "status": "pending"
+   }
+  },
+  {
+   "year": {
+    "value": 2007,
+    "status": "pending"
+   },
+   "game": "Portal",
+   "mutation": {
+    "text": "“高速进、高速出”将动量守恒转化为全球公认空间解谜语言",
+    "status": "pending"
+   }
+  },
+  {
+   "year": {
+    "value": 2016,
+    "status": "pending"
+   },
+   "game": "Titanfall 2",
+   "mutation": {
+    "text": "把墙跑和滑铲之间的速度保留下来。后来的不少射击游戏参照了它的机动设计。",
+    "status": "pending"
+   }
+  }
+ ],
+ "primarySources": [
+  "Valve Developer Community: Source Engine Air Acceleration Math",
+  "GDC 2008 Kim Swift《Portal Postmortem》"
+ ],
+ "review": "ai-draft",
+ "layerName": "核心动词与手感",
+ "sources": [
+  {
+   "text": "Valve Developer Community: Source Engine Air Acceleration Math",
+   "status": "pending",
+   "correction": "",
+   "evidence": ""
+  },
+  {
+   "text": "GDC 2008 Kim Swift《Portal Postmortem》",
+   "status": "pending",
+   "correction": "",
+   "evidence": ""
+  }
+ ],
+ "codeStub": "export function redirectThroughPortal(vel: Vec3, inNormal: Vec3, outNormal: Vec3): Vec3 {\n  const speed = Math.hypot(vel.x, vel.y, vel.z);\n  return { x: outNormal.x * speed, y: outNormal.y * speed, z: outNormal.z * speed };\n}",
+ "markdown": "mechanics/momentum-portal-conservation.md"
+}

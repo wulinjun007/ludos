@@ -1,0 +1,109 @@
+{
+ "id": "posture-gauge",
+ "name": "架势条与处决",
+ "enName": "Posture / Stagger Break Dual-Track Health",
+ "layer": "L1",
+ "category": "战斗循环",
+ "mda": [
+  "Challenge",
+  "Sensation"
+ ],
+ "genreDNA": [
+  "Action",
+  "Souls-like",
+  "JRPG",
+  "Fighting"
+ ],
+ "problemSolved": "持续压制会累积敌人的架势，打满就能处决，不用把高血量的 Boss 一点点磨死。",
+ "formalSpec": {
+  "verb": "BUILD_POSTURE(dmg) - RECOVER(hp_ratio, idle_t)",
+  "inputSignal": "进攻与弹反推高敌方架势条；一旦停止压制，架势条会随敌方当前血量百分比快速回落；打满立刻触发处决。",
+  "stateTransition": "Combat -> PostureRising -> [Idle? FastDecay : Full -> StaggerBreak -> Deathblow]",
+  "resourceFlow": "Machinations: Aggression -> Pool(Posture) <- NegativeFeedback(HP-Scaled Decay)"
+ },
+ "parameters": [
+  {
+   "key": "decayByHpCurve",
+   "label": "血量决定架势恢复速度",
+   "range": {
+    "text": "满血 100% 回速 -> 半血 33% 回速",
+    "status": "pending"
+   },
+   "reference": {
+    "text": "Sekiro 关键设计：血条负责拖慢架势恢复，架势条负责终结战斗",
+    "status": "pending",
+    "correction": ""
+   }
+  },
+  {
+   "key": "staggerWindowSec",
+   "label": "失衡处决窗",
+   "range": {
+    "text": "2.0 – 3.5s",
+    "status": "pending"
+   },
+   "reference": {
+    "text": "给予清晰红点+低沉音效确认处决机会",
+    "status": "pending",
+    "correction": ""
+   }
+  }
+ ],
+ "synergies": [
+  "parry-deflection",
+  "telegraphed-windup",
+  "push-forward-sustain"
+ ],
+ "conflicts": [
+  "passive-regen"
+ ],
+ "degenerateTrap": "若架势条完全不衰减，玩家可打一刀跑十圈慢慢攒满，重新退化为龟缩磨血。",
+ "counterPatch": "必须绑定「脱战快速衰减 + 低血量减速」双轨耦合公式，迫使玩家保持贴身高压交互。",
+ "killCriteria": "Boss 战中「靠打满架势条处决」占比应 ≥ 65%，且平均单次脱战发呆时长 < 3 秒。",
+ "lineage": [
+  {
+   "year": {
+    "value": 2009,
+    "status": "pending"
+   },
+   "game": "Final Fantasy XIII",
+   "mutation": {
+    "text": "Chain/Stagger 失衡槽进入主流 JRPG 体系",
+    "status": "pending"
+   }
+  },
+  {
+   "year": {
+    "value": 2019,
+    "status": "pending"
+   },
+   "game": "Sekiro",
+   "mutation": {
+    "text": "和弹反判定绑定，架势的恢复速度随血量变化",
+    "status": "pending"
+   }
+  }
+ ],
+ "primarySources": [
+  "Sekiro Posture Recovery Thresholds (100% HP = 100% regen, <75% = 66%, <50% = 33%, <25% = 0%)",
+  "GDC 2020 Analysis of Dual-Meter Combat Pacing"
+ ],
+ "review": "ai-draft",
+ "layerName": "技能原子与微循环",
+ "sources": [
+  {
+   "text": "Sekiro Posture Recovery Thresholds (100% HP = 100% regen, <75% = 66%, <50% = 33%, <25% = 0%)",
+   "status": "pending",
+   "correction": "",
+   "evidence": ""
+  },
+  {
+   "text": "GDC 2020 Analysis of Dual-Meter Combat Pacing",
+   "status": "pending",
+   "correction": "",
+   "evidence": ""
+  }
+ ],
+ "codeStub": "export function postureDecayRate(hpRatio: number, baseDecay: number): number {\n  if (hpRatio > 0.75) return baseDecay;\n  if (hpRatio > 0.50) return baseDecay * 0.66;\n  if (hpRatio > 0.25) return baseDecay * 0.33;\n  return 0; // Below 25% HP posture no longer recovers\n}",
+ "markdown": "mechanics/posture-gauge.md"
+}

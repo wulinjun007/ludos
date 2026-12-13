@@ -1,0 +1,107 @@
+{
+ "id": "anti-heal-attrition",
+ "name": "治疗衰减与禁疗",
+ "enName": "Anti-Heal / Healing Dampening Pressure",
+ "layer": "L1",
+ "category": "战斗循环",
+ "mda": [
+  "Challenge"
+ ],
+ "genreDNA": [
+  "MOBA",
+  "Hero-Shooter",
+  "Arena-PvP",
+  "MMO-PvP"
+ ],
+ "problemSolved": "给治疗设上限或衰减，避免回血比伤害还快、谁都打不死谁。",
+ "formalSpec": {
+  "verb": "DAMPEN_HEAL(base_heal * (1 - wound_pct - overtime_dampen))",
+  "inputSignal": "受击施加短暂重伤 Debuff(-20%至-40%受治疗量)，或随竞技场时间推移全局递减所有治疗效果。",
+  "stateTransition": "NormalHeal(100%) -> CombatHit -> GrievousWounds(60-80%) -> [Overtime? Dampening -> 20%]",
+  "resourceFlow": "Machinations: CombatPressure -> NegativeValve(Dampening) -> Caps Heal/s < BurstDPS"
+ },
+ "parameters": [
+  {
+   "key": "combatAntiHeal",
+   "label": "战斗受击减疗幅度",
+   "range": {
+    "text": "20% – 40% (持续 2–3s)",
+    "status": "pending"
+   },
+   "reference": {
+    "text": "Overwatch 2 S9 DPS 被动 -20% 治疗 | LoL 重伤 -40%",
+    "status": "pending",
+    "correction": ""
+   }
+  },
+  {
+   "key": "overtimeDampen",
+   "label": "超时全局衰减斜率",
+   "range": {
+    "text": "每 15s 全局减疗 +10%",
+    "status": "pending"
+   },
+   "reference": {
+    "text": "WoW Arena Dampening 彻底消灭无限耗蓝局",
+    "status": "pending",
+    "correction": ""
+   }
+  }
+ ],
+ "synergies": [
+  "role-trinity-synergy",
+  "pvp-zero-sum-duel",
+  "objective-zone-control",
+  "push-forward-sustain"
+ ],
+ "conflicts": [],
+ "degenerateTrap": "减疗数值若直接给到 80%–100%，会直接摧毁治疗职业的玩家成就感，引发辅助位匹配荒。",
+ "counterPatch": "把减疗做成「可反制窗口」（如躲掩体 2 秒清除重伤，迫使队友通过走位与掩体配合治疗，而非站着硬奶）。",
+ "killCriteria": "竞技对战中平均击杀时间(TTK)被稳定控制在目标带宽内，纯回复阵容胜率不超过 53%。",
+ "lineage": [
+  {
+   "year": {
+    "value": 2013,
+    "status": "pending"
+   },
+   "game": "World of Warcraft Arena",
+   "mutation": {
+    "text": "引入全局随时间递增的 Dampening 终结 45 分钟奶妈耗局",
+    "status": "pending"
+   }
+  },
+  {
+   "year": {
+    "value": 2024,
+    "status": "pending"
+   },
+   "game": "Overwatch 2 Season 9",
+   "mutation": {
+    "text": "为全输出位赋予 20% 命中减疗被动，修复长期治疗膨胀顽疾",
+    "status": "pending"
+   }
+  }
+ ],
+ "primarySources": [
+  "Blizzard Overwatch 2 Season 9 Patch Design Rationale (DPS Passive -20% Healing)",
+  "Riot Games Systemic Healing & Grievous Wounds Engineering Blog"
+ ],
+ "review": "ai-draft",
+ "layerName": "技能原子与微循环",
+ "sources": [
+  {
+   "text": "Blizzard Overwatch 2 Season 9 Patch Design Rationale (DPS Passive -20% Healing)",
+   "status": "pending",
+   "correction": "",
+   "evidence": ""
+  },
+  {
+   "text": "Riot Games Systemic Healing & Grievous Wounds Engineering Blog",
+   "status": "pending",
+   "correction": "",
+   "evidence": ""
+  }
+ ],
+ "codeStub": "export function effectiveHeal(rawHeal: number, wounded: boolean, overtimeSec: number): number {\n  const woundMult = wounded ? 0.8 : 1.0;\n  const dampenMult = Math.max(0.2, 1 - Math.floor(overtimeSec / 15) * 0.1);\n  return rawHeal * woundMult * dampenMult;\n}",
+ "markdown": "mechanics/anti-heal-attrition.md"
+}

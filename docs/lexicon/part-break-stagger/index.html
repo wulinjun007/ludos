@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>部位破坏 Targeted Part-Break &amp; Functional Crippling · LUDOS</title>
+<meta name="description" content="Boss 的部位可以单独打坏，打坏以后它的招式会变弱，不再只是一根大血条。">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f5f5f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0a0c10" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:title" content="部位破坏 Targeted Part-Break &amp; Functional Crippling · LUDOS">
+<meta property="og:description" content="Boss 的部位可以单独打坏，打坏以后它的招式会变弱，不再只是一根大血条。">
+<link rel="icon" href="../../assets/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../assets/site.css">
+<script>try{var t=localStorage.getItem("ludos-theme");if(t)document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"DefinedTerm","name":"部位破坏","alternateName":"Targeted Part-Break & Functional Crippling","description":"Boss 的部位可以单独打坏，打坏以后它的招式会变弱，不再只是一根大血条。","termCode":"part-break-stagger","inDefinedTermSet":{"@type":"DefinedTermSet","name":"LUDOS 游戏玩法知识库"}}</script>
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+<header class="nav" id="site-menu"><div class="nav-inner">
+  <a class="brand" href="../../" aria-label="LUDOS 首页"><svg class="brand-mark" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><circle class="bm-0" cx="12.00" cy="4.00" r="3.1"/><circle class="bm-1" cx="18.93" cy="8.00" r="3.1"/><circle class="bm-2" cx="18.93" cy="16.00" r="3.1"/><circle class="bm-3" cx="12.00" cy="20.00" r="3.1"/><circle class="bm-4" cx="5.07" cy="16.00" r="3.1"/><circle class="bm-5" cx="5.07" cy="8.00" r="3.1"/></svg><span>LUDOS</span></a>
+  <nav class="nav-links" id="nav-links" aria-label="主导航"><a href="../../lexicon/" aria-current="page">词库</a><a href="../../graph/">星图</a><a href="../../timeline/">时间线</a><a href="../../reactor/">反应堆</a><a href="../../labs/">实验室</a><a href="../../resources/">资料库</a><a href="../../method/">方法</a></nav>
+  <button class="nav-menu" type="button" data-menu-toggle aria-expanded="false" aria-controls="nav-links">菜单</button>
+  <button class="theme-toggle" type="button" data-theme-toggle aria-label="在深色和浅色之间切换"><svg class="ic ic-sun" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="ic ic-moon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5z"/></svg></button>
+</div></header>
+<main id="main">
+  <header class="doc-head">
+    <div class="wrap">
+      <p class="crumbs"><a href="../">词库</a><span aria-hidden="true">/</span><a href="../#L1">L1 技能原子与微循环</a></p>
+      <div class="doc-meta"><span class="layer-badge ln-L1">L1</span><span class="chip chip--plain">系统交互</span></div>
+      <h1 class="display2 doc-title">部位破坏<span class="doc-en">Targeted Part-Break &amp; Functional Crippling</span></h1>
+      <p class="lead">Boss 的部位可以单独打坏，打坏以后它的招式会变弱，不再只是一根大血条。</p>
+      <p class="doc-status"><span class="tag tag--draft" title="这段内容由 AI 起草，尚未经过人工评审。">AI 起草 · 未评审</span><span>这一页的正文由 AI 起草，没有经过人工评审，也没有实测依据。数字和出处旁边的标签，说明它有没有被核验过。</span></p>
+    </div>
+  </header>
+  <nav class="chapnav" aria-label="本页章节"><div class="wrap chapnav-inner"><a href="#mechanism">机制</a><a href="#params">参数</a><a href="#relations">关系</a><a href="#lineage">演变</a><a href="#failure">失效</a><a href="#criteria">验收</a><a href="#sources">出处</a><a href="#code">代码</a></div></nav>
+  <div class="wrap doc-grid">
+    <article class="doc-main">
+      <section id="mechanism" class="doc-sec">
+        <h2 class="title1">机制怎么运作</h2>
+        <h3 class="title2">玩家给什么输入</h3>
+        <p>敌人按头部/尾部/翅膀/护甲独立计算肉质倍率与破坏阈值；打爆部位立刻触发大硬直、改变招式范围并产出专属素材。</p>
+        <h3 class="title2">状态怎么流转</h3>
+        <div class="flow"><span class="flow-node">Part Intact</span><span class="flow-arrow" aria-hidden="true">→</span><span class="flow-node">Threshold Reached</span><span class="flow-arrow" aria-hidden="true">→</span><span class="flow-node">Visual Sever + Big Stagger + Move Nerf + Bonus Loot</span></div>
+        <h3 class="title2">资源怎么流动</h3>
+        <div class="flow flow--res"><span class="flow-node flow-node--res"><span>Precision Targeting</span></span><span class="flow-arrow" aria-hidden="true">→</span><span class="flow-node flow-node--res"><span>Converter</span><span class="flow-opt">Part Break</span></span><span class="flow-arrow" aria-hidden="true">→</span><span class="flow-node flow-node--res"><span>Tactical Advantage + Rare Resource</span></span></div>
+        <p class="footnote">箭头只表示先后和转化关系，是起草时的速记，不是严格的建模图。</p>
+      </section>
+
+      <section id="params" class="doc-sec">
+        <h2 class="title1">可调参数</h2>
+        <div class="table-wrap"><table class="table">
+          <thead><tr><th scope="col">参数</th><th scope="col">参考范围</th><th scope="col">例子</th></tr></thead>
+          <tbody><tr><th scope="row"><span class="pname">肉质伤害差异倍率</span><code class="pkey">hitzoneMultiplier</code></th><td><span class="vcell">0.2x (弹刀硬甲) – 1.8x (弱点) <span class="tag tag--muted" title="尚无核验记录">未核验</span></span></td><td><span class="vcell">Monster Hunter 肉质表直接引导玩家主动抢占危险弱点身位 <span class="tag tag--muted" title="尚无核验记录">未核验</span></span></td></tr><tr><th scope="row"><span class="pname">破坏后机制削弱</span><code class="pkey">mechanicalPayoff</code></th><td><span class="vcell">断尾缩减扫尾判定 40% / 破翼取消起飞 <span class="tag tag--muted" title="尚无核验记录">未核验</span></span></td><td><span class="vcell">Horizon Zero Dawn 拆下机器炮台反手捡起射击 <span class="tag tag--muted" title="尚无核验记录">未核验</span></span></td></tr></tbody>
+        </table></div>
+      </section>
+
+      <section id="relations" class="doc-sec">
+        <h2 class="title1">和谁有关</h2>
+        <svg class="ego" viewBox="0 0 720 164" role="img" aria-label="部位破坏 的关系：左侧为协同，右侧为冲突。">
+    <text class="ego-cap" x="194.4" y="22" text-anchor="end">协同</text><text class="ego-cap" x="525.6" y="22">冲突或张力</text>
+    <line class="ego-edge ego-edge--syn" x1="360" y1="82" x2="194.4" y2="56"/><a class="ego-node ln-L0" href="../hitstop-cancel-chain/"><circle cx="194.4" cy="56" r="7"/><text class="" x="179.4" y="60.5" text-anchor="end">顿帧与连招取消</text><title>顿帧与连招取消 · L0</title></a><line class="ego-edge ego-edge--syn" x1="360" y1="82" x2="194.4" y2="92"/><a class="ego-node ln-L0" href="../commitment-animation/"><circle cx="194.4" cy="92" r="7"/><text class="" x="179.4" y="96.5" text-anchor="end">不可取消的出招</text><title>不可取消的出招 · L0</title></a><line class="ego-edge ego-edge--syn" x1="360" y1="82" x2="194.4" y2="128"/><a class="ego-node ln-L2" href="../deterministic-crafting-converter/"><circle cx="194.4" cy="128" r="7"/><text class="" x="179.4" y="132.5" text-anchor="end">保底合成</text><title>保底合成 · L2</title></a>
+    <circle class="ego-center ln-L1" cx="360" cy="82" r="13"/>
+    <text class="ego-cap ego-cap--name" x="360" y="116.5" text-anchor="middle">部位破坏</text>
+    
+  </svg>
+        <p class="footnote">关系标注同样是 AI 起草的，没有经过评审。</p>
+        
+      </section>
+
+      <section id="lineage" class="doc-sec">
+        <h2 class="title1">出现与演变</h2>
+        <ol class="lineage"><li><span class="yr">2004</span><span class="game">Monster Hunter</span><span class="tag tag--muted" title="尚无核验记录">未核验</span><p>断尾破头改变攻击判定并挂钩锻造掉落，开创狩猎共斗支柱 <span class="tag tag--muted" title="尚无核验记录">未核验</span></p></li><li><span class="yr">2008</span><span class="game">Dead Space</span><span class="tag tag--muted" title="尚无核验记录">未核验</span><p>战术断肢取代传统爆头，把部位破坏做成恐怖射击核心 <span class="tag tag--muted" title="尚无核验记录">未核验</span></p></li><li><span class="yr">2017</span><span class="game">Horizon Zero Dawn</span><span class="tag tag--muted" title="尚无核验记录">未核验</span><p>把破坏拆下的重武器转化为玩家可拾取武器 <span class="tag tag--muted" title="尚无核验记录">未核验</span></p></li></ol>
+      </section>
+
+      <section id="failure" class="doc-sec">
+        <h2 class="title1">失效与修补</h2>
+        <div class="failure">
+          <div><h3 class="title2">它会怎么坏</h3><p>如果打非弱点全部无脑刮痧且弱点永远够不着（如一直浮空），会给近战武器造成极大折磨。</p></div>
+          <div><h3 class="title2">怎么补</h3><p>设计“打脚倒地 → 倒地露头输出”的部位连锁链（修脚倒地 loop），给所有武器留出主动制造窗口的手段。</p></div>
+        </div>
+      </section>
+
+      <section id="criteria" class="doc-sec">
+        <h2 class="title1">验收假设</h2>
+        <p class="section-note">阈值是起草时凭经验写的，没有实测依据。先照着去测，再用真实数据把它改对。</p>
+        <p>玩家在 Boss 战中有明确靶向攻击特定部位的命中占比应 &gt; 60%，且部位破坏后明显改变后半场打法。</p>
+      </section>
+
+      
+
+      <section id="sources" class="doc-sec">
+        <h2 class="title1">出处</h2>
+        <p class="section-note">一共 2 条引用，其中 0 条有核验记录。</p>
+        
+        <details class="src-pending" open><summary>还没有核验记录的线索（2 条）</summary><p class="notice">这些出处是 AI 起草的，可能并不存在，或者细节不对。在核验之前，请不要把它们当作事实来源。</p><ul class="src-raw"><li>Capcom Monster Hunter Hitzone &amp; Part-Break Threshold Tables (Kiranico) <span class="tag tag--muted" title="尚无核验记录">未核验</span></li><li>GDC 2009 Dead Space Strategic Dismemberment Design Talk <span class="tag tag--muted" title="尚无核验记录">未核验</span></li></ul></details>
+      </section>
+
+      <section id="code" class="doc-sec">
+        <h2 class="title1">示意代码</h2>
+        <p class="section-note">用来说明机制的伪代码。它没有被运行和测试过，不能直接用在项目里。</p>
+        <pre class="code"><code>export function hitPart(boss: Boss, partId: string, rawDmg: number) {
+  const part = boss.parts[partId];
+  const dmg = rawDmg * part.hitzoneMult;
+  boss.hp -= dmg; part.breakAccum += dmg;
+  if (!part.broken &amp;&amp; part.breakAccum &gt;= part.threshold) { part.broken = true; boss.disableMoves(part.linkedMoves); }
+}</code></pre>
+      </section>
+    </article>
+
+    <aside class="doc-aside" aria-label="机制档案">
+      <div class="panel fact">
+        <p class="fact-h">档案</p>
+        <dl class="fact-list">
+          <div><dt>层级</dt><dd><a class="chip ln-L1" href="../#L1"><i class="dot"></i>L1 技能原子与微循环</a></dd></div>
+          <div><dt>类别</dt><dd>系统交互</dd></div>
+          <div><dt>体验标签</dt><dd>Challenge、Discovery、Fantasy</dd></div>
+          <div><dt>常见于</dt><dd>Monster-Hunter、Action-RPG、Tactical、Mech</dd></div>
+          <div><dt>协同 / 张力</dt><dd>3 / 0</dd></div>
+        </dl>
+        <div class="fact-actions">
+          <button class="act" type="button" data-copy="md"><svg class="ic " viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg><span>复制本页为 Markdown</span></button>
+          <a class="act" href="../../api/v1/mechanics/part-break-stagger.json" download><svg class="ic " viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 17 17 7M9 7h8v8"/></svg><span>下载 JSON</span></a>
+          <a class="act" href="../../reactor/#part-break-stagger"><svg class="ic " viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg><span>在反应堆里试这个机制</span></a>
+        </div>
+        <textarea class="md-src" id="md-part-break-stagger" readonly aria-hidden="true" tabindex="-1"># 部位破坏（Targeted Part-Break &amp; Functional Crippling）
+
+- 编号：`part-break-stagger`
+- 层级：L1 技能原子与微循环
+- 类别：系统交互
+- 体验标签：Challenge、Discovery、Fantasy
+- 评审状态：AI 起草，未经人工评审
+
+## 解决什么问题
+
+Boss 的部位可以单独打坏，打坏以后它的招式会变弱，不再只是一根大血条。
+
+## 机制
+
+- 动作：`DAMAGE_SUBPART(part_id) -&gt; BREAK_AND_CRIPPLE(enemy_moveset)`
+- 输入：敌人按头部/尾部/翅膀/护甲独立计算肉质倍率与破坏阈值；打爆部位立刻触发大硬直、改变招式范围并产出专属素材。
+- 状态流转：PartIntact -&gt; ThresholdReached -&gt; VisualSever + BigStagger + MoveNerf + BonusLoot
+- 资源流向：Machinations: PrecisionTargeting -&gt; Converter(PartBreak) -&gt; TacticalAdvantage + RareResource
+
+## 可调参数
+
+- **肉质伤害差异倍率**（`hitzoneMultiplier`）
+  - 参考范围（未核验）：0.2x (弹刀硬甲) – 1.8x (弱点)
+  - 已知例子（未核验）：Monster Hunter 肉质表直接引导玩家主动抢占危险弱点身位
+- **破坏后机制削弱**（`mechanicalPayoff`）
+  - 参考范围（未核验）：断尾缩减扫尾判定 40% / 破翼取消起飞
+  - 已知例子（未核验）：Horizon Zero Dawn 拆下机器炮台反手捡起射击
+
+## 关系
+
+- 协同：hitstop-cancel-chain、commitment-animation、deterministic-crafting-converter
+- 冲突或张力：无
+
+## 出现与演变
+
+- 2004 Monster Hunter（未核验）：断尾破头改变攻击判定并挂钩锻造掉落，开创狩猎共斗支柱（未核验）
+- 2008 Dead Space（未核验）：战术断肢取代传统爆头，把部位破坏做成恐怖射击核心（未核验）
+- 2017 Horizon Zero Dawn（未核验）：把破坏拆下的重武器转化为玩家可拾取武器（未核验）
+
+## 会怎么坏
+
+如果打非弱点全部无脑刮痧且弱点永远够不着（如一直浮空），会给近战武器造成极大折磨。
+
+## 对策
+
+设计“打脚倒地 → 倒地露头输出”的部位连锁链（修脚倒地 loop），给所有武器留出主动制造窗口的手段。
+
+## 验收假设
+
+阈值没有实测依据，是待验证的假设。
+
+玩家在 Boss 战中有明确靶向攻击特定部位的命中占比应 &gt; 60%，且部位破坏后明显改变后半场打法。
+
+## 出处线索
+
+- Capcom Monster Hunter Hitzone &amp; Part-Break Threshold Tables (Kiranico)（未核验）
+- GDC 2009 Dead Space Strategic Dismemberment Design Talk（未核验）
+
+## 示意代码（未经运行验证）
+
+```ts
+export function hitPart(boss: Boss, partId: string, rawDmg: number) {
+  const part = boss.parts[partId];
+  const dmg = rawDmg * part.hitzoneMult;
+  boss.hp -= dmg; part.breakAccum += dmg;
+  if (!part.broken &amp;&amp; part.breakAccum &gt;= part.threshold) { part.broken = true; boss.disableMoves(part.linkedMoves); }
+}
+```
+</textarea>
+      </div>
+    </aside>
+  </div></main>
+<footer class="footer">
+  <div class="wrap footer-grid">
+    <div class="footer-intro"><p class="footer-brand"><svg class="brand-mark" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><circle class="bm-0" cx="12.00" cy="4.00" r="3.1"/><circle class="bm-1" cx="18.93" cy="8.00" r="3.1"/><circle class="bm-2" cx="18.93" cy="16.00" r="3.1"/><circle class="bm-3" cx="12.00" cy="20.00" r="3.1"/><circle class="bm-4" cx="5.07" cy="16.00" r="3.1"/><circle class="bm-5" cx="5.07" cy="8.00" r="3.1"/></svg><span>LUDOS</span></p><p>游戏玩法知识库。内容目前是 AI 起草的初稿，还没有经过人工评审。每一条陈述都标着它可不可信。</p></div>
+    <nav class="footer-col" aria-label="浏览"><p class="footer-h">浏览</p><a href="../../lexicon/">词库</a><a href="../../graph/">星图</a><a href="../../timeline/">时间线</a></nav>
+    <nav class="footer-col" aria-label="动手"><p class="footer-h">动手</p><a href="../../reactor/">组合反应堆</a><a href="../../labs/uncertainty/">不确定性实验室</a><a href="../../labs/timing/">帧律沙盒</a></nav>
+    <nav class="footer-col" aria-label="依据"><p class="footer-h">依据</p><a href="../../resources/">资料库</a><a href="../../method/">方法与可信度</a><a href="../../api/">JSON 接口</a><a href="../../llms.txt">llms.txt</a></nav>
+  </div>
+  <div class="wrap footer-colophon"><p>静态生成。没有追踪脚本，没有 Cookie，不加载外部字体。词条页里的演讲视频，点了播放才从 YouTube 加载。64 个机制，构建于 2026年12月14日。</p><p>六层结构和冲突规则是本站自己的编辑框架，不是业界标准。</p></div>
+</footer>
+<script type="module" src="../../assets/app.js"></script>
+
+</body>
+</html>

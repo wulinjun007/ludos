@@ -1,0 +1,142 @@
+{
+ "id": "parry-deflection",
+ "name": "格挡与弹反",
+ "enName": "Parry & Timed Deflection",
+ "layer": "L0",
+ "category": "攻防判定",
+ "mda": [
+  "Challenge",
+  "Sensation"
+ ],
+ "genreDNA": [
+  "Action",
+  "Souls-like",
+  "Fighting",
+  "Rhythm-Combat"
+ ],
+ "problemSolved": "防守不再只是被动挨打：掐准时机挡下攻击，就能换来一次反击的机会。",
+ "formalSpec": {
+  "verb": "TIMED_INTERCEPT(input_t, hitbox_t)",
+  "inputSignal": "瞬时按键触发；含启动帧(0–8f)、精准判定窗(4–12f)、连按衰减与空振后摇(15–30f)。",
+  "stateTransition": "Neutral -> ActiveWindow -> [Hit? HitStop + PostureDmg + CounterReady : VulnerableRecovery]",
+  "resourceFlow": "Machinations: TimingSkill(Gate) -> Converter(Deflect) -> PostureBreak + MeterGain"
+ },
+ "parameters": [
+  {
+   "key": "startupFrames",
+   "label": "启动帧 (60fps)",
+   "range": {
+    "text": "0 – 8f",
+    "status": "pending"
+   },
+   "reference": {
+    "text": "Sekiro: 0f | Dark Souls 1: 6f | SF6 Perfect Parry: 1f",
+    "status": "pending",
+    "correction": ""
+   }
+  },
+  {
+   "key": "activeWindow",
+   "label": "精准判定窗",
+   "range": {
+    "text": "2 – 12f (33–200ms)",
+    "status": "pending"
+   },
+   "reference": {
+    "text": "Sekiro 初按 12f(连按缩至 4f) | Lies of P: ~8f | SF3: 10f",
+    "status": "pending",
+    "correction": ""
+   }
+  },
+  {
+   "key": "hitstopFrames",
+   "label": "弹反顿帧",
+   "range": {
+    "text": "3 – 16f",
+    "status": "pending"
+   },
+   "reference": {
+    "text": "SF3 3rd Strike: 16f | Sekiro: 4f + 高频金属叮声+火光",
+    "status": "pending",
+    "correction": ""
+   }
+  }
+ ],
+ "synergies": [
+  "posture-gauge",
+  "telegraphed-windup",
+  "hitstop-cancel-chain",
+  "coyote-input-buffer"
+ ],
+ "conflicts": [
+  "deckbuilding-cycle",
+  "output-rng-crit"
+ ],
+ "degenerateTrap": "若无连按衰减与空振硬直，玩家只需高频抖动防御键(Guard Spam)即可近零成本白嫖弹反。",
+ "counterPatch": "引入只狼式「连续按压判定窗指数衰减(12f→6f→4f)」或空振受击 1.5x 惩罚。",
+ "killCriteria": "教学 15 分钟后，测试玩家面对固定节奏三连招的弹反成功率若 <25%（可读性差）或 >95%（可盲按白嫖），必须重调前摇与窗口。",
+ "lineage": [
+  {
+   "year": {
+    "value": 1999,
+    "status": "pending"
+   },
+   "game": "Street Fighter III: 3rd Strike",
+   "mutation": {
+    "text": "前推零扣血 Blocking + 长顿帧，确立现代格斗弹反美学",
+    "status": "pending"
+   }
+  },
+  {
+   "year": {
+    "value": 2011,
+    "status": "pending"
+   },
+   "game": "Dark Souls",
+   "mutation": {
+    "text": "长前摇高风险换处决暴击，服务重承诺节奏",
+    "status": "pending"
+   }
+  },
+  {
+   "year": {
+    "value": 2019,
+    "status": "pending"
+   },
+   "game": "Sekiro: Shadows Die Twice",
+   "mutation": {
+    "text": "0 帧启动 + 连按衰减 + 架势条闭环，升格为核心战斗语言",
+    "status": "pending"
+   }
+  }
+ ],
+ "primarySources": [
+  "SuperCombo / Dustloop SF3:3S Frame Data Archive (10f ground parry window)",
+  "Sekiro Community Reverse-Engineered Frame Table (60fps 12f->4f spam decay)",
+  "Steve Swink《Game Feel》(2008) Timing Windows & Kinesthetic Feedback"
+ ],
+ "review": "ai-draft",
+ "layerName": "核心动词与手感",
+ "sources": [
+  {
+   "text": "SuperCombo / Dustloop SF3:3S Frame Data Archive (10f ground parry window)",
+   "status": "pending",
+   "correction": "",
+   "evidence": ""
+  },
+  {
+   "text": "Sekiro Community Reverse-Engineered Frame Table (60fps 12f->4f spam decay)",
+   "status": "pending",
+   "correction": "",
+   "evidence": ""
+  },
+  {
+   "text": "Steve Swink《Game Feel》(2008) Timing Windows & Kinesthetic Feedback",
+   "status": "pending",
+   "correction": "",
+   "evidence": ""
+  }
+ ],
+ "codeStub": "// Timed Deflection with Spam-Decay (60fps ticks)\nexport function evaluateDeflect(pressTick: number, hitTick: number, recentPresses: number) {\n  const windowFrames = Math.max(4, Math.round(12 / Math.pow(1.6, recentPresses)));\n  const delta = hitTick - pressTick;\n  if (delta >= 0 && delta <= windowFrames) return { result: 'PERFECT_DEFLECT', hitstop: 4, postureDmg: 35 };\n  if (delta > windowFrames && delta <= windowFrames + 12) return { result: 'BLOCK_CHIP', hitstop: 2, postureDmg: 10 };\n  return { result: 'WHIFF_PUNISHABLE', recoveryFrames: 22 };\n}",
+ "markdown": "mechanics/parry-deflection.md"
+}

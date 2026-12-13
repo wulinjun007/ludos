@@ -1,0 +1,303 @@
+{
+ "kind": "heuristic-rules",
+ "calibrated": false,
+ "note": "这 8 条规则是人工编写的启发式，没有用独立案例校准过。",
+ "rules": [
+  {
+   "id": "turtling-stalemate",
+   "name": "龟缩拖延",
+   "enName": "Turtling stalemate",
+   "severity": "critical",
+   "summary": "免费的被动续航，叠上高代价的损失或消耗，而没有任何机制奖励进攻：等待就成了最优解。",
+   "all": [
+    {
+     "key": "free-sustain",
+     "label": "零成本续航",
+     "any": [
+      "passive-regen"
+     ]
+    },
+    {
+     "key": "pressure",
+     "label": "高代价的损失或消耗",
+     "any": [
+      "permadeath-run",
+      "extraction-wipe",
+      "corpse-run-tension",
+      "attrition-checkpoint",
+      "stamina-commitment",
+      "oxygen-depth-tether"
+     ]
+    }
+   ],
+   "none": {
+    "key": "aggression",
+    "label": "奖励进攻的机制",
+    "any": [
+     "push-forward-sustain",
+     "rally-regain",
+     "combo-decay-meter",
+     "shrinking-zone",
+     "posture-gauge"
+    ]
+   },
+   "example": "《DOOM》(2016) 的开发团队公开讲过，早期版本的战斗节奏偏保守，最终版改为“进攻换资源”。"
+  },
+  {
+   "id": "post-decision-rng-stakes",
+   "name": "高代价叠输出随机",
+   "enName": "Stakes on post-decision randomness",
+   "severity": "critical",
+   "summary": "玩家已经做出决定，结果再由掷骰决定；一旦失手代价不可逆。玩家会把失败归因于系统而不是自己。",
+   "all": [
+    {
+     "key": "post-rng",
+     "label": "决策后的随机结算",
+     "any": [
+      "output-rng-crit"
+     ]
+    },
+    {
+     "key": "stakes",
+     "label": "不可逆的高代价",
+     "any": [
+      "permadeath-run",
+      "extraction-wipe",
+      "corpse-run-tension",
+      "stress-affliction-spiral"
+     ]
+    }
+   ],
+   "none": {
+    "key": "mitigation",
+    "label": "随机缓冲",
+    "any": [
+     "visible-enemy-intent",
+     "deterministic-preview",
+     "pseudo-random-prd",
+     "meta-insurance-floor"
+    ]
+   },
+   "example": "《XCOM》系列“高命中率连续落空”的挫败感是玩家社区长期讨论的话题；《Into the Breach》公开全部敌方攻击并去掉命中判定。"
+  },
+  {
+   "id": "sinkless-growth",
+   "name": "只增不减的经济",
+   "enName": "Sinkless growth",
+   "severity": "critical",
+   "summary": "产出和流动性很强，财富又能长期沉淀，却没有任何东西被真正消耗掉。存量只会越积越多。",
+   "all": [
+    {
+     "key": "faucet",
+     "label": "强流动性或无上限产出",
+     "any": [
+      "free-market-auction",
+      "automation-belt-throughput"
+     ]
+    },
+    {
+     "key": "persist",
+     "label": "跨局沉淀的财富",
+     "any": [
+      "meta-progression-unlock",
+      "interest-compound-economy"
+     ]
+    }
+   ],
+   "none": {
+    "key": "sink",
+    "label": "不可逆的回收",
+    "any": [
+     "hard-resource-sink",
+     "extraction-wipe",
+     "permadeath-run",
+     "seasonal-ladder-reset",
+     "durability-attrition"
+    ]
+   },
+   "example": "《暗黑破坏神 III》2012 年上线时的拍卖行削弱了“自己打宝”的动机，两年后被移除。"
+  },
+  {
+   "id": "dual-channel-overload",
+   "name": "帧操作叠规划负荷",
+   "enName": "Dual-channel overload",
+   "severity": "high",
+   "summary": "一边要求毫秒级的实时操作，一边要求高负荷的实时规划，两件事挤在同一个时间窗里。",
+   "all": [
+    {
+     "key": "frame",
+     "label": "毫秒级实时操作",
+     "any": [
+      "parry-deflection",
+      "iframes-dodge-roll",
+      "hitstop-cancel-chain",
+      "commitment-animation"
+     ]
+    },
+    {
+     "key": "planning",
+     "label": "高负荷的实时规划",
+     "any": [
+      "deckbuilding-cycle",
+      "rule-as-object-logic",
+      "cognitive-rule-escalation",
+      "automation-belt-throughput",
+      "socket-combinatorics"
+     ]
+    }
+   ],
+   "none": {
+    "key": "separation",
+    "label": "时间通道隔离",
+    "any": [
+     "tactical-time-dilation",
+     "turn-based-phase-split"
+    ]
+   },
+   "example": "《Transistor》用可暂停的规划模式把“选技能”和“走位躲打”分成两个阶段。"
+  },
+  {
+   "id": "positive-feedback-runaway",
+   "name": "正反馈失控",
+   "enName": "Positive feedback runaway",
+   "severity": "high",
+   "summary": "优势会自我放大，又处在零和对抗里，没有任何机制替落后的一方踩刹车。开局的小差距会在中期决定整局。",
+   "all": [
+    {
+     "key": "gain",
+     "label": "自我放大的增长",
+     "any": [
+      "exponential-multiplier-scaling",
+      "interest-compound-economy",
+      "kill-snowball-bounty"
+     ]
+    },
+    {
+     "key": "contest",
+     "label": "零和对抗",
+     "any": [
+      "pvp-zero-sum-duel",
+      "elixir-positive-trade"
+     ]
+    }
+   ],
+   "none": {
+    "key": "damping",
+    "label": "负反馈",
+    "any": [
+     "rubber-banding-comeback",
+     "bounty-shutdown-sink",
+     "shared-pool-draft",
+     "ai-director-pacing"
+    ]
+   },
+   "example": "MOBA 类游戏后来普遍加入“终结赏金”和连败补贴，用来对冲前期的击杀滚雪球。"
+  },
+  {
+   "id": "skill-floor-cliff",
+   "name": "新手断崖",
+   "enName": "Skill-floor cliff",
+   "severity": "medium",
+   "summary": "操作要求很严，失误代价又很重，却没有任何宽容或引导。新玩家在学会之前就被反复惩罚。",
+   "all": [
+    {
+     "key": "execution",
+     "label": "严格的操作要求",
+     "any": [
+      "parry-deflection",
+      "commitment-animation",
+      "iframes-dodge-roll"
+     ]
+    },
+    {
+     "key": "punish",
+     "label": "严厉的失误代价",
+     "any": [
+      "permadeath-run",
+      "corpse-run-tension",
+      "extraction-wipe"
+     ]
+    }
+   ],
+   "none": {
+    "key": "forgiveness",
+    "label": "宽容与引导",
+    "any": [
+     "coyote-input-buffer",
+     "telegraphed-windup",
+     "meta-progression-unlock",
+     "visible-enemy-intent"
+    ]
+   },
+   "example": "《黑暗之魂 II》把翻滚无敌帧与“适应力”属性挂钩且不在游戏内说明，常被拿来讨论上手门槛问题。"
+  },
+  {
+   "id": "sustain-standoff",
+   "name": "续航压过爆发",
+   "enName": "Sustain standoff",
+   "severity": "high",
+   "summary": "持续治疗或护盾的恢复速度超过常规爆发输出，又处在对抗里，谁也打不死谁。",
+   "all": [
+    {
+     "key": "team-sustain",
+     "label": "持续治疗或护盾",
+     "any": [
+      "role-trinity-synergy",
+      "passive-regen"
+     ]
+    },
+    {
+     "key": "pvp",
+     "label": "对抗性目标",
+     "any": [
+      "pvp-zero-sum-duel",
+      "objective-zone-control"
+     ]
+    }
+   ],
+   "none": {
+    "key": "anti-heal",
+    "label": "压制续航的手段",
+    "any": [
+     "anti-heal-attrition",
+     "shrinking-zone"
+    ]
+   },
+   "example": "《守望先锋》2018 至 2019 年的“GOATS”阵容以持续治疗压过爆发输出，是后来引入职责队列的背景之一。"
+  },
+  {
+   "id": "loot-drought",
+   "name": "刷宝枯竭",
+   "enName": "Loot drought",
+   "severity": "high",
+   "summary": "核心循环靠随机掉落驱动，养成线又很长，却没有保底或确定性转化。运气差的玩家长时间看不到任何进度。",
+   "all": [
+    {
+     "key": "loot",
+     "label": "随机掉落驱动",
+     "any": [
+      "loot-tier-gacha"
+     ]
+    },
+    {
+     "key": "long-tail",
+     "label": "长线养成",
+     "any": [
+      "meta-progression-unlock",
+      "attrition-checkpoint"
+     ]
+    }
+   ],
+   "none": {
+    "key": "safety",
+    "label": "保底或确定性转化",
+    "any": [
+     "soft-pity-curve",
+     "deterministic-crafting-converter",
+     "pseudo-random-prd"
+    ]
+   },
+   "example": "《圣歌》(Anthem) 发售初期因掉落与养成节奏引发大量玩家不满。"
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "id": "stress-affliction-spiral",
+ "name": "压力与崩溃",
+ "enName": "Sanity / Stress & Affliction Spiral",
+ "layer": "L3",
+ "category": "随机",
+ "mda": [
+  "Narrative",
+  "Challenge",
+  "Sensation"
+ ],
+ "genreDNA": [
+  "Dark-RPG",
+  "Horror",
+  "Survival",
+  "Roguelike"
+ ],
+ "problemSolved": "角色除了血量还有一条压力值，压力满了会出问题，恐惧也会成为战术的一部分。",
+ "formalSpec": {
+  "verb": "ACCUMULATE_STRESS(0..100) -> RESOLVE_CHECK(75% Affliction / 25% Virtue)",
+  "inputSignal": "黑暗、暴击、队友惨状持续抬升第二血条（压力）；满 100 触发信念检定：大概率堕入折磨（自残/拒疗/骂队友连环加压），极小概率觉醒美德逆转绝境。",
+  "stateTransition": "Calm -> Stressed(100) -> [25% Virtue(HeroicTurnaround) | 75% Affliction(ContagiousSpiral)]",
+  "resourceFlow": "Machinations: StressSource -> Threshold100 -> PositiveFeedbackCollapse OR RareComeback"
+ },
+ "parameters": [
+  {
+   "key": "virtueChance",
+   "label": "绝境觉醒美德概率",
+   "range": {
+    "text": "20% – 25%",
+    "status": "pending"
+   },
+   "reference": {
+    "text": "Darkest Dungeon 25% 觉醒率创造无数主播名场面记忆",
+    "status": "pending",
+    "correction": ""
+   }
+  },
+  {
+   "key": "heartAttackCap",
+   "label": "二次满压致死线",
+   "range": {
+    "text": "200 点压力触发心脏病骤停",
+    "status": "pending"
+   },
+   "reference": {
+    "text": "防止玩家无视压力条纯堆血量",
+    "status": "pending",
+    "correction": ""
+   }
+  }
+ ],
+ "synergies": [
+  "turn-based-phase-split",
+  "permadeath-run",
+  "cognitive-rule-escalation"
+ ],
+ "conflicts": [
+  "output-rng-crit"
+ ],
+ "degenerateTrap": "若压力螺旋完全无法中途逆转且暴击叠压太快，玩家会感到被系统按在地上看演出，毫无操控感。",
+ "counterPatch": "设置明确的「扎营减压技能 + 压力怪优先级目标（后排先杀法）+ 可主动放弃撤退保人」逃生阀。",
+ "killCriteria": "玩家在冒险中途因权衡压力风险而主动策略撤退的比例达到 15%–30%。",
+ "lineage": [
+  {
+   "year": {
+    "value": 2002,
+    "status": "pending"
+   },
+   "game": "Eternal Darkness",
+   "mutation": {
+    "text": "任天堂专利理智值(US6935954B2)，低理智触发假蓝屏/删档幻觉",
+    "status": "pending"
+   }
+  },
+  {
+   "year": {
+    "value": 2016,
+    "status": "pending"
+   },
+   "game": "Darkest Dungeon 暗黑地牢",
+   "mutation": {
+    "text": "把压力检定做成团队传染型战术正反馈循环与反英雄叙事",
+    "status": "pending"
+   }
+  }
+ ],
+ "primarySources": [
+  "US Patent US6935954B2 (Nintendo / Silicon Knights Sanity Meter System)",
+  "GDC 2016 Chris Bourassa & Tyler Sigman《Darkest Dungeon: A Design Postmortem》"
+ ],
+ "review": "ai-draft",
+ "layerName": "信息与不确定性",
+ "sources": [
+  {
+   "text": "US Patent US6935954B2 (Nintendo / Silicon Knights Sanity Meter System)",
+   "status": "pending",
+   "correction": "",
+   "evidence": ""
+  },
+  {
+   "text": "GDC 2016 Chris Bourassa & Tyler Sigman《Darkest Dungeon: A Design Postmortem》",
+   "status": "pending",
+   "correction": "",
+   "evidence": ""
+  }
+ ],
+ "codeStub": "export function resolveStressCheck(hero: Hero): 'VIRTUE' | 'AFFLICTION' {\n  const outcome = Math.random() < (0.25 + hero.virtueBonus) ? 'VIRTUE' : 'AFFLICTION';\n  hero.state = outcome;\n  return outcome;\n}",
+ "markdown": "mechanics/stress-affliction-spiral.md"
+}

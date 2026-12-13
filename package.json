@@ -1,0 +1,15 @@
+{
+  "name": "ludos-lexicon",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "LUDOS — 游戏玩法知识库（零依赖静态站点生成器）",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "build": "node build.mjs",
+    "serve": "node scripts/serve.mjs",
+    "test": "node --test",
+    "resources": "node scripts/build-resources.mjs",
+    "verify:merge": "node scripts/merge-verification.mjs"
+  }
+}

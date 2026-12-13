@@ -1,0 +1,134 @@
+{
+ "id": "hitstop-cancel-chain",
+ "name": "顿帧与连招取消",
+ "enName": "Hitstop, Cancel Routes & Juice",
+ "layer": "L0",
+ "category": "打击感",
+ "mda": [
+  "Sensation",
+  "Expression"
+ ],
+ "genreDNA": [
+  "Fighting",
+  "Character-Action",
+  "Platformer",
+  "Beat-em-up"
+ ],
+ "problemSolved": "命中的瞬间画面停一下，再允许接下一招，打击感和连招空间都从这里来。",
+ "formalSpec": {
+  "verb": "FREEZE_ON_IMPACT(frames) + CANCEL_BRANCH(cancel_window)",
+  "inputSignal": "命中瞬间冻结攻守双方的动画步进(3–12f)，并在冻结结束帧立刻读取预先缓冲的派生指令。",
+  "stateTransition": "AttackActive -> HitConfirmed -> HitstopFreeze(N frames) -> [CancelInput? NextMove : Recovery]",
+  "resourceFlow": "Machinations: HitConfirm(Trigger) -> TimeBudget(Hitstop) -> ExpressionDepth(CancelTree)"
+ },
+ "parameters": [
+  {
+   "key": "hitstopLight",
+   "label": "轻击顿帧",
+   "range": {
+    "text": "2 – 5f",
+    "status": "pending"
+   },
+   "reference": {
+    "text": "Hollow Knight: ~4f | Devil May Cry 5: 3f 轻击 / 9f 重击",
+    "status": "pending",
+    "correction": ""
+   }
+  },
+  {
+   "key": "hitstopHeavy",
+   "label": "重击/终结顿帧",
+   "range": {
+    "text": "6 – 14f",
+    "status": "pending"
+   },
+   "reference": {
+    "text": "Monster Hunter 大剑真蓄力: 12–15f | Smash Bros: 随击飞值缩放",
+    "status": "pending",
+    "correction": ""
+   }
+  },
+  {
+   "key": "cancelHierarchy",
+   "label": "取消优先级阶梯",
+   "range": {
+    "text": "普攻→特殊技→闪避/跳跃→必杀",
+    "status": "pending"
+   },
+   "reference": {
+    "text": "Bayonetta Dodge Offset 闪避保连段",
+    "status": "pending",
+    "correction": ""
+   }
+  }
+ ],
+ "synergies": [
+  "parry-deflection",
+  "coyote-input-buffer",
+  "combo-decay-meter",
+  "part-break-stagger"
+ ],
+ "conflicts": [
+  "deckbuilding-cycle"
+ ],
+ "degenerateTrap": "多人联机中全局暂停顿帧会破坏其他玩家体感；顿帧过长(>18f)则让操作显得卡顿迟滞。",
+ "counterPatch": "仅冻结受击者与攻击者的局部骨骼动画(Local Hitstop)，保持相机微震、粒子飞溅与背景世界继续流动。",
+ "killCriteria": "盲测 A/B 版本（0f 顿帧 vs 5f 局部顿帧+微抖动），玩家主观打击感评分提升应 ≥ 35%。",
+ "lineage": [
+  {
+   "year": {
+    "value": 1991,
+    "status": "pending"
+   },
+   "game": "Street Fighter II",
+   "mutation": {
+    "text": "命中停顿与取消必杀技 (Special Cancel) 奠定动作语法",
+    "status": "pending"
+   }
+  },
+  {
+   "year": {
+    "value": 2001,
+    "status": "pending"
+   },
+   "game": "Devil May Cry",
+   "mutation": {
+    "text": "把格斗取消树带入 3D 动作，演化出浮空连段与风格评分",
+    "status": "pending"
+   }
+  },
+  {
+   "year": {
+    "value": 2009,
+    "status": "pending"
+   },
+   "game": "Bayonetta",
+   "mutation": {
+    "text": "Dodge Offset 机制允许闪避不中断普攻段数",
+    "status": "pending"
+   }
+  }
+ ],
+ "primarySources": [
+  "Masahiro Sakurai《Creating Games》YouTube Series: Hitstop & Animation Frames",
+  "Jan Willem Nijman (Vlambeer)《The Art of Screenshake》GDC/Indigo Talk"
+ ],
+ "review": "ai-draft",
+ "layerName": "核心动词与手感",
+ "sources": [
+  {
+   "text": "Masahiro Sakurai《Creating Games》YouTube Series: Hitstop & Animation Frames",
+   "status": "pending",
+   "correction": "",
+   "evidence": ""
+  },
+  {
+   "text": "Jan Willem Nijman (Vlambeer)《The Art of Screenshake》GDC/Indigo Talk",
+   "status": "pending",
+   "correction": "",
+   "evidence": ""
+  }
+ ],
+ "codeStub": "export function applyHitstop(attacker: Entity, target: Entity, impactWeight: number) {\n  const frames = Math.min(14, Math.max(2, Math.round(impactWeight * 3.5)));\n  attacker.localFreezeFrames = frames;\n  target.localFreezeFrames = frames + 1; // 1f asymmetry amplifies impact feel\n  camera.addTrauma(Math.min(0.65, impactWeight * 0.15));\n}",
+ "markdown": "mechanics/hitstop-cancel-chain.md"
+}

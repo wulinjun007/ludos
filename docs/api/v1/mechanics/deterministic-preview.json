@@ -1,0 +1,96 @@
+{
+ "id": "deterministic-preview",
+ "name": "结果预览",
+ "enName": "Deterministic Outcome Preview",
+ "layer": "L3",
+ "category": "信息透明",
+ "mda": [
+  "Challenge",
+  "Discovery"
+ ],
+ "genreDNA": [
+  "Tactics",
+  "Puzzle",
+  "Strategy"
+ ],
+ "problemSolved": "按确认之前就把结果画出来，包括连锁和误伤，玩家不用猜规则。",
+ "formalSpec": {
+  "verb": "SIMULATE_DRY_RUN(action) -> RENDER_GHOST_OUTCOME()",
+  "inputSignal": "鼠标悬停预览技能时，运行零副作用克隆状态机，高亮显示被击退撞墙扣血、连锁点燃甚至致死骷髅标。",
+  "stateTransition": "HoverAction -> CloneStateAndStep() -> RenderExactPreview -> PlayerConfirmsOrCancels",
+  "resourceFlow": "Machinations: RuleComplexity -> DryRunSandbox -> ZeroMisclickFrustration"
+ },
+ "parameters": [
+  {
+   "key": "previewDepth",
+   "label": "连锁预演深度",
+   "range": {
+    "text": "完整物理击退 + 地形交互 + 斩杀预测",
+    "status": "pending"
+   },
+   "reference": {
+    "text": "Into the Breach / Tactical Breach Wizards 甚至配套无限悔棋",
+    "status": "pending",
+    "correction": ""
+   }
+  }
+ ],
+ "synergies": [
+  "visible-enemy-intent",
+  "turn-based-phase-split",
+  "rule-as-object-logic",
+  "chemistry-state-engine"
+ ],
+ "conflicts": [
+  "output-rng-crit"
+ ],
+ "degenerateTrap": "如果系统同时混入随机暴击，预演结果与实际执行不符会立刻摧毁玩家信任。",
+ "counterPatch": "确定性预演必须搭配 100% 确定性输出结算，或明确区分「保底必杀线」与「浮动区间」。",
+ "killCriteria": "因“没看懂规则导致误操作”的悔棋/重开率降至 < 2%。",
+ "lineage": [
+  {
+   "year": {
+    "value": 2018,
+    "status": "pending"
+   },
+   "game": "Into the Breach",
+   "mutation": {
+    "text": "把位移和连锁的结果完全画出来，后来很多回合制和预览功能都参照它",
+    "status": "pending"
+   }
+  },
+  {
+   "year": {
+    "value": 2024,
+    "status": "pending"
+   },
+   "game": "Tactical Breach Wizards",
+   "mutation": {
+    "text": "把“无限免费试错预演”直接升格成核心解谜循环",
+    "status": "pending"
+   }
+  }
+ ],
+ "primarySources": [
+  "Tom Francis《Tactical Breach Wizards》Rewind & Preview UX DevLog",
+  "Subset Games Into the Breach UI Clarity Case Study"
+ ],
+ "review": "ai-draft",
+ "layerName": "信息与不确定性",
+ "sources": [
+  {
+   "text": "Tom Francis《Tactical Breach Wizards》Rewind & Preview UX DevLog",
+   "status": "pending",
+   "correction": "",
+   "evidence": ""
+  },
+  {
+   "text": "Subset Games Into the Breach UI Clarity Case Study",
+   "status": "pending",
+   "correction": "",
+   "evidence": ""
+  }
+ ],
+ "codeStub": "export function previewAction(world: WorldState, action: Action): WorldDiff {\n  const ghost = structuredClone(world);\n  applyActionDeterministically(ghost, action);\n  return diffStates(world, ghost);\n}",
+ "markdown": "mechanics/deterministic-preview.md"
+}

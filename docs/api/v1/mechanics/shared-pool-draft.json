@@ -1,0 +1,94 @@
+{
+ "id": "shared-pool-draft",
+ "name": "共享卡池",
+ "enName": "Shared-Pool Drafting & Self-Balancing Meta",
+ "layer": "L3",
+ "category": "博弈",
+ "mda": [
+  "Challenge",
+  "Fellowship",
+  "Discovery"
+ ],
+ "genreDNA": [
+  "Auto-Battler",
+  "Draft-Card",
+  "Boardgame"
+ ],
+ "problemSolved": "所有玩家从同一个卡池里抽卡，抢同一个套路的人越多，每个人抽到的概率越低。",
+ "formalSpec": {
+  "verb": "DRAW_FROM_SHARED_URN(pool_counts) -> REDUCE_SUPPLY_FOR_ALL",
+  "inputSignal": "全场 8 名玩家从同一个有限棋子池抽卡（如 5 费卡全池仅 9 张）；侦查发现 3 家同行时，反向走冷门阵容反而轻松三星。",
+  "stateTransition": "ScoutOpponents -> DetectContestedBuild -> PivotToOpenLine -> HigherRollOdds",
+  "resourceFlow": "Machinations: FiniteSharedPool -> NegativeFeedback(CrowdingPenalty) -> DynamicMetaDiversity"
+ },
+ "parameters": [
+  {
+   "key": "poolSizesByTier",
+   "label": "各费卡池总量",
+   "range": {
+    "text": "1费:30 / 2费:25 / 3费:18 / 4费:10 / 5费:9",
+    "status": "pending"
+   },
+   "reference": {
+    "text": "TFT Set 10+ 精准卡池数确保 5 费三星极难被两家同时追出",
+    "status": "pending",
+    "correction": ""
+   }
+  }
+ ],
+ "synergies": [
+  "interest-compound-economy",
+  "turn-based-phase-split",
+  "rubber-banding-comeback"
+ ],
+ "conflicts": [],
+ "degenerateTrap": "如果版本某单一阵容强度超模 30% 以上，即使 4 家硬抢仍能包揽前四，共享池自平衡就会失效。",
+ "counterPatch": "确保冷门三星四费阵容的理论强度压制两家互卡的两星热门阵容，并让侦查切屏操作 0.2 秒丝滑顺畅。",
+ "killCriteria": "单场 8 人对局中最终前 4 名阵容重叠度 < 25%，主流环境不存在单一阵容出场率 > 35%。",
+ "lineage": [
+  {
+   "year": {
+    "value": 1993,
+    "status": "pending"
+   },
+   "game": "Magic: The Gathering Booster Draft",
+   "mutation": {
+    "text": "轮抽信息信号传递奠定共享池博弈理论",
+    "status": "pending"
+   }
+  },
+  {
+   "year": {
+    "value": 2019,
+    "status": "pending"
+   },
+   "game": "Dota Auto Chess / TFT",
+   "mutation": {
+    "text": "把有限共享牌池做成 8 人实时经济博弈大逃杀",
+    "status": "pending"
+   }
+  }
+ ],
+ "primarySources": [
+  "Riot Games TFT Bag Size & Odds Table by Level (Published Official Reference)",
+  "MTG Drafting Signal Theory (Ben Stark / Sam Black)"
+ ],
+ "review": "ai-draft",
+ "layerName": "信息与不确定性",
+ "sources": [
+  {
+   "text": "Riot Games TFT Bag Size & Odds Table by Level (Published Official Reference)",
+   "status": "pending",
+   "correction": "",
+   "evidence": ""
+  },
+  {
+   "text": "MTG Drafting Signal Theory (Ben Stark / Sam Black)",
+   "status": "pending",
+   "correction": "",
+   "evidence": ""
+  }
+ ],
+ "codeStub": "export function drawFromSharedPool(pool: Record<string, number>, tierKeys: string[]): string {\n  const total = tierKeys.reduce((s, k) => s + pool[k], 0);\n  let r = Math.random() * total;\n  for (const k of tierKeys) { r -= pool[k]; if (r <= 0) { pool[k]--; return k; } }\n  return tierKeys[0];\n}",
+ "markdown": "mechanics/shared-pool-draft.md"
+}

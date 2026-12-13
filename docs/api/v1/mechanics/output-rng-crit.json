@@ -1,0 +1,112 @@
+{
+ "id": "output-rng-crit",
+ "name": "决策后随机",
+ "enName": "Output Randomness (Post-Decision Roll)",
+ "layer": "L3",
+ "category": "随机",
+ "mda": [
+  "Sensation",
+  "Narrative",
+  "Challenge"
+ ],
+ "genreDNA": [
+  "Tactics",
+  "RPG",
+  "MOBA",
+  "Tabletop"
+ ],
+ "problemSolved": "随机发生在做决定之后（命中、暴击），同一套操作可能出不同的结果。",
+ "formalSpec": {
+  "verb": "CHOOSE_ACTION() -> ROLL_OUTCOME(p_hit, p_crit)",
+  "inputSignal": "玩家锁定目标并提交指令后，系统抽取随机数判定命中、未命中或暴击倍率。",
+  "stateTransition": "PlayerCommits -> RNGRoll -> [Hit/Crit: HighDrama | Miss: PlanShattered]",
+  "resourceFlow": "Machinations: PlayerDecision -> StochasticGate(Post-Choice) -> HighVariancePayoff"
+ },
+ "parameters": [
+  {
+   "key": "varianceBand",
+   "label": "安全方差边界",
+   "range": {
+    "text": "±15% 浮动 或 暴击 1.5x–2.0x",
+    "status": "pending"
+   },
+   "reference": {
+    "text": "小方差增戏剧性；二元 0%/100% 命中极易引发暴怒",
+    "status": "pending",
+    "correction": ""
+   }
+  },
+  {
+   "key": "psychologicalBias",
+   "label": "人类概率错觉修正",
+   "range": {
+    "text": "Fire Emblem 2RN 双骰均值系统",
+    "status": "pending"
+   },
+   "reference": {
+    "text": "显示 85% 实际命中 95.3%，贴合人类主观体感",
+    "status": "pending",
+    "correction": ""
+   }
+  }
+ ],
+ "synergies": [
+  "pseudo-random-prd",
+  "stress-affliction-spiral",
+  "meta-insurance-floor"
+ ],
+ "conflicts": [
+  "permadeath-run",
+  "extraction-wipe",
+  "parry-deflection"
+ ],
+ "degenerateTrap": "与永久死亡或一击必杀叠加时，95% 贴脸 Miss 会直接摧毁玩家的因果正义感（经典 XCOM 梗）。",
+ "counterPatch": "改用 Fire Emblem 2RN 双骰加权 / Dota 2 伪随机分布(PRD) / 或取消 Miss 改为“擦伤半伤 vs 全伤”。",
+ "killCriteria": "玩家连续遭遇 ≥ 2 次“高概率(>85%)完全落空且致死”的极端事件比例必须 < 0.5%。",
+ "lineage": [
+  {
+   "year": {
+    "value": 1974,
+    "status": "pending"
+   },
+   "game": "Dungeons & Dragons",
+   "mutation": {
+    "text": "D20 检定成了后来 RPG 里输出随机的源头",
+    "status": "pending"
+   }
+  },
+  {
+   "year": {
+    "value": 2002,
+    "status": "pending"
+   },
+   "game": "Fire Emblem 封印之剑",
+   "mutation": {
+    "text": "发明隐藏 2RN 双随机数取均值机制，驯服人类概率直觉偏差",
+    "status": "pending"
+   }
+  }
+ ],
+ "primarySources": [
+  "Serenes Forest: Fire Emblem True Hit (2RN) Probability Distribution Table",
+  "Sid Meier GDC 2010《Everything You Know Is Wrong》on Player Probability Psychology"
+ ],
+ "review": "ai-draft",
+ "layerName": "信息与不确定性",
+ "sources": [
+  {
+   "text": "Serenes Forest: Fire Emblem True Hit (2RN) Probability Distribution Table",
+   "status": "pending",
+   "correction": "",
+   "evidence": ""
+  },
+  {
+   "text": "Sid Meier GDC 2010《Everything You Know Is Wrong》on Player Probability Psychology",
+   "status": "pending",
+   "correction": "",
+   "evidence": ""
+  }
+ ],
+ "codeStub": "// Fire Emblem 2RN True-Hit: rolls 2 numbers and averages them to bend extreme frustration\nexport function rollTrueHit2RN(displayedChance: number): boolean {\n  const avgRoll = (Math.random() * 100 + Math.random() * 100) / 2;\n  return avgRoll < displayedChance;\n}",
+ "markdown": "mechanics/output-rng-crit.md"
+}

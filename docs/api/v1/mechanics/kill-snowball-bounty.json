@@ -1,0 +1,93 @@
+{
+ "id": "kill-snowball-bounty",
+ "name": "击杀滚雪球",
+ "enName": "Kill-Snowball & Tempo Lead Amplification",
+ "layer": "L5",
+ "category": "对抗平衡",
+ "mda": [
+  "Fantasy",
+  "Challenge"
+ ],
+ "genreDNA": [
+  "MOBA",
+  "FPS-Economy",
+  "Battle-Royale"
+ ],
+ "problemSolved": "让前期打出的优势变成实打实的装备和等级领先，胜方滚起来，对局也因此能结束。",
+ "formalSpec": {
+  "verb": "ON_KILL() => GOLD_BURST + XP_DENY -> HIGHER_STATS -> EASIER_NEXT_KILL",
+  "inputSignal": "击杀对手不仅直接获得金币/经济，还剥夺对方发育时间与兵线经验，加速优势滚大。",
+  "stateTransition": "EvenLane -> SoloKill -> ItemSpike -> MapControl -> ThreatenCloseout",
+  "resourceFlow": "Machinations: Lead(Δx) -> PositiveFeedback(K>1) -> AcceleratedWinCondition"
+ },
+ "parameters": [
+  {
+   "key": "killSwingGold",
+   "label": "单次击杀总经济差",
+   "range": {
+    "text": "300g 直接赏金 + ~250g 兵线损失",
+    "status": "pending"
+   },
+   "reference": {
+    "text": "CS2 手枪局赢下带来的长枪经济压制同样属于典型滚雪球",
+    "status": "pending",
+    "correction": ""
+   }
+  }
+ ],
+ "synergies": [
+  "bounty-shutdown-sink",
+  "rubber-banding-comeback",
+  "pvp-zero-sum-duel"
+ ],
+ "conflicts": [],
+ "degenerateTrap": "没有赏金回收与追赶阻尼的纯正反馈会让对局前 5 分钟定胜负，后 25 分钟变成毫无希望的垃圾折磨时间。",
+ "counterPatch": "必须成对绑定「连杀终结赏金(Shutdown Bounty)」+「CS2 阶梯连败经济补贴」+「后期复活时间拉长」。",
+ "killCriteria": "10 分钟领先 3000 经济方的最终胜率落在 72%–82% 之间（优势确实管用，但绝非 99% 毫无翻盘可能）。",
+ "lineage": [
+  {
+   "year": {
+    "value": 2000,
+    "status": "pending"
+   },
+   "game": "Counter-Strike",
+   "mutation": {
+    "text": "回合胜负金钱系统创造 Eco局/强起局深层战术节奏",
+    "status": "pending"
+   }
+  },
+  {
+   "year": {
+    "value": 2009,
+    "status": "pending"
+   },
+   "game": "League of Legends",
+   "mutation": {
+    "text": "前期靠击杀滚雪球，后期靠大龙留一个翻盘点，整局的节奏曲线被很多 MOBA 沿用",
+    "status": "pending"
+   }
+  }
+ ],
+ "primarySources": [
+  "Riot Games Snowballing & Game Length Telemetry Dev Blogs",
+  "Valve CS:GO 2019 Loss-Bonus Economy Overhaul Patch Notes"
+ ],
+ "review": "ai-draft",
+ "layerName": "长线、对抗与生态",
+ "sources": [
+  {
+   "text": "Riot Games Snowballing & Game Length Telemetry Dev Blogs",
+   "status": "pending",
+   "correction": "",
+   "evidence": ""
+  },
+  {
+   "text": "Valve CS:GO 2019 Loss-Bonus Economy Overhaul Patch Notes",
+   "status": "pending",
+   "correction": "",
+   "evidence": ""
+  }
+ ],
+ "codeStub": "export function calcKillAdvantage(baseBounty: number, deniedWaveGold: number, leadRatio: number) {\n  return baseBounty + deniedWaveGold; // Requires paired shutdown bounty to prevent runaway\n}",
+ "markdown": "mechanics/kill-snowball-bounty.md"
+}

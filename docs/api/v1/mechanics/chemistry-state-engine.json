@@ -1,0 +1,118 @@
+{
+ "id": "chemistry-state-engine",
+ "name": "元素与材质反应",
+ "enName": "Systemic Chemistry & Material State Engine",
+ "layer": "L1",
+ "category": "系统交互",
+ "mda": [
+  "Discovery",
+  "Expression"
+ ],
+ "genreDNA": [
+  "Immersive-Sim",
+  "Open-World",
+  "Sandbox",
+  "Roguelike"
+ ],
+ "problemSolved": "材质和元素之间按统一的规则互相反应，解法由玩家组合出来，不是脚本写死的。",
+ "formalSpec": {
+  "verb": "REACT(element_A, material_B, physics_state)",
+  "inputSignal": "万物挂载统一材质标签(木/金属/水/油/冰)与元素状态(火/电/风/湿)，由全局规则矩阵自动结算传导、燃烧、上升气流与连锁爆炸。",
+  "stateTransition": "Material(Wood)+Element(Fire) -> Burning -> Updraft(Wind) -> GliderLift",
+  "resourceFlow": "Machinations: N Elements × M Materials = N×M Emergent Converters"
+ },
+ "parameters": [
+  {
+   "key": "matrixSize",
+   "label": "元素 × 材质规则矩阵规模",
+   "range": {
+    "text": "4–6 元素 × 5–8 材质",
+    "status": "pending"
+   },
+   "reference": {
+    "text": "Zelda BOTW: 火/水/电/冰/风 × 木/金/水/草/冰",
+    "status": "pending",
+    "correction": ""
+   }
+  },
+  {
+   "key": "propagationRadius",
+   "label": "连锁传导半径与上限",
+   "range": {
+    "text": "限制递归深度防性能雪崩",
+    "status": "pending"
+   },
+   "reference": {
+    "text": "Divinity OS2 地形表面覆盖优先级队列",
+    "status": "pending",
+    "correction": ""
+   }
+  }
+ ],
+ "synergies": [
+  "sandbox-emergent-affordance",
+  "elemental-gauge-reaction",
+  "knowledge-gate-metroidbrainia"
+ ],
+ "conflicts": [],
+ "degenerateTrap": "若规则不具备现实直觉一致性（比如木箭能烧但木门烧不动），玩家会瞬间丧失探索信任；若无限连锁易引发帧率崩盘。",
+ "counterPatch": "严格遵守“乘法直觉法则”（所有同类材质必须响应同类元素）并对每帧连锁事件设传播上限与视觉清晰度分级。",
+ "killCriteria": "给 20 名玩家同一个营地关卡，独立产出的有效通关策略种数应 ≥ 5 种。",
+ "lineage": [
+  {
+   "year": {
+    "value": 2000,
+    "status": "pending"
+   },
+   "game": "Deus Ex",
+   "mutation": {
+    "text": "沉浸模拟开创系统化交互多解法范式",
+    "status": "pending"
+   }
+  },
+  {
+   "year": {
+    "value": 2017,
+    "status": "pending"
+   },
+   "game": "The Legend of Zelda: Breath of the Wild",
+   "mutation": {
+    "text": "GDC 公开「化学引擎 + 物理引擎」双轨乘法设计震撼业界",
+    "status": "pending"
+   }
+  },
+  {
+   "year": {
+    "value": 2019,
+    "status": "pending"
+   },
+   "game": "Noita",
+   "mutation": {
+    "text": "把化学反应用到逐个像素的物理模拟上",
+    "status": "pending"
+   }
+  }
+ ],
+ "primarySources": [
+  "GDC 2017 Fujibayashi / Takizawa / Dohta《Breaking Conventions with The Legend of Zelda: Breath of the Wild》",
+  "GDC 2019 Petri Purho《Exploring the Tech and Design of Noita》"
+ ],
+ "review": "ai-draft",
+ "layerName": "技能原子与微循环",
+ "sources": [
+  {
+   "text": "GDC 2017 Fujibayashi / Takizawa / Dohta《Breaking Conventions with The Legend of Zelda: Breath of the Wild》",
+   "status": "pending",
+   "correction": "",
+   "evidence": ""
+  },
+  {
+   "text": "GDC 2019 Petri Purho《Exploring the Tech and Design of Noita》",
+   "status": "pending",
+   "correction": "",
+   "evidence": ""
+  }
+ ],
+ "codeStub": "const CHEMISTRY_RULES: Record<string, Record<string, string>> = {\n  FIRE:  { WOOD: 'IGNITE_UPDRAFT', OIL: 'EXPLODE_RADIUS_4', ICE: 'MELT_TO_WATER' },\n  SHOCK: { WATER: 'AOE_CONDUCT_STUN', METAL: 'ARC_CHAIN_LIGHTNING' }\n};\nexport const resolveReaction = (el: string, mat: string) => CHEMISTRY_RULES[el]?.[mat] ?? 'NONE';",
+ "markdown": "mechanics/chemistry-state-engine.md"
+}

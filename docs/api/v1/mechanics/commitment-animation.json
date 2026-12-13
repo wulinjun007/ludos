@@ -1,0 +1,121 @@
+{
+ "id": "commitment-animation",
+ "name": "不可取消的出招",
+ "enName": "Animation Commitment",
+ "layer": "L0",
+ "category": "出招节奏",
+ "mda": [
+  "Challenge",
+  "Submission"
+ ],
+ "genreDNA": [
+  "Souls-like",
+  "Monster-Hunter",
+  "Fighting"
+ ],
+ "problemSolved": "出招后有一段时间不能取消，按之前要想清楚，不能闭着眼乱按。",
+ "formalSpec": {
+  "verb": "COMMIT_LOCK(move_duration_frames)",
+  "inputSignal": "按下攻击/喝药键后锁定移动与转向，直到动画到达规定恢复帧后才能切换状态。",
+  "stateTransition": "Idle -> CommittedStartup -> ActiveHitbox -> MandatoryRecovery -> Idle",
+  "resourceFlow": "Machinations: ActionChoice -> TimeLock(VulnerabilityWindow) -> HighDamagePayoff"
+ },
+ "parameters": [
+  {
+   "key": "totalCommitFrames",
+   "label": "总锁定帧数",
+   "range": {
+    "text": "24 – 90f (0.4–1.5s)",
+    "status": "pending"
+   },
+   "reference": {
+    "text": "Monster Hunter 大剑蓄力: ~75f | Dark Souls 喝元素瓶: ~95f",
+    "status": "pending",
+    "correction": ""
+   }
+  },
+  {
+   "key": "cancelThreshold",
+   "label": "最早翻滚取消点",
+   "range": {
+    "text": "总帧数的 75% – 90%",
+    "status": "pending"
+   },
+   "reference": {
+    "text": "Elden Ring 武器按类别分级锁定",
+    "status": "pending",
+    "correction": ""
+   }
+  }
+ ],
+ "synergies": [
+  "telegraphed-windup",
+  "stamina-commitment",
+  "iframes-dodge-roll",
+  "part-break-stagger"
+ ],
+ "conflicts": [
+  "deckbuilding-cycle",
+  "cognitive-rule-escalation"
+ ],
+ "degenerateTrap": "若输入缓冲队列过长（如 400ms+），玩家受击后仍会强制执行误按的第二次攻击，产生「按键吞吐/不听使唤」的极端烦躁。",
+ "counterPatch": "输入缓冲严格限制在 120–180ms 内，且角色进入受击硬直(Stagger)时立即清空旧缓冲队列。",
+ "killCriteria": "回放日志中「受击后 200ms 内误触发非预期出招」比率必须 < 3%。",
+ "lineage": [
+  {
+   "year": {
+    "value": 1986,
+    "status": "pending"
+   },
+   "game": "Castlevania",
+   "mutation": {
+    "text": "固定跳跃弧线与鞭击前摇，开创动作承诺设计先河",
+    "status": "pending"
+   }
+  },
+  {
+   "year": {
+    "value": 2004,
+    "status": "pending"
+   },
+   "game": "Monster Hunter",
+   "mutation": {
+    "text": "把动作承诺做深至怪物生态博弈，衍生预判走位学派",
+    "status": "pending"
+   }
+  },
+  {
+   "year": {
+    "value": 2011,
+    "status": "pending"
+   },
+   "game": "Dark Souls",
+   "mutation": {
+    "text": "连喝血瓶也做成有前摇和后摇的动作，留出可以被惩罚的空档",
+    "status": "pending"
+   }
+  }
+ ],
+ "primarySources": [
+  "FromSoftware Combat State Machine Analysis (Animation Cancel Flags)",
+  "GMTK《Why Dark Souls Combat Works》& Capcom MH Director Interviews"
+ ],
+ "review": "ai-draft",
+ "layerName": "核心动词与手感",
+ "sources": [
+  {
+   "text": "FromSoftware Combat State Machine Analysis (Animation Cancel Flags)",
+   "status": "pending",
+   "correction": "",
+   "evidence": ""
+  },
+  {
+   "text": "GMTK《Why Dark Souls Combat Works》& Capcom MH Director Interviews",
+   "status": "pending",
+   "correction": "",
+   "evidence": ""
+  }
+ ],
+ "codeStub": "export function canCancelMove(move: MoveState, currentFrame: number): boolean {\n  return currentFrame >= move.cancelUnlockFrame; // Strict commitment before unlock\n}",
+ "markdown": "mechanics/commitment-animation.md"
+}

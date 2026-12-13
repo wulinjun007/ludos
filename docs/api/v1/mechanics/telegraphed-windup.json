@@ -1,0 +1,108 @@
+{
+ "id": "telegraphed-windup",
+ "name": "攻击前摇与预警",
+ "enName": "Telegraphed Windup & Multi-Modal Signifiers",
+ "layer": "L0",
+ "category": "出招节奏",
+ "mda": [
+  "Challenge",
+  "Discovery"
+ ],
+ "genreDNA": [
+  "Action",
+  "Souls-like",
+  "Boss-Rush",
+  "MMO-Raid"
+ ],
+ "problemSolved": "敌人出手前给足够清楚的提示，玩家死了知道是自己没看懂，而不是被偷袭。",
+ "formalSpec": {
+  "verb": "SIGNAL_INTENT(silhouette, audio_cue, timing_beat)",
+  "inputSignal": "剪影夸张蓄力 + 独立高频音效 + 地面/武器闪光标识攻击属性（可弹反/不可防御/需跳跃）。",
+  "stateTransition": "Idle -> WindupTelegraph(>=300ms) -> FlashCue(150ms) -> ActiveStrike",
+  "resourceFlow": "Machinations: EnemyState -> Visual/AudioChannel -> PlayerMentalModel -> FairCounterplay"
+ },
+ "parameters": [
+  {
+   "key": "minReactableMs",
+   "label": "纯反应最低预警时长",
+   "range": {
+    "text": "300 – 650ms (18–39f)",
+    "status": "pending"
+   },
+   "reference": {
+    "text": "人类视觉反应极限 ~220ms，听觉 ~170ms；公平动作前摇通常 ≥ 350ms",
+    "status": "pending",
+    "correction": ""
+   }
+  },
+  {
+   "key": "channelRedundancy",
+   "label": "感官冗余通道",
+   "range": {
+    "text": "视觉剪影 + 音效 + 色彩编码",
+    "status": "pending"
+   },
+   "reference": {
+    "text": "Sekiro 红「危」字 + 特殊音效区分突刺/下段/投技",
+    "status": "pending",
+    "correction": ""
+   }
+  }
+ ],
+ "synergies": [
+  "parry-deflection",
+  "iframes-dodge-roll",
+  "commitment-animation",
+  "visible-enemy-intent"
+ ],
+ "conflicts": [],
+ "degenerateTrap": "过度使用“反直觉拖刀延迟帧(Delayed Tracking Swing)”会违背物理惯性直觉，让玩家不得不死背帧数表而非靠直觉阅读动作。",
+ "counterPatch": "前摇蓄力长度可变，但「挥击释放前的加速拐点+闪光/音效帧」必须保持固定物理节奏感。",
+ "killCriteria": "把战斗画面转成纯黑白剪影后，玩家仍能准确辨别 ≥ 85% 敌方招式类型。",
+ "lineage": [
+  {
+   "year": {
+    "value": 1987,
+    "status": "pending"
+   },
+   "game": "Punch-Out!!",
+   "mutation": {
+    "text": "像素眨眼与夸张蓄力开创 Boss 读招核心范式",
+    "status": "pending"
+   }
+  },
+  {
+   "year": {
+    "value": 2019,
+    "status": "pending"
+   },
+   "game": "Sekiro",
+   "mutation": {
+    "text": "危字三择（突刺看破/下段踩头/投技垫步）形成清晰猜拳符号系统",
+    "status": "pending"
+   }
+  }
+ ],
+ "primarySources": [
+  "GDC 2019《Combat Readability & Anticipation in Action Games》",
+  "Human Reaction Time Baseline (Visual 200-250ms, Auditory 150-190ms)"
+ ],
+ "review": "ai-draft",
+ "layerName": "核心动词与手感",
+ "sources": [
+  {
+   "text": "GDC 2019《Combat Readability & Anticipation in Action Games》",
+   "status": "pending",
+   "correction": "",
+   "evidence": ""
+  },
+  {
+   "text": "Human Reaction Time Baseline (Visual 200-250ms, Auditory 150-190ms)",
+   "status": "pending",
+   "correction": "",
+   "evidence": ""
+  }
+ ],
+ "codeStub": "export interface AttackTelegraph {\n  windupMs: number;        // Must be >= 320ms for reactable strikes\n  audioLeadMs: number;     // Trigger metallic cue ~180ms before active frame\n  unblockableType?: 'THRUST' | 'SWEEP' | 'GRAB';\n}",
+ "markdown": "mechanics/telegraphed-windup.md"
+}

@@ -1,0 +1,112 @@
+{
+ "id": "fog-of-war-vision",
+ "name": "战争迷雾",
+ "enName": "Fog of War & Vision Control Economy",
+ "layer": "L3",
+ "category": "信息",
+ "mda": [
+  "Challenge",
+  "Discovery",
+  "Narrative"
+ ],
+ "genreDNA": [
+  "RTS",
+  "MOBA",
+  "4X",
+  "Stealth",
+  "Extraction"
+ ],
+ "problemSolved": "看不见的地方需要花资源去侦察，信息本身成了可以争夺的东西。",
+ "formalSpec": {
+  "verb": "QUERY_VISIBILITY(pos) in {Unexplored, ExploredStale, ActiveSight}",
+  "inputSignal": "视野受地形高差、草丛、眼位/雷达半径限制；侦查本身需要付出单位成本或暴露风险。",
+  "stateTransition": "DarkFog -> SpendScout/Ward -> TemporaryIntel -> AmbushOrCounterRotate",
+  "resourceFlow": "Machinations: Resource(Ward/Scout) -> Converter(Vision) -> ReducedEntropy(IntelAdvantage)"
+ },
+ "parameters": [
+  {
+   "key": "visionResourceCap",
+   "label": "单人视野上限",
+   "range": {
+    "text": "3 假眼 + 1 真眼 (LoL) / 雷达能量 (SC2)",
+    "status": "pending"
+   },
+   "reference": {
+    "text": "限制视野全图点亮，确保抓单博弈永不消失",
+    "status": "pending",
+    "correction": ""
+   }
+  },
+  {
+   "key": "counterVision",
+   "label": "反视野手段",
+   "range": {
+    "text": "扫描 / 真眼 / 烟雾弹",
+    "status": "pending"
+   },
+   "reference": {
+    "text": "形成“插眼—排眼—蹲排眼”三层心理套娃",
+    "status": "pending",
+    "correction": ""
+   }
+  }
+ ],
+ "synergies": [
+  "pvp-zero-sum-duel",
+  "objective-zone-control",
+  "extraction-wipe",
+  "asymmetric-social-deduction"
+ ],
+ "conflicts": [
+  "passive-regen"
+ ],
+ "degenerateTrap": "若反侦查/视野成本失衡，要么全图亮如白昼无处伏击，要么漆黑一片变成纯运气撞脸秒杀。",
+ "counterPatch": "给关键战略目标设声波/倒计时全局提示，把视野竞争聚焦在关键要道与资源点周围。",
+ "killCriteria": "高段位对局中视野控制支出/击杀转化贡献与胜率呈现显著正相关(r > 0.45)，但低段位仍可清晰理解草丛盲区。",
+ "lineage": [
+  {
+   "year": {
+    "value": 1995,
+    "status": "pending"
+   },
+   "game": "Warcraft II / StarCraft",
+   "mutation": {
+    "text": "三态迷雾+高地视野差奠定 RTS 信息博弈基石",
+    "status": "pending"
+   }
+  },
+  {
+   "year": {
+    "value": 2009,
+    "status": "pending"
+   },
+   "game": "League of Legends / Dota 2",
+   "mutation": {
+    "text": "把饰品眼/真眼/诡计之雾打造成团队信息经济学核心",
+    "status": "pending"
+   }
+  }
+ ],
+ "primarySources": [
+  "StarCraft II High-Ground Vision & Scouting Theory (Liquipedia)",
+  "Riot Games Season 4 Vision Cap Overhaul Design Manifesto"
+ ],
+ "review": "ai-draft",
+ "layerName": "信息与不确定性",
+ "sources": [
+  {
+   "text": "StarCraft II High-Ground Vision & Scouting Theory (Liquipedia)",
+   "status": "pending",
+   "correction": "",
+   "evidence": ""
+  },
+  {
+   "text": "Riot Games Season 4 Vision Cap Overhaul Design Manifesto",
+   "status": "pending",
+   "correction": "",
+   "evidence": ""
+  }
+ ],
+ "codeStub": "export function canSee(observer: Unit, target: Unit, terrainHeight: number[][]): boolean {\n  const dist = Math.hypot(observer.x - target.x, observer.y - target.y);\n  return dist <= observer.visionRadius && terrainHeight[observer.y][observer.x] >= terrainHeight[target.y][target.x];\n}",
+ "markdown": "mechanics/fog-of-war-vision.md"
+}

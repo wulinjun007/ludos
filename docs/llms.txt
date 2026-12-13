@@ -1,0 +1,145 @@
+# LUDOS 游戏玩法知识库
+
+> 64 个核心玩法机制的结构化描述。全部内容为 AI 起草，未经人工评审；每条出处和数值都带核验状态。status 不是 confirmed 的内容不要当作事实。
+
+## 使用约定
+- 先读 /api/v1/mechanics.json 拿到编号列表，再按编号取单个条目。
+- 单个条目的 JSON 里，每个字段带 status：confirmed / corrected / not-found / unverifiable / pending。
+- 引用时带上编号和状态，例如 parry-deflection（未核验）。
+
+## 可选页面
+- [词库](lexicon/)
+- [组合反应堆](reactor/) 与 [规则 JSON](api/v1/rules.json)
+- [不确定性实验室](labs/uncertainty/)、[帧律沙盒](labs/timing/)
+- [资料库](resources/)（链接均经访问确认）
+- [方法与可信度](method/)
+- [数据状态 JSON](api/v1/status.json)
+
+## parry-deflection
+- [格挡与弹反 Parry & Timed Deflection](api/v1/mechanics/parry-deflection.md): L0 核心动词与手感。防守不再只是被动挨打：掐准时机挡下攻击，就能换来一次反击的机会。
+## iframes-dodge-roll
+- [闪避与翻滚 Invincibility-Frame (i-Frame) Dodge](api/v1/mechanics/iframes-dodge-roll.md): L0 核心动词与手感。翻滚或闪避的一小段时间里角色不会受伤，玩家靠掐准时机躲开大范围攻击。
+## hitstop-cancel-chain
+- [顿帧与连招取消 Hitstop, Cancel Routes & Juice](api/v1/mechanics/hitstop-cancel-chain.md): L0 核心动词与手感。命中的瞬间画面停一下，再允许接下一招，打击感和连招空间都从这里来。
+## commitment-animation
+- [不可取消的出招 Animation Commitment](api/v1/mechanics/commitment-animation.md): L0 核心动词与手感。出招后有一段时间不能取消，按之前要想清楚，不能闭着眼乱按。
+## coyote-input-buffer
+- [土狼时间与输入缓冲 Coyote Time, Input Buffering & Corner Correction](api/v1/mechanics/coyote-input-buffer.md): L0 核心动词与手感。刚离开平台的一瞬间还能跳，落地前按的跳跃也会生效，手感比物理判定更宽容。
+## telegraphed-windup
+- [攻击前摇与预警 Telegraphed Windup & Multi-Modal Signifiers](api/v1/mechanics/telegraphed-windup.md): L0 核心动词与手感。敌人出手前给足够清楚的提示，玩家死了知道是自己没看懂，而不是被偷袭。
+## stamina-commitment
+- [精力条 Shared Stamina Budget](api/v1/mechanics/stamina-commitment.md): L0 核心动词与手感。攻击、防御、闪避共用一条精力，玩家得决定什么时候贪一刀、什么时候收手。
+## momentum-portal-conservation
+- [动量保持 Momentum Conservation & Movement Chaining](api/v1/mechanics/momentum-portal-conservation.md): L0 核心动词与手感。跑、滑、跳之间保留速度，移动本身成为值得练的技术，而不只是赶路。
+## tactical-time-dilation
+- [子弹时间 Tactical Time Dilation & Active Pause](api/v1/mechanics/tactical-time-dilation.md): L0 核心动词与手感。需要规划的时候把时间放慢或停住，下完指令再回到实时执行。
+## auto-fire-movement-focus
+- [自动攻击与走位 Auto-Fire & Movement-Only Focus](api/v1/mechanics/auto-fire-movement-focus.md): L0 核心动词与手感。去掉瞄准和连按的负担，玩家只需要管走位和构筑三选一。
+## combo-decay-meter
+- [连击衰减与评分 Combo Decay & Style Rank Meter](api/v1/mechanics/combo-decay-meter.md): L0 核心动词与手感。连击分数会随时间往下掉，重复同一招加分很少，玩家得不停换招、保持进攻。
+## posture-gauge
+- [架势条与处决 Posture / Stagger Break Dual-Track Health](api/v1/mechanics/posture-gauge.md): L1 技能原子与微循环。持续压制会累积敌人的架势，打满就能处决，不用把高血量的 Boss 一点点磨死。
+## push-forward-sustain
+- [处决回血 Push-Forward Combat Sustain (Glory Kill Loop)](api/v1/mechanics/push-forward-sustain.md): L1 技能原子与微循环。残血时回血要靠近敌人处决，越缺血越得往前冲，躲起来回不了血。
+## rally-regain
+- [受击后反击回血 Rally / Regain Counter-Attack Window](api/v1/mechanics/rally-regain.md): L1 技能原子与微循环。让玩家挨打后不急着后退喝药，而是马上反击，把刚掉的血抢回来。
+## passive-regen
+- [脱战自动回血 Passive Out-of-Combat Regeneration](api/v1/mechanics/passive-regen.md): L1 技能原子与微循环。一段时间没受伤就自动回血，不用满地图找血包，每场战斗都能以满状态开始。
+## chemistry-state-engine
+- [元素与材质反应 Systemic Chemistry & Material State Engine](api/v1/mechanics/chemistry-state-engine.md): L1 技能原子与微循环。材质和元素之间按统一的规则互相反应，解法由玩家组合出来，不是脚本写死的。
+## part-break-stagger
+- [部位破坏 Targeted Part-Break & Functional Crippling](api/v1/mechanics/part-break-stagger.md): L1 技能原子与微循环。Boss 的部位可以单独打坏，打坏以后它的招式会变弱，不再只是一根大血条。
+## elemental-gauge-reaction
+- [元素附着与反应 Elemental Gauge Theory & Reaction Triggers](api/v1/mechanics/elemental-gauge-reaction.md): L1 技能原子与微循环。先手给敌人挂元素，后手用另一种元素触发反应，队伍因此需要搭配。
+## anti-heal-attrition
+- [治疗衰减与禁疗 Anti-Heal / Healing Dampening Pressure](api/v1/mechanics/anti-heal-attrition.md): L1 技能原子与微循环。给治疗设上限或衰减，避免回血比伤害还快、谁都打不死谁。
+## turn-based-phase-split
+- [回合制与行动顺序 Turn-Based Phase Split & Initiative Timeline](api/v1/mechanics/turn-based-phase-split.md): L1 技能原子与微循环。回合制下去掉了反应速度这个变量，玩家可以慢慢想。
+## rule-as-object-logic
+- [规则可改写 Rules-as-Objects Meta-Logic Manipulation](api/v1/mechanics/rule-as-object-logic.md): L1 技能原子与微循环。规则本身是关卡里的方块，玩家推动方块就能改写规则。
+## cognitive-rule-escalation
+- [规则逐日叠加 Cognitive Rule Escalation & Bureaucratic Tension](api/v1/mechanics/cognitive-rule-escalation.md): L1 技能原子与微循环。规则一天比一天多，时间又紧，查证件本身变成了游戏的压力来源。
+## deckbuilding-cycle
+- [牌库构筑 Deckbuilding & Thinning Loop](api/v1/mechanics/deckbuilding-cycle.md): L2 资源与成长经济。玩家改的是自己的牌库，删掉一张废牌有时比拿到强牌更有用。
+## exponential-multiplier-scaling
+- [乘区叠乘 Multiplicative Scaling & Build Synergy Explosion](api/v1/mechanics/exponential-multiplier-scaling.md): L2 资源与成长经济。把“+5 攻击力”这种线性成长，换成“加法 × 倍率 × 独立乘区 × 再次触发”的叠乘成长，后期能高出几个数量级。
+## socket-combinatorics
+- [技能组合 Socketed Skill-Modifier Combinatorics](api/v1/mechanics/socket-combinatorics.md): L2 资源与成长经济。几个主动技能配上若干修饰项就能组合出大量技能，不用手写几百个换皮技能。
+## elixir-positive-trade
+- [费用交换 Real-Time Elixir Tempo & Positive Trade](api/v1/mechanics/elixir-positive-trade.md): L2 资源与成长经济。把卡牌的法力值搬进实时对战：费用满了会溢出，用 3 费解掉 5 费就赚了差价，一局大约 3 分钟。
+## interest-compound-economy
+- [利息与连胜 Interest Compounding & Streak Economy](api/v1/mechanics/interest-compound-economy.md): L2 资源与成长经济。存钱有利息，花钱能保血量，玩家每回合都要在两者之间选。
+## automation-belt-throughput
+- [传送带产能 Logistics Throughput & Backpressure Automation](api/v1/mechanics/automation-belt-throughput.md): L2 资源与成长经济。解决一个产能瓶颈，下游就会冒出下一个，玩家一直有东西可优化。
+## hard-resource-sink
+- [资源回收 Irreversible Hard Resource Sink](api/v1/mechanics/hard-resource-sink.md): L2 资源与成长经济。持续产出的游戏里货币会贬值，需要真正销毁资源的渠道来维持价格。
+## durability-attrition
+- [装备耐久 Equipment Durability & Breakage Cycling](api/v1/mechanics/durability-attrition.md): L2 资源与成长经济。武器会坏，玩家得不断换武器，战利品一直有用。
+## deterministic-crafting-converter
+- [保底合成 Deterministic Crafting & Bad-Luck Converter](api/v1/mechanics/deterministic-crafting-converter.md): L2 资源与成长经济。重复的废掉落可以拆成材料，攒够就能直接合成想要的装备，给随机掉落兜底。
+## soft-pity-curve
+- [软保底 Soft-Pity & Hard-Pity Escalation Curve](api/v1/mechanics/soft-pity-curve.md): L2 资源与成长经济。砍掉独立随机的长尾，避免有人几百抽都不出；中段开始加速，让人更早出货。
+## free-market-auction
+- [玩家交易行 Global Free-Market Auction House](api/v1/mechanics/free-market-auction.md): L2 资源与成长经济。玩家之间可以自由挂单交易，挖矿、做装备、倒卖各成一职。
+## input-rng-draw
+- [决策前随机 Input Randomness (Pre-Decision Entropy)](api/v1/mechanics/input-rng-draw.md): L3 信息与不确定性。随机发生在做决定之前（抽牌、生成地图），给玩家出新题，而不是拆玩家的计划。
+## output-rng-crit
+- [决策后随机 Output Randomness (Post-Decision Roll)](api/v1/mechanics/output-rng-crit.md): L3 信息与不确定性。随机发生在做决定之后（命中、暴击），同一套操作可能出不同的结果。
+## visible-enemy-intent
+- [敌人意图公开 Visible Enemy Intent Telegraphing](api/v1/mechanics/visible-enemy-intent.md): L3 信息与不确定性。敌人下一回合要做什么、打多少伤害都提前公开，玩家可以算。
+## deterministic-preview
+- [结果预览 Deterministic Outcome Preview](api/v1/mechanics/deterministic-preview.md): L3 信息与不确定性。按确认之前就把结果画出来，包括连锁和误伤，玩家不用猜规则。
+## pseudo-random-prd
+- [伪随机分布 Pseudo-Random Distribution (PRD)](api/v1/mechanics/pseudo-random-prd.md): L3 信息与不确定性。触发过的概率会重置，一直没触发则更容易触发，减少连续暴击或连续不出。
+## fog-of-war-vision
+- [战争迷雾 Fog of War & Vision Control Economy](api/v1/mechanics/fog-of-war-vision.md): L3 信息与不确定性。看不见的地方需要花资源去侦察，信息本身成了可以争夺的东西。
+## loot-tier-gacha
+- [掉落分级 Tiered Loot Table & Variable-Ratio Reward](api/v1/mechanics/loot-tier-gacha.md): L3 信息与不确定性。掉落按稀有度分级、各有一定概率，玩家为了稀有掉落反复去刷。
+## shared-pool-draft
+- [共享卡池 Shared-Pool Drafting & Self-Balancing Meta](api/v1/mechanics/shared-pool-draft.md): L3 信息与不确定性。所有玩家从同一个卡池里抽卡，抢同一个套路的人越多，每个人抽到的概率越低。
+## stress-affliction-spiral
+- [压力与崩溃 Sanity / Stress & Affliction Spiral](api/v1/mechanics/stress-affliction-spiral.md): L3 信息与不确定性。角色除了血量还有一条压力值，压力满了会出问题，恐惧也会成为战术的一部分。
+## knowledge-gate-metroidbrainia
+- [知识门控 Knowledge-Gated Progression (Metroidbrainia)](api/v1/mechanics/knowledge-gate-metroidbrainia.md): L3 信息与不确定性。没有数值升级，一开始就有通关所需的全部能力，挡住玩家的只是自己还没想通。
+## asymmetric-social-deduction
+- [隐藏身份推理 Asymmetric Hidden-Role Social Deduction](api/v1/mechanics/asymmetric-social-deduction.md): L3 信息与不确定性。少数人知道身份，多数人靠观察、对质和投票来找出他们。
+## ability-gate-metroidvania
+- [能力门控与捷径 Ability-Gated Metroidvania Topology](api/v1/mechanics/ability-gate-metroidvania.md): L4 空间与节奏。新能力同时是钥匙：先让玩家看见去不了的地方，拿到能力后再回来。
+## kishotenketsu-level-arc
+- [起承转合的关卡节奏 Kishōtenketsu 4-Beat Level Grammar](api/v1/mechanics/kishotenketsu-level-arc.md): L4 空间与节奏。不弹文字教程，在几分钟的一关里按“安全引入、组合、反转、收尾”的顺序教会玩家。
+## shrinking-zone
+- [缩圈 Shrinking Safe-Zone Spatial Convergence](api/v1/mechanics/shrinking-zone.md): L4 空间与节奏。可活动范围不断缩小，分散的玩家被逼到一起，对局一定会打起来。
+## oxygen-depth-tether
+- [氧气与深度 Oxygen / Fuel Depth Tether Tension](api/v1/mechanics/oxygen-depth-tether.md): L4 空间与节奏。用一个只减不增的计时器，把“再往深处探一点拿宝藏”和“马上回头保命”绑在一起。
+## attrition-checkpoint
+- [检查点与敌人复活 Bonfire Attrition & World-Reset Tradeoff](api/v1/mechanics/attrition-checkpoint.md): L4 空间与节奏。在检查点休息会回满状态，但敌人也会全部复活，玩家要决定走多远再休息。
+## ai-director-pacing
+- [节奏导演 AI Director Procedural Tension-Release Pacing](api/v1/mechanics/ai-director-pacing.md): L4 空间与节奏。系统根据玩家的状态调整刷怪和补给，交替安排紧张和喘息。
+## sandbox-emergent-affordance
+- [沙盒物理 Emergent Sandbox Affordance & Toybox](api/v1/mechanics/sandbox-emergent-affordance.md): L4 空间与节奏。环境里的东西都遵循同一套物理规则，玩家可以自己拼出工具和玩法。
+## objective-zone-control
+- [据点争夺 Objective Zone Control & Spatial Focal Points](api/v1/mechanics/objective-zone-control.md): L4 空间与节奏。胜负看据点或推进目标，不看击杀数，队伍因此要围绕地点组织。
+## corpse-run-tension
+- [死亡掉落与跑尸 Corpse-Run Stakes & Double-or-Nothing Tension](api/v1/mechanics/corpse-run-tension.md): L4 空间与节奏。死后掉落的东西留在原地，跑回去可以捡回，再死一次就没了。
+## extraction-wipe
+- [搜打撤 Extraction Risk-Curve & Full-Loot Wipe](api/v1/mechanics/extraction-wipe.md): L4 空间与节奏。带出去才算你的，死了就全没，所以每一秒搜刮都有代价；在同一张有其他玩家的地图上，背叛、停火和见好就收会自己冒出来。
+## permadeath-run
+- [永久死亡 Permadeath Single-Run Reset](api/v1/mechanics/permadeath-run.md): L5 长线、对抗与生态。死了就重开，这一局的一切都清零，所以单局里可以给很大胆的构筑。
+## meta-progression-unlock
+- [局外成长 Roguelite Meta-Progression & Narrative Return](api/v1/mechanics/meta-progression-unlock.md): L5 长线、对抗与生态。单局结束后带回局外资源，用来解锁新内容，输了也有进展。
+## meta-insurance-floor
+- [保险与保底装备 Risk Insurance & Bankruptcy Floor](api/v1/mechanics/meta-insurance-floor.md): L5 长线、对抗与生态。在高惩罚的全损游戏里留一层保底，既保住赌注的分量，也不至于让人一夜破产直接卸载。
+## seasonal-ladder-reset
+- [赛季重置 Seasonal Ladder Reset & Fresh Economy Cycle](api/v1/mechanics/seasonal-ladder-reset.md): L5 长线、对抗与生态。每隔几个月开一个新赛季，进度和经济重新开始，新老玩家站上同一条起跑线。
+## pvp-zero-sum-duel
+- [对称竞技 Zero-Sum Competitive Duel & RPS Yomi Layers](api/v1/mechanics/pvp-zero-sum-duel.md): L5 长线、对抗与生态。用“攻击克投技、投技克防御、防御克攻击”的循环克制和读心博弈，让人类对手成为练不完的对手。
+## kill-snowball-bounty
+- [击杀滚雪球 Kill-Snowball & Tempo Lead Amplification](api/v1/mechanics/kill-snowball-bounty.md): L5 长线、对抗与生态。让前期打出的优势变成实打实的装备和等级领先，胜方滚起来，对局也因此能结束。
+## bounty-shutdown-sink
+- [终结悬赏 Shutdown Bounty & Risk-Transfer Valve](api/v1/mechanics/bounty-shutdown-sink.md): L5 长线、对抗与生态。领跑者的装备照拿，但头上挂一笔赏金：劣势方只要协力击杀他一次，就能追回不少经济。
+## rubber-banding-comeback
+- [追赶机制 Negative-Feedback Rubber-Banding Comeback](api/v1/mechanics/rubber-banding-comeback.md): L5 长线、对抗与生态。落后的玩家获得一些帮助，大部分人在大部分时间里都还有机会赢。
+## role-trinity-synergy
+- [职业分工 Tank-DPS-Support Role Trinity](api/v1/mechanics/role-trinity-synergy.md): L5 长线、对抗与生态。坦克、输出、治疗各缺一块，谁也替不了谁，组队因此有意义。
+## nemesis-procedural-rivalry
+- [宿敌系统 Nemesis Procedural Rivalry & Memory Graph](api/v1/mechanics/nemesis-procedural-rivalry.md): L5 长线、对抗与生态。打败过你的敌人会被记住，他可能升职、变强，下次再回来找你。

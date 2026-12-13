@@ -1,0 +1,107 @@
+{
+ "id": "durability-attrition",
+ "name": "装备耐久",
+ "enName": "Equipment Durability & Breakage Cycling",
+ "layer": "L2",
+ "category": "经济平衡",
+ "mda": [
+  "Challenge",
+  "Discovery"
+ ],
+ "genreDNA": [
+  "Survival",
+  "Open-World",
+  "Action-Adventure",
+  "Tactical"
+ ],
+ "problemSolved": "武器会坏，玩家得不断换武器，战利品一直有用。",
+ "formalSpec": {
+  "verb": "USE_ITEM(durability -= 1) -> [==0 ? CritShatter(2x) + Destroy : Keep]",
+  "inputSignal": "武器每次攻击消耗耐久，归零爆碎造成双倍暴击与硬直并永久消失，强制搜集或即兴拾取敌方掉落武器。",
+  "stateTransition": "FreshWeapon -> WornWarning(3 hits left) -> ShatterCrit(2x) -> ForcedImprovise",
+  "resourceFlow": "Machinations: WeaponPool -> UseDrain -> PermanentSink -> ContinuousLootDemand"
+ },
+ "parameters": [
+  {
+   "key": "hitsToBreak",
+   "label": "单武器有效击打数",
+   "range": {
+    "text": "18 – 50 次命中",
+    "status": "pending"
+   },
+   "reference": {
+    "text": "Zelda BOTW 树枝 4 次 / 骑士剑 27 次 / 碎裂最后一击 2x 伤害",
+    "status": "pending",
+    "correction": ""
+   }
+  },
+  {
+   "key": "warningThreshold",
+   "label": "临碎提示阈值",
+   "range": {
+    "text": "最后 3 次攻击红闪提示",
+    "status": "pending"
+   },
+   "reference": {
+    "text": "允许玩家刻意把临碎武器扔向敌人触发双倍爆发",
+    "status": "pending",
+    "correction": ""
+   }
+  }
+ ],
+ "synergies": [
+  "chemistry-state-engine",
+  "hard-resource-sink",
+  "sandbox-emergent-affordance"
+ ],
+ "conflicts": [],
+ "degenerateTrap": "极易诱发“舍不得用好武器综合征(Too Good To Use)”，导致玩家背包堆满神兵却一直拿破木棒刮痧。",
+ "counterPatch": "破碎的瞬间给 2 倍暴击作为补偿；背包故意做得紧张，不丢旧武器就捡不了新武器；基地提供便宜的维修台。",
+ "killCriteria": "玩家持有稀有武器超过 30 分钟仍完全不使用的囤积比例应 < 25%。",
+ "lineage": [
+  {
+   "year": {
+    "value": 1990,
+    "status": "pending"
+   },
+   "game": "Fire Emblem 火焰纹章",
+   "mutation": {
+    "text": "武器使用次数限制构建战棋核心资源经济学",
+    "status": "pending"
+   }
+  },
+  {
+   "year": {
+    "value": 2017,
+    "status": "pending"
+   },
+   "game": "Zelda: Breath of the Wild",
+   "mutation": {
+    "text": "武器会碎，玩家得即兴换武器，大世界里的宝箱也因此一直有用",
+    "status": "pending"
+   }
+  }
+ ],
+ "primarySources": [
+  "Zelda BOTW Weapon Durability Table (Datamined Weapon_Sword_*.bxml)",
+  "GMTK《Why Breath of the Wild’s Weapons Break》Systemic Analysis"
+ ],
+ "review": "ai-draft",
+ "layerName": "资源与成长经济",
+ "sources": [
+  {
+   "text": "Zelda BOTW Weapon Durability Table (Datamined Weapon_Sword_*.bxml)",
+   "status": "pending",
+   "correction": "",
+   "evidence": ""
+  },
+  {
+   "text": "GMTK《Why Breath of the Wild’s Weapons Break》Systemic Analysis",
+   "status": "pending",
+   "correction": "",
+   "evidence": ""
+  }
+ ],
+ "codeStub": "export function strikeWithWeapon(w: Weapon): { dmg: number; shattered: boolean } {\n  w.durability -= 1;\n  const shattered = w.durability <= 0;\n  return { dmg: shattered ? w.baseDmg * 2 : w.baseDmg, shattered };\n}",
+ "markdown": "mechanics/durability-attrition.md"
+}

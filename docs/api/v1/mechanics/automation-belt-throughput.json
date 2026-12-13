@@ -1,0 +1,110 @@
+{
+ "id": "automation-belt-throughput",
+ "name": "传送带产能",
+ "enName": "Logistics Throughput & Backpressure Automation",
+ "layer": "L2",
+ "category": "生产系统",
+ "mda": [
+  "Discovery",
+  "Expression",
+  "Submission"
+ ],
+ "genreDNA": [
+  "Factory-Builder",
+  "Simulation",
+  "Strategy"
+ ],
+ "problemSolved": "解决一个产能瓶颈，下游就会冒出下一个，玩家一直有东西可优化。",
+ "formalSpec": {
+  "verb": "FLOW(Producer_r1 -> Belt_cap -> Consumer_r2) => BOTTLENECK_SHIFT",
+  "inputSignal": "传送带具备物理带宽上限(如 15/30/45 items/s)；下游堵塞自动反压停机，上游缺料暴露产线缺口。",
+  "stateTransition": "ManualCraft -> AutomateStageN -> ThroughputSpike -> NewBottleneckExposed -> ExpandGrid",
+  "resourceFlow": "Machinations: Multi-Stage Directed Flow Graph with Capacity Constraints & Backpressure"
+ },
+ "parameters": [
+  {
+   "key": "beltThroughput",
+   "label": "传送带物理带宽",
+   "range": {
+    "text": "15 / 30 / 45 items/sec",
+    "status": "pending"
+   },
+   "reference": {
+    "text": "Factorio 蓝图比率学(如 3 铜线机配 2 绿板机)构成数学美学",
+    "status": "pending",
+    "correction": ""
+   }
+  },
+  {
+   "key": "ratioTension",
+   "label": "刻意非整数配比",
+   "range": {
+    "text": "3:2 / 5:6 等质数比",
+    "status": "pending"
+   },
+   "reference": {
+    "text": "故意制造微小配比摩擦激发布局巧思",
+    "status": "pending",
+    "correction": ""
+   }
+  }
+ ],
+ "synergies": [
+  "deterministic-crafting-converter",
+  "sandbox-emergent-affordance",
+  "hard-resource-sink"
+ ],
+ "conflicts": [
+  "parry-deflection",
+  "commitment-animation"
+ ],
+ "degenerateTrap": "后期建筑数量飙升到十万级后，单线程对象模拟卡顿成幻灯片，且重复手动铺设百台机器极度枯燥。",
+ "counterPatch": "必须在中后期解锁「蓝图复制 + 建设机器人」把玩家从体操作工升维成系统架构师，并用无消耗重拆鼓励重构。",
+ "killCriteria": "玩家在 20 小时内至少自发推倒并重构主产线 ≥ 2 次，且单次“再修最后一个瓶颈”导致超时游玩率 > 70%。",
+ "lineage": [
+  {
+   "year": {
+    "value": 2016,
+    "status": "pending"
+   },
+   "game": "Factorio 异星工厂",
+   "mutation": {
+    "text": "以工业级算法优化和传送带反压物理，开宗立派",
+    "status": "pending"
+   }
+  },
+  {
+   "year": {
+    "value": 2021,
+    "status": "pending"
+   },
+   "game": "Dyson Sphere Program 戴森球计划",
+   "mutation": {
+    "text": "把物流网升维至跨行星星际物流塔与宏大戴森球视觉正反馈",
+    "status": "pending"
+   }
+  }
+ ],
+ "primarySources": [
+  "Wube Software《Factorio Friday Facts (FFF)》#176 Belt Optimization & #360 Logistics Archive",
+  "Factorio Exact Recipe Ratio Math (e.g. 3 Copper Cable : 2 Electronic Circuit)"
+ ],
+ "review": "ai-draft",
+ "layerName": "资源与成长经济",
+ "sources": [
+  {
+   "text": "Wube Software《Factorio Friday Facts (FFF)》#176 Belt Optimization & #360 Logistics Archive",
+   "status": "pending",
+   "correction": "",
+   "evidence": ""
+  },
+  {
+   "text": "Factorio Exact Recipe Ratio Math (e.g. 3 Copper Cable : 2 Electronic Circuit)",
+   "status": "pending",
+   "correction": "",
+   "evidence": ""
+  }
+ ],
+ "codeStub": "export function stepBeltSegment(rateIn: number, beltCap: number, downstreamFree: number): number {\n  return Math.min(rateIn, beltCap, downstreamFree); // Natural backpressure without waste\n}",
+ "markdown": "mechanics/automation-belt-throughput.md"
+}

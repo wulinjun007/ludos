@@ -1,0 +1,119 @@
+{
+ "id": "tactical-time-dilation",
+ "name": "子弹时间",
+ "enName": "Tactical Time Dilation & Active Pause",
+ "layer": "L0",
+ "category": "时间控制",
+ "mda": [
+  "Challenge",
+  "Fantasy"
+ ],
+ "genreDNA": [
+  "Action-RPG",
+  "Tactical",
+  "FPS",
+  "Hybrid-Deckbuilder"
+ ],
+ "problemSolved": "需要规划的时候把时间放慢或停住，下完指令再回到实时执行。",
+ "formalSpec": {
+  "verb": "SCALE_TIME(dt * alpha, alpha in [0.0, 0.15])",
+  "inputSignal": "打开指令轮盘/切换技能/瞄准瞬间将世界时间缩放至 5%–10% 或完全冻结，规划完毕恢复 1.0x。",
+  "stateTransition": "Realtime(1.0x) -> TacticalSlow(0.05x) -> QueueCommands -> ExecuteBurst(1.0x)",
+  "resourceFlow": "Machinations: FocusMeter -> Converter(SlowMo) -> DecisionQuality + CognitiveRelief"
+ },
+ "parameters": [
+  {
+   "key": "timeScale",
+   "label": "时停缩放系数",
+   "range": {
+    "text": "0.0x (完全暂停) – 0.12x",
+    "status": "pending"
+   },
+   "reference": {
+    "text": "FF7 Remake 指令模式: 0.05x | Transistor Turn(): 0.0x | Superhot: 随移速动态缩放",
+    "status": "pending",
+    "correction": ""
+   }
+  },
+  {
+   "key": "resourceGate",
+   "label": "使用门槛",
+   "range": {
+    "text": "免费随时开 vs ATB/专注条消耗",
+    "status": "pending"
+   },
+   "reference": {
+    "text": "FF7R 普攻攒 ATB 驱动战术指令，防无限暂停",
+    "status": "pending",
+    "correction": ""
+   }
+  }
+ ],
+ "synergies": [
+  "deckbuilding-cycle",
+  "parry-deflection",
+  "socket-combinatorics",
+  "elemental-gauge-reaction"
+ ],
+ "conflicts": [],
+ "degenerateTrap": "若无冷却或资源限制且每 0.5 秒暂停一次最优，即时战斗会被切碎成极其繁琐的“微操幻灯片”。",
+ "counterPatch": "为指令施加 ATB 资源门槛（只有行动才会充能）或《Transistor》式“用完规划期进入技能冷却真空期”。",
+ "killCriteria": "玩家每分钟切换时停次数落在 2–6 次健康区间，既无认知过载也无频繁打断挫败。",
+ "lineage": [
+  {
+   "year": {
+    "value": 2001,
+    "status": "pending"
+   },
+   "game": "Max Payne",
+   "mutation": {
+    "text": "子弹时间把电影演出融入实时瞄准容错",
+    "status": "pending"
+   }
+  },
+  {
+   "year": {
+    "value": 2014,
+    "status": "pending"
+   },
+   "game": "Transistor",
+   "mutation": {
+    "text": "Turn() 的规划态和实时躲避态交替，形成两拍节奏",
+    "status": "pending"
+   }
+  },
+  {
+   "year": {
+    "value": 2020,
+    "status": "pending"
+   },
+   "game": "Final Fantasy VII Remake",
+   "mutation": {
+    "text": "ATB 加 0.05x 的战术模式，把 JRPG 的策略和动作游戏的即时感放进同一场战斗",
+    "status": "pending"
+   }
+  }
+ ],
+ "primarySources": [
+  "Supergiant Games《Transistor》Design Postmortem (Turn() Recovery Tradeoff)",
+  "Square Enix FF7R Battle Director Teruki Endo Interviews"
+ ],
+ "review": "ai-draft",
+ "layerName": "核心动词与手感",
+ "sources": [
+  {
+   "text": "Supergiant Games《Transistor》Design Postmortem (Turn() Recovery Tradeoff)",
+   "status": "pending",
+   "correction": "",
+   "evidence": ""
+  },
+  {
+   "text": "Square Enix FF7R Battle Director Teruki Endo Interviews",
+   "status": "pending",
+   "correction": "",
+   "evidence": ""
+  }
+ ],
+ "codeStub": "export function getSimulationDelta(rawDt: number, isTacticalOpen: boolean): number {\n  return rawDt * (isTacticalOpen ? 0.05 : 1.0); // Preserves fluid feel without cognitive overload\n}",
+ "markdown": "mechanics/tactical-time-dilation.md"
+}

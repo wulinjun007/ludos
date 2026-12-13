@@ -1,0 +1,108 @@
+{
+ "id": "shrinking-zone",
+ "name": "缩圈",
+ "enName": "Shrinking Safe-Zone Spatial Convergence",
+ "layer": "L4",
+ "category": "节奏控制",
+ "mda": [
+  "Challenge",
+  "Sensation",
+  "Fellowship"
+ ],
+ "genreDNA": [
+  "Battle-Royale",
+  "Extraction",
+  "Arena-PvP"
+ ],
+ "problemSolved": "可活动范围不断缩小，分散的玩家被逼到一起，对局一定会打起来。",
+ "formalSpec": {
+  "verb": "SHRINK_RADIUS(R_t -> R_next) + DAMAGE_OUTSIDE(zone_phase)",
+  "inputSignal": "随时间递增的边界伤害圆圈逐步向随机圆心收缩，把分散在数十平方公里的百名玩家压进最终 50 米决赛圈。",
+  "stateTransition": "LootPhase(LowDensity) -> RotationPinch -> MidCircleSkirmish -> FinalCircleShowdown",
+  "resourceFlow": "Machinations: Time -> ShrinkingPlayableArea -> ForcedPlayerCollisionDensity↑"
+ },
+ "parameters": [
+  {
+   "key": "circleDamageRamp",
+   "label": "毒圈阶段伤害递增",
+   "range": {
+    "text": "1圈 0.4%/s → 5圈 3%/s → 终圈 10%/s",
+    "status": "pending"
+   },
+   "reference": {
+    "text": "PUBG / Apex 后期绝对禁止在圈外苟活打药",
+    "status": "pending",
+    "correction": ""
+   }
+  },
+  {
+   "key": "centerBias",
+   "label": "圈心偏移随机性",
+   "range": {
+    "text": "制造跑毒转点博弈，打破固定守点最优解",
+    "status": "pending"
+   },
+   "reference": {
+    "text": "强迫先占优势点位的队伍也可能被迫转移",
+    "status": "pending",
+    "correction": ""
+   }
+  }
+ ],
+ "synergies": [
+  "extraction-wipe",
+  "fog-of-war-vision",
+  "pvp-zero-sum-duel",
+  "anti-heal-attrition"
+ ],
+ "conflicts": [],
+ "degenerateTrap": "如果最终圈刷在绝壁/水面，或者前期跑毒时间短到只能全程马拉松，玩家会因“被天命圈劝退”感到极度挫败。",
+ "counterPatch": "给安全区圆心设地形白名单 + 提前预告下一圈扫描道具(Apex 侦察信标) + 载具/滑索机动补偿。",
+ "killCriteria": "单局时长方差控制在 ±15% 以内，决赛圈(前 5 队)交战密度达到开局 10 倍以上。",
+ "lineage": [
+  {
+   "year": {
+    "value": 2017,
+    "status": "pending"
+   },
+   "game": "PUBG 绝地求生",
+   "mutation": {
+    "text": "把大逃杀缩圈机制推向全球亿级现象",
+    "status": "pending"
+   }
+  },
+  {
+   "year": {
+    "value": 2019,
+    "status": "pending"
+   },
+   "game": "Apex Legends",
+   "mutation": {
+    "text": "引入侦察信标提前读圈与英雄位移，把缩圈与快节奏小队博弈融合",
+    "status": "pending"
+   }
+  }
+ ],
+ "primarySources": [
+  "PUBG Bluezone Phase Timing & DPS Table",
+  "GDC 2018 Brendan Greene《Designing Battle Royale》"
+ ],
+ "review": "ai-draft",
+ "layerName": "空间与节奏",
+ "sources": [
+  {
+   "text": "PUBG Bluezone Phase Timing & DPS Table",
+   "status": "pending",
+   "correction": "",
+   "evidence": ""
+  },
+  {
+   "text": "GDC 2018 Brendan Greene《Designing Battle Royale》",
+   "status": "pending",
+   "correction": "",
+   "evidence": ""
+  }
+ ],
+ "codeStub": "export function outsideZoneDps(pos: Vec2, center: Vec2, radius: number, phase: number): number {\n  const dist = Math.hypot(pos.x - center.x, pos.y - center.y);\n  return dist > radius ? [0.4, 0.8, 1.5, 3.0, 7.0, 11.0][Math.min(5, phase)] : 0;\n}",
+ "markdown": "mechanics/shrinking-zone.md"
+}

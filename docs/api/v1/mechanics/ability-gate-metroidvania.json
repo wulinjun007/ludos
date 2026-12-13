@@ -1,0 +1,119 @@
+{
+ "id": "ability-gate-metroidvania",
+ "name": "能力门控与捷径",
+ "enName": "Ability-Gated Metroidvania Topology",
+ "layer": "L4",
+ "category": "关卡结构",
+ "mda": [
+  "Discovery",
+  "Challenge",
+  "Expression"
+ ],
+ "genreDNA": [
+  "Metroidvania",
+  "Action-Adventure",
+  "Souls-like"
+ ],
+ "problemSolved": "新能力同时是钥匙：先让玩家看见去不了的地方，拿到能力后再回来。",
+ "formalSpec": {
+  "verb": "UNLOCK_EDGE(Ability_k) => OPEN_BACKTRACK_SHORTCUT(Zone_A <-> Zone_B)",
+  "inputSignal": "将新位移/战斗能力（二段跳/冲刺/爬墙）直接兼作“钥匙”，同时改变移动手感、战斗连段与地图连通图。",
+  "stateTransition": "ObserveLock -> ExploreBranch -> AcquireAbility -> BacktrackWithNewPower -> LoopShortcutOpen",
+  "resourceFlow": "Machinations: SpatialGraph(DAG with Cycles) + AbilityKeys -> Layered World Revelation"
+ },
+ "parameters": [
+  {
+   "key": "gatePreviewDistance",
+   "label": "锁孔提前曝光距",
+   "range": {
+    "text": "拿到能力前 15–45 分钟提前路过锁孔",
+    "status": "pending"
+   },
+   "reference": {
+    "text": "Super Metroid / Hollow Knight 制造强烈好奇心悬念",
+    "status": "pending",
+    "correction": ""
+   }
+  },
+  {
+   "key": "fastTravelUnlock",
+   "label": "传送点密度",
+   "range": {
+    "text": "每大区 1–2 个站点，防后期无聊跑图",
+    "status": "pending"
+   },
+   "reference": {
+    "text": "Hollow Knight 鹿角虫车站保持探索与便捷平衡",
+    "status": "pending",
+    "correction": ""
+   }
+  }
+ ],
+ "synergies": [
+  "coyote-input-buffer",
+  "knowledge-gate-metroidbrainia",
+  "attrition-checkpoint",
+  "corpse-run-tension"
+ ],
+ "conflicts": [],
+ "degenerateTrap": "若地图缺少视觉地标区分、且没有“自定义地图标记”，玩家拿到新能力后根本想不起 3 小时前哪个房间有高台。",
+ "counterPatch": "给每个区域赋予鲜明色温/建筑剪影 + 自动记录未探明出口 + 像《波斯王子：失落的王冠》支持一键截屏钉在地图上。",
+ "killCriteria": "玩家在获得核心新能力后的 5 分钟内，能不靠攻略自主定位至少 1 处之前路过的可解锁支线。",
+ "lineage": [
+  {
+   "year": {
+    "value": 1994,
+    "status": "pending"
+   },
+   "game": "Super Metroid",
+   "mutation": {
+    "text": "无文字垂直引导+隐藏高级技巧跳关(Sequence Break)，树立品类丰碑",
+    "status": "pending"
+   }
+  },
+  {
+   "year": {
+    "value": 2011,
+    "status": "pending"
+   },
+   "game": "Dark Souls",
+   "mutation": {
+    "text": "把类银河城垂直捷径电梯环网搬入 3D 立体空间（传火祭祀场）",
+    "status": "pending"
+   }
+  },
+  {
+   "year": {
+    "value": 2017,
+    "status": "pending"
+   },
+   "game": "Hollow Knight",
+   "mutation": {
+    "text": "十字路口多重非线性路径，打破单线锁钥顺序",
+    "status": "pending"
+   }
+  }
+ ],
+ "primarySources": [
+  "Joris Dormans《Adventures in Level Design: Generating Missions and Spaces》(Cyclic Graph Theory)",
+  "GMTK《Boss Keys》Series: Metroidvania Dependency Graph Analysis"
+ ],
+ "review": "ai-draft",
+ "layerName": "空间与节奏",
+ "sources": [
+  {
+   "text": "Joris Dormans《Adventures in Level Design: Generating Missions and Spaces》(Cyclic Graph Theory)",
+   "status": "pending",
+   "correction": "",
+   "evidence": ""
+  },
+  {
+   "text": "GMTK《Boss Keys》Series: Metroidvania Dependency Graph Analysis",
+   "status": "pending",
+   "correction": "",
+   "evidence": ""
+  }
+ ],
+ "codeStub": "export function getReachableRooms(graph: Edge[], start: string, abilities: Set<string>): Set<string> {\n  const visited = new Set([start]), q = [start];\n  while (q.length) {\n    const cur = q.shift()!;\n    for (const e of graph) if (e.from === cur && (!e.req || abilities.has(e.req)) && !visited.has(e.to)) {\n      visited.add(e.to); q.push(e.to);\n    }\n  }\n  return visited;\n}",
+ "markdown": "mechanics/ability-gate-metroidvania.md"
+}

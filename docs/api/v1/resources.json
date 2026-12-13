@@ -1,0 +1,830 @@
+{
+ "githubCheckedAt": "2026-12-12T20:08:18.047Z",
+ "webCheckedAt": "2026-12-13T17:07:50.278Z",
+ "note": "Only items returned by the GitHub REST API or fetched with HTTP 200 are listed. Excluded items carry the reason.",
+ "github": [
+  {
+   "group": "adjacent",
+   "repo": "momowangOUO/game-mechanics-atlas",
+   "url": "https://github.com/momowangOUO/game-mechanics-atlas",
+   "note": "和本站思路很接近的项目。它自己的介绍里写的是：127 项机制图解、513 款游戏，案例带出处。",
+   "stars": 0,
+   "license": "NOASSERTION",
+   "pushed": "2026-11-02T16:24:08Z"
+  },
+  {
+   "group": "adjacent",
+   "repo": "yanis-ghazi/Game-Mechanics-Classification-Steam",
+   "url": "https://github.com/yanis-ghazi/Game-Mechanics-Classification-Steam",
+   "note": "把 Steam 的玩家标签整理成结构化的玩法分类。这是“词从玩家语料里来”的一个尝试。",
+   "stars": 0,
+   "license": null,
+   "pushed": "2026-10-07T16:02:11Z"
+  },
+  {
+   "group": "adjacent",
+   "repo": "joergrech/The-RPG-Knowledge-Base",
+   "url": "https://github.com/joergrech/The-RPG-Knowledge-Base",
+   "note": "给 RPG 设计师用的结构化知识库。",
+   "stars": 0,
+   "license": "CC-BY-SA-4.0",
+   "pushed": "2025-08-18T08:45:21Z"
+  },
+  {
+   "group": "list",
+   "repo": "ellisonleao/magictools",
+   "url": "https://github.com/ellisonleao/magictools",
+   "note": "按环节分类的游戏开发资源清单：设计、美术、音频、测试、发行。找工具可以先来这里。",
+   "stars": 18017,
+   "license": "MIT",
+   "pushed": "2026-12-11T19:53:48Z"
+  },
+  {
+   "group": "list",
+   "repo": "hzoo/awesome-gametalks",
+   "url": "https://github.com/hzoo/awesome-gametalks",
+   "note": "按主题整理的游戏开发演讲清单。想找开发者自己讲设计，可以从这里入手。",
+   "stars": 1192,
+   "license": "MIT",
+   "pushed": "2024-05-09T00:58:26Z"
+  },
+  {
+   "group": "list",
+   "repo": "Roobyx/awesome-game-design",
+   "url": "https://github.com/Roobyx/awesome-game-design",
+   "note": "游戏设计的学习材料、案例和工具清单。",
+   "stars": 735,
+   "license": "CC-BY-4.0",
+   "pushed": "2026-12-04T09:55:50Z"
+  },
+  {
+   "group": "list",
+   "repo": "bytecauldron/awesome-level-design",
+   "url": "https://github.com/bytecauldron/awesome-level-design",
+   "note": "关卡设计专用的资源与工具清单。",
+   "stars": 188,
+   "license": "CC0-1.0",
+   "pushed": "2026-04-13T21:17:59Z"
+  },
+  {
+   "group": "list",
+   "repo": "dawdle-deer/awesome-learn-gamedev",
+   "url": "https://github.com/dawdle-deer/awesome-learn-gamedev",
+   "note": "一份学习游戏开发的路线清单。",
+   "stars": 3643,
+   "license": "CC0-1.0",
+   "pushed": "2026-06-01T23:12:11Z"
+  },
+  {
+   "group": "list",
+   "repo": "Calinou/awesome-gamedev",
+   "url": "https://github.com/Calinou/awesome-gamedev",
+   "note": "偏工程侧的开源游戏开发资源清单。",
+   "stars": 3260,
+   "license": "CC-BY-SA-4.0",
+   "pushed": "2026-08-25T18:12:52Z"
+  },
+  {
+   "group": "list",
+   "repo": "mikewesthad/Game-Design-Document-Resources",
+   "url": "https://github.com/mikewesthad/Game-Design-Document-Resources",
+   "note": "设计文档的模板与范例合集。",
+   "stars": 22,
+   "license": "MIT",
+   "pushed": "2019-10-25T17:44:05Z"
+  },
+  {
+   "group": "tool",
+   "repo": "inkle/ink",
+   "url": "https://github.com/inkle/ink",
+   "note": "写分支对话用的脚本语言，可以嵌进游戏引擎。",
+   "stars": 5134,
+   "license": "MIT",
+   "pushed": "2026-11-16T16:21:09Z"
+  },
+  {
+   "group": "tool",
+   "repo": "YarnSpinnerTool/YarnSpinner",
+   "url": "https://github.com/YarnSpinnerTool/YarnSpinner",
+   "note": "对话和分支叙事工具，和 ink 属于同一类。",
+   "stars": 2895,
+   "license": "MIT",
+   "pushed": "2026-11-29T12:27:12Z"
+  },
+  {
+   "group": "tool",
+   "repo": "klembot/twinejs",
+   "url": "https://github.com/klembot/twinejs",
+   "note": "用链接组织起来的交互叙事工具，不用写代码。",
+   "stars": 2986,
+   "license": "GPL-3.0",
+   "pushed": "2026-12-06T04:19:12Z"
+  },
+  {
+   "group": "tool",
+   "repo": "Ludeme/Ludii",
+   "url": "https://github.com/Ludeme/Ludii",
+   "note": "把桌游规则写成可运行代码的通用系统。想知道一种玩法怎么被形式化，这里有很多现成例子。",
+   "stars": 176,
+   "license": "NOASSERTION",
+   "pushed": "2026-10-21T23:13:24Z"
+  },
+  {
+   "group": "tool",
+   "repo": "BorisTheBrave/grids",
+   "url": "https://github.com/BorisTheBrave/grids",
+   "note": "网格的数学与布局：六边形、矩形，以及各种坐标之间的换算。",
+   "stars": 69,
+   "license": "CC0-1.0",
+   "pushed": "2023-03-25T09:05:26Z"
+  },
+  {
+   "group": "tool",
+   "repo": "mxgmn/WaveFunctionCollapse",
+   "url": "https://github.com/mxgmn/WaveFunctionCollapse",
+   "note": "用波函数坍缩做约束满足式的程序化生成。",
+   "stars": 25604,
+   "license": "NOASSERTION",
+   "pushed": "2026-10-15T12:21:27Z"
+  },
+  {
+   "group": "engine",
+   "repo": "godotengine/godot",
+   "url": "https://github.com/godotengine/godot",
+   "note": "开源游戏引擎。",
+   "stars": 122009,
+   "license": "MIT",
+   "pushed": "2026-12-11T16:42:32Z"
+  },
+  {
+   "group": "engine",
+   "repo": "phaserjs/phaser",
+   "url": "https://github.com/phaserjs/phaser",
+   "note": "跑在浏览器里的 2D 游戏框架，适合快速做网页原型。",
+   "stars": 41028,
+   "license": "MIT",
+   "pushed": "2026-12-10T16:40:27Z"
+  },
+  {
+   "group": "engine",
+   "repo": "melonjs/melonJS",
+   "url": "https://github.com/melonjs/melonJS",
+   "note": "另一个浏览器 2D 游戏引擎。",
+   "stars": 6556,
+   "license": "MIT",
+   "pushed": "2026-12-12T13:56:14Z"
+  },
+  {
+   "group": "engine",
+   "repo": "love2d/love",
+   "url": "https://github.com/love2d/love",
+   "note": "用 Lua 写的小型 2D 游戏框架。",
+   "stars": 9075,
+   "license": "NOASSERTION",
+   "pushed": "2026-12-10T04:27:06Z"
+  },
+  {
+   "group": "engine",
+   "repo": "nesbox/TIC-80",
+   "url": "https://github.com/nesbox/TIC-80",
+   "note": "一台幻想主机：在小屏幕、低限制的环境里做小游戏。",
+   "stars": 6243,
+   "license": "MIT",
+   "pushed": "2026-12-12T14:53:34Z"
+  },
+  {
+   "group": "engine",
+   "repo": "gamedev-skills/awesome-gamedev-agent-skills",
+   "url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+   "note": "给 AI 编程助手用的游戏开发技能合集，覆盖多个引擎。",
+   "stars": 14857,
+   "license": "Apache-2.0",
+   "pushed": "2026-12-07T16:38:58Z"
+  },
+  {
+   "group": "impl",
+   "repo": "NetHack/NetHack",
+   "url": "https://github.com/NetHack/NetHack",
+   "note": "开源的经典 roguelike。回合制、随机生成、大量系统交互的完整实现。",
+   "stars": 4032,
+   "license": null,
+   "pushed": "2026-12-12T09:37:33Z"
+  },
+  {
+   "group": "impl",
+   "repo": "BrogueCE/BrogueCE",
+   "url": "https://github.com/BrogueCE/BrogueCE",
+   "note": "规则极简的 roguelike，适合读源码。",
+   "stars": 1555,
+   "license": "AGPL-3.0",
+   "pushed": "2026-12-07T13:53:25Z"
+  },
+  {
+   "group": "impl",
+   "repo": "angband/angband",
+   "url": "https://github.com/angband/angband",
+   "note": "开源 roguelike，维护历史很长。",
+   "stars": 1597,
+   "license": null,
+   "pushed": "2026-12-08T12:20:28Z"
+  },
+  {
+   "group": "impl",
+   "repo": "OpenRA/OpenRA",
+   "url": "https://github.com/OpenRA/OpenRA",
+   "note": "即时战略的重制引擎，含完整的单位与经济规则。",
+   "stars": 17965,
+   "license": "GPL-3.0",
+   "pushed": "2026-11-22T14:04:08Z"
+  },
+  {
+   "group": "impl",
+   "repo": "OpenTTD/OpenTTD",
+   "url": "https://github.com/OpenTTD/OpenTTD",
+   "note": "运输经营模拟的开源实现。",
+   "stars": 8583,
+   "license": "NOASSERTION",
+   "pushed": "2026-12-12T19:58:12Z"
+  },
+  {
+   "group": "impl",
+   "repo": "id-Software/DOOM",
+   "url": "https://github.com/id-Software/DOOM",
+   "note": "1993 年《DOOM》的原始源码。",
+   "stars": 20040,
+   "license": "GPL-2.0",
+   "pushed": "2024-05-24T13:18:59Z"
+  },
+  {
+   "group": "impl",
+   "repo": "id-Software/Quake",
+   "url": "https://github.com/id-Software/Quake",
+   "note": "《Quake》的原始源码。",
+   "stars": 6153,
+   "license": null,
+   "pushed": "2024-06-15T17:16:08Z"
+  },
+  {
+   "group": "impl",
+   "repo": "diasurgical/devilution",
+   "url": "https://github.com/diasurgical/devilution",
+   "note": "把《暗黑破坏神》重建为可读代码的项目。",
+   "stars": 9019,
+   "license": "NOASSERTION",
+   "pushed": "2026-12-12T17:24:30Z"
+  },
+  {
+   "group": "impl",
+   "repo": "DFHack/dfhack",
+   "url": "https://github.com/DFHack/dfhack",
+   "note": "《Dwarf Fortress》的模组与工具框架。",
+   "stars": 2070,
+   "license": "NOASSERTION",
+   "pushed": "2026-12-11T18:10:31Z"
+  },
+  {
+   "group": "algo",
+   "repo": "lightvector/KataGo",
+   "url": "https://github.com/lightvector/KataGo",
+   "note": "围棋 AI 的开源实现。",
+   "stars": 5353,
+   "license": "NOASSERTION",
+   "pushed": "2026-12-12T18:44:55Z"
+  },
+  {
+   "group": "algo",
+   "repo": "LeelaChessZero/lc0",
+   "url": "https://github.com/LeelaChessZero/lc0",
+   "note": "国际象棋的开源神经网络引擎。",
+   "stars": 3323,
+   "license": "GPL-3.0",
+   "pushed": "2026-12-10T09:56:27Z"
+  },
+  {
+   "group": "algo",
+   "repo": "anvaka/ngraph.path",
+   "url": "https://github.com/anvaka/ngraph.path",
+   "note": "图上的寻路库。",
+   "stars": 3136,
+   "license": "MIT",
+   "pushed": "2026-07-27T05:08:44Z"
+  },
+  {
+   "group": "algo",
+   "repo": "Habrador/Unity-Programming-Patterns",
+   "url": "https://github.com/Habrador/Unity-Programming-Patterns",
+   "note": "在 Unity 里实现常见编程模式的示例合集。",
+   "stars": 2105,
+   "license": "MIT",
+   "pushed": "2026-04-28T12:37:06Z"
+  },
+  {
+   "group": "algo",
+   "repo": "QianMo/Unity-Design-Pattern",
+   "url": "https://github.com/QianMo/Unity-Design-Pattern",
+   "note": "用 Unity C# 写的设计模式与游戏编程模式示例。",
+   "stars": 4696,
+   "license": null,
+   "pushed": "2020-02-06T05:00:57Z"
+  },
+  {
+   "group": "algo",
+   "repo": "Unity-Technologies/game-programming-patterns-demo",
+   "url": "https://github.com/Unity-Technologies/game-programming-patterns-demo",
+   "note": "Unity 官方的游戏编程模式示例工程。",
+   "stars": 1740,
+   "license": null,
+   "pushed": "2025-10-23T20:03:44Z"
+  },
+  {
+   "group": "data",
+   "repo": "dgarijo/VideoGameOntology",
+   "url": "https://github.com/dgarijo/VideoGameOntology",
+   "note": "协作开发的电子游戏本体。",
+   "stars": 18,
+   "license": null,
+   "pushed": "2015-12-22T15:40:21Z"
+  },
+  {
+   "group": "data",
+   "repo": "pyjamads/UnityVGDL",
+   "url": "https://github.com/pyjamads/UnityVGDL",
+   "note": "电子游戏描述语言（VGDL）在 Unity 里的实现。",
+   "stars": 23,
+   "license": "Apache-2.0",
+   "pushed": "2024-10-24T12:26:01Z"
+  },
+  {
+   "group": "data",
+   "repo": "lcosmin/boardgamegeek",
+   "url": "https://github.com/lcosmin/boardgamegeek",
+   "note": "访问 BoardGameGeek 数据的 Python 库。",
+   "stars": 130,
+   "license": "BSD-3-Clause",
+   "pushed": "2024-01-16T14:48:23Z"
+  },
+  {
+   "group": "data",
+   "repo": "leomaurodesenv/game-datasets",
+   "url": "https://github.com/leomaurodesenv/game-datasets",
+   "note": "游戏数据集与 AI 工具的清单。",
+   "stars": 1152,
+   "license": "CC-BY-4.0",
+   "pushed": "2026-11-28T23:30:54Z"
+  }
+ ],
+ "web": [
+  {
+   "group": "theory",
+   "id": "mda-2004",
+   "title": "",
+   "url": "https://users.cs.northwestern.edu/~hunicke/MDA.pdf",
+   "note": "MDA 框架的原始论文：机制、动态、体验三层，以及八种游戏体验。本站的“体验标签”用的就是它的词。",
+   "viaBrowser": false
+  },
+  {
+   "group": "theory",
+   "id": "gameplay-design-patterns",
+   "title": "gdp3",
+   "url": "https://gdp.cse.chalmers.se/index.php?title=Main_Page",
+   "note": "Björk 等人维护的玩法设计模式集合。本站每个条目按“问题、规则、参数”来写，参考了它的结构。",
+   "viaBrowser": false
+  },
+  {
+   "group": "theory",
+   "id": "mit-rules-of-play",
+   "title": "Rules of Play",
+   "url": "https://mitpress.mit.edu/9780262240451/rules-of-play/",
+   "note": "Salen 与 Zimmerman 的教科书，讨论规则、意义和系统。",
+   "viaBrowser": false
+  },
+  {
+   "group": "theory",
+   "id": "mit-uncertainty",
+   "title": "Uncertainty in Games",
+   "url": "https://mitpress.mit.edu/9780262018968/uncertainty-in-games/",
+   "note": "Costikyan 论不确定性在游戏里的作用。",
+   "viaBrowser": false
+  },
+  {
+   "group": "theory",
+   "id": "mit-characteristics",
+   "title": "Characteristics of Games",
+   "url": "https://mitpress.mit.edu/9780262017138/characteristics-of-games/",
+   "note": "从桌游出发讨论运气、技巧和游戏结构。",
+   "viaBrowser": false
+  },
+  {
+   "group": "theory",
+   "id": "doi-sdt-2006",
+   "title": "The Motivational Pull of Video Games: A Self-Determination Theory Approach | Motivation and Emotion | Springer Nature Link",
+   "url": "https://link.springer.com/article/10.1007/s11031-006-9051-8?error=cookies_not_supported&code=89da80ae-a2d8-4812-8be4-d4ed4d48125f",
+   "note": "用自我决定理论解释游戏动机的实证论文。",
+   "viaBrowser": false
+  },
+  {
+   "group": "theory",
+   "id": "digra-library",
+   "title": "DiGRA Digital Library",
+   "url": "https://dl.digra.org/index.php/dl",
+   "note": "游戏研究协会的论文库。",
+   "viaBrowser": false
+  },
+  {
+   "group": "primary",
+   "id": "gdc-vault",
+   "title": "GDC Vault",
+   "url": "https://gdcvault.com/",
+   "note": "GDC 演讲的官方存档。很多设计意图最早的公开陈述在这里。",
+   "viaBrowser": false
+  },
+  {
+   "group": "primary",
+   "id": "game-developer",
+   "title": "Game Industry News, Deep Dives, and Interviews | Game Developer",
+   "url": "https://www.gamedeveloper.com/",
+   "note": "原 Gamasutra。深度文章和开发者复盘。",
+   "viaBrowser": false
+  },
+  {
+   "group": "primary",
+   "id": "lost-garden",
+   "title": "Lostgarden",
+   "url": "https://lostgarden.com/",
+   "note": "Daniel Cook 的博客，写学习和技能原子那一类主题。",
+   "viaBrowser": false
+  },
+  {
+   "group": "primary",
+   "id": "sirlin",
+   "title": "Sirlin.Net &mdash; Game Design",
+   "url": "https://www.sirlin.net/",
+   "note": "关于对抗性游戏设计的长文。",
+   "viaBrowser": false
+  },
+  {
+   "group": "primary",
+   "id": "lol-patch-notes",
+   "title": "Patch Notes",
+   "url": "https://www.leagueoflegends.com/en-us/news/tags/patch-notes/",
+   "note": "《英雄联盟》的官方补丁说明，是带日期的数值调整记录。",
+   "viaBrowser": false
+  },
+  {
+   "group": "primary",
+   "id": "dota2-patches",
+   "title": "",
+   "url": "https://www.dota2.com/patches",
+   "note": "《Dota 2》的官方补丁历史。",
+   "viaBrowser": false
+  },
+  {
+   "group": "primary",
+   "id": "nintendo-ir",
+   "title": "IR Information : Sales Data - Top Selling Title Sales Units",
+   "url": "https://www.nintendo.co.jp/ir/en/finance/software/index.html",
+   "note": "任天堂披露的主力作品出货数据。规模类的断言应该引这里，而不是引二手报道。",
+   "viaBrowser": false
+  },
+  {
+   "group": "primary",
+   "id": "cedec",
+   "title": "CEDEC2027",
+   "url": "https://cedec.cesa.or.jp/2027/",
+   "note": "日本的 CEDEC 大会。",
+   "viaBrowser": false
+  },
+  {
+   "group": "primary",
+   "id": "tencent-gi",
+   "title": "Tencent Institute of Games",
+   "url": "https://gameinstitute.tencent.com/",
+   "note": "腾讯游戏学堂，中文的开发者文章和课程。",
+   "viaBrowser": false
+  },
+  {
+   "group": "primary",
+   "id": "indienova",
+   "title": "独立精神 | indienova 独立游戏",
+   "url": "https://indienova.com/",
+   "note": "中文独立游戏社区。",
+   "viaBrowser": false
+  },
+  {
+   "group": "primary",
+   "id": "gcores",
+   "title": "机核 GCORES",
+   "url": "https://www.gcores.com/",
+   "note": "机核，中文的游戏文化内容。",
+   "viaBrowser": false
+  },
+  {
+   "group": "primary",
+   "id": "nppa",
+   "title": "国家新闻出版署",
+   "url": "https://www.nppa.gov.cn/",
+   "note": "国家新闻出版署。抽卡概率公示、未成年人游戏时长这些规定的发布机构。",
+   "viaBrowser": false
+  },
+  {
+   "group": "database",
+   "id": "ludii",
+   "title": "Ludii Portal",
+   "url": "https://ludii.games/",
+   "note": "Ludii 项目的网站，可以在线试玩它形式化过的桌游。",
+   "viaBrowser": false
+  },
+  {
+   "group": "database",
+   "id": "roguebasin",
+   "title": "RogueBasin",
+   "url": "https://www.roguebasin.com/index.php/Main_Page",
+   "note": "roguelike 开发 wiki。",
+   "viaBrowser": false
+  },
+  {
+   "group": "tool",
+   "id": "redblob",
+   "title": "Red Blob Games",
+   "url": "https://www.redblobgames.com/",
+   "note": "用可以拖动的图讲解游戏里的常用算法：寻路、六边形、程序化生成。",
+   "viaBrowser": false
+  },
+  {
+   "group": "tool",
+   "id": "gpp",
+   "title": "Game Programming Patterns",
+   "url": "https://gameprogrammingpatterns.com/",
+   "note": "《Game Programming Patterns》的在线全文。",
+   "viaBrowser": false
+  },
+  {
+   "group": "tool",
+   "id": "machinations",
+   "title": "Machinations - The AI Economic Harness",
+   "url": "https://machinations.io/",
+   "note": "画游戏经济图的工具。",
+   "viaBrowser": false
+  },
+  {
+   "group": "tool",
+   "id": "balance-concepts",
+   "title": "Game Balance Concepts | A continued experiment in game design and teaching",
+   "url": "https://gamebalanceconcepts.wordpress.com/",
+   "note": "Ian Schreiber 的游戏平衡课程笔记。",
+   "viaBrowser": false
+  },
+  {
+   "group": "ui",
+   "id": "interface-in-game",
+   "title": "Interface In Game | Collection of video games UI | Screenshots and videos",
+   "url": "https://interfaceingame.com/",
+   "note": "按游戏和界面类型整理的真实游戏界面截图与录屏。",
+   "viaBrowser": false
+  },
+  {
+   "group": "ui",
+   "id": "game-a11y",
+   "title": "Game Accessibility Guidelines &#8211; A straightforward reference for inclusive game design",
+   "url": "https://gameaccessibilityguidelines.com/",
+   "note": "游戏可访问性指南，按门槛分级。",
+   "viaBrowser": false
+  }
+ ],
+ "design": [
+  {
+   "repo": "radix-ui/colors",
+   "url": "https://github.com/radix-ui/colors",
+   "stars": 1775,
+   "license": "MIT",
+   "took": "十二阶语义色阶的思路：背景、边框、文字各有固定档位。本站的色值是自建的，沿用了这种分档方式。"
+  },
+  {
+   "repo": "adobe/leonardo",
+   "url": "https://github.com/adobe/leonardo",
+   "stars": 2219,
+   "license": "Apache-2.0",
+   "took": "按对比度生成主题。本站用脚本实测了 38 组配色的对比度，要求都不低于 4.5 : 1。"
+  },
+  {
+   "repo": "primer/css",
+   "url": "https://github.com/primer/css",
+   "stars": 13068,
+   "license": "MIT",
+   "took": "小字号、等宽数字、克制的描边。表格里的数字对齐用的是等宽数字。"
+  },
+  {
+   "repo": "carbon-design-system/carbon",
+   "url": "https://github.com/carbon-design-system/carbon",
+   "stars": 9694,
+   "license": "Apache-2.0",
+   "took": "把信息密度当成设计参数；标题层级编号化。"
+  },
+  {
+   "repo": "palantir/blueprint",
+   "url": "https://github.com/palantir/blueprint",
+   "stars": 22283,
+   "license": "Apache-2.0",
+   "took": "深色优先、等宽数字、紧凑的数据表。"
+  },
+  {
+   "repo": "ant-design/ant-design",
+   "url": "https://github.com/ant-design/ant-design",
+   "stars": 100574,
+   "license": "MIT",
+   "took": "八像素基准网格，以及表单控件的尺寸档位。"
+  },
+  {
+   "repo": "mui/material-ui",
+   "url": "https://github.com/mui/material-ui",
+   "stars": 99483,
+   "license": "MIT",
+   "took": "用叠加一层透明度来表达悬停和按下，而不是换一种颜色。"
+  },
+  {
+   "repo": "microsoft/fluentui",
+   "url": "https://github.com/microsoft/fluentui",
+   "stars": 20473,
+   "license": "NOASSERTION",
+   "took": "焦点环和键盘可达性的处理方式。"
+  },
+  {
+   "repo": "elastic/eui",
+   "url": "https://github.com/elastic/eui",
+   "stars": 6389,
+   "license": "NOASSERTION",
+   "took": "高密度数据表的行高与对齐。"
+  },
+  {
+   "repo": "tremorlabs/tremor",
+   "url": "https://github.com/tremorlabs/tremor",
+   "stars": 3782,
+   "license": "Apache-2.0",
+   "took": "图表只留必要的网格线和刻度。"
+  },
+  {
+   "repo": "apache/echarts",
+   "url": "https://github.com/apache/echarts",
+   "stars": 67937,
+   "license": "Apache-2.0",
+   "took": "参考它坐标轴和提示的克制程度。本站的图表是手写的 SVG。"
+  },
+  {
+   "repo": "motiondivision/motion",
+   "url": "https://github.com/motiondivision/motion",
+   "stars": 36369,
+   "license": "MIT",
+   "took": "动效只动位移和透明度；时长分成快、中、慢三档。"
+  },
+  {
+   "repo": "argyleink/open-props",
+   "url": "https://github.com/argyleink/open-props",
+   "stars": 5605,
+   "license": "MIT",
+   "took": "用 CSS 变量集中管理尺寸和缓动曲线。"
+  },
+  {
+   "repo": "w3c/aria-practices",
+   "url": "https://github.com/w3c/aria-practices",
+   "stars": 1372,
+   "license": "NOASSERTION",
+   "took": "章节导航、分段按钮、展开折叠的无障碍写法。"
+  },
+  {
+   "repo": "tailwindlabs/tailwindcss",
+   "url": "https://github.com/tailwindlabs/tailwindcss",
+   "stars": 99156,
+   "license": "MIT",
+   "took": "借鉴了工具类的命名习惯，没有使用框架本身。"
+  },
+  {
+   "repo": "shadcn-ui/ui",
+   "url": "https://github.com/shadcn-ui/ui",
+   "stars": 130534,
+   "license": "MIT",
+   "took": "反面参考：它是目前最容易被一眼认出来的模板外观。本站刻意避开。"
+  },
+  {
+   "repo": "chakra-ui/chakra-ui",
+   "url": "https://github.com/chakra-ui/chakra-ui",
+   "stars": 40796,
+   "license": "MIT",
+   "took": "看过，没有直接采用。"
+  },
+  {
+   "repo": "mantinedev/mantine",
+   "url": "https://github.com/mantinedev/mantine",
+   "stars": 32109,
+   "license": "MIT",
+   "took": "看过，没有直接采用。"
+  },
+  {
+   "repo": "saadeghi/daisyui",
+   "url": "https://github.com/saadeghi/daisyui",
+   "stars": 43193,
+   "license": "MIT",
+   "took": "看过，没有直接采用。"
+  },
+  {
+   "repo": "grommet/grommet",
+   "url": "https://github.com/grommet/grommet",
+   "stars": 8350,
+   "license": "Apache-2.0",
+   "took": "看过，没有直接采用。"
+  },
+  {
+   "repo": "kiwicom/orbit",
+   "url": "https://github.com/kiwicom/orbit",
+   "stars": 1436,
+   "license": "MIT",
+   "took": "看过，没有直接采用。"
+  },
+  {
+   "repo": "element-plus/element-plus",
+   "url": "https://github.com/element-plus/element-plus",
+   "stars": 27905,
+   "license": "MIT",
+   "took": "看过，没有直接采用。"
+  },
+  {
+   "repo": "arco-design/arco-design",
+   "url": "https://github.com/arco-design/arco-design",
+   "stars": 5789,
+   "license": "MIT",
+   "took": "看过，没有直接采用。"
+  },
+  {
+   "repo": "DouyinFE/semi-design",
+   "url": "https://github.com/DouyinFE/semi-design",
+   "stars": 10723,
+   "license": "NOASSERTION",
+   "took": "看过，没有直接采用。"
+  },
+  {
+   "repo": "Shopify/polaris",
+   "url": "https://github.com/Shopify/polaris",
+   "stars": 6144,
+   "license": "NOASSERTION",
+   "took": "看过，没有直接采用。"
+  },
+  {
+   "repo": "material-components/material-components-web",
+   "url": "https://github.com/material-components/material-components-web",
+   "stars": 17020,
+   "license": "MIT",
+   "took": "看过，没有直接采用。"
+  },
+  {
+   "repo": "radix-ui/primitives",
+   "url": "https://github.com/radix-ui/primitives",
+   "stars": 19784,
+   "license": "MIT",
+   "took": "看过，没有直接采用。"
+  },
+  {
+   "repo": "primer/primitives",
+   "url": "https://github.com/primer/primitives",
+   "stars": 425,
+   "license": "MIT",
+   "took": "看过，没有直接采用。"
+  }
+ ],
+ "excluded": [
+  {
+   "name": "BoardGameGeek 的机制分类和数据接口文档",
+   "reason": "站点拦截了自动访问。需要人工确认后再收录。"
+  },
+  {
+   "name": "MobyGames、IGDB、SteamDB",
+   "reason": "站点拦截了自动访问。需要人工确认后再收录。"
+  },
+  {
+   "name": "The Cutting Room Floor",
+   "reason": "站点拦截了自动访问。需要人工确认后再收录。"
+  },
+  {
+   "name": "The Game UI Database",
+   "reason": "站点拦截了自动访问。需要人工确认后再收录。"
+  },
+  {
+   "name": "Wikidata 的电子游戏条目",
+   "reason": "访问时被限流，没有确认。"
+  },
+  {
+   "name": "GameLook",
+   "reason": "访问时连接被重置，没有确认。"
+  },
+  {
+   "name": "柏林诠释（roguelike 定义）",
+   "reason": "访问时连接中断，没有确认。"
+  },
+  {
+   "name": "TrueSkill 2 论文",
+   "reason": "原先记下的 DOI 并不存在，已剔除。"
+  },
+  {
+   "name": "GDC 的 YouTube 频道",
+   "reason": "原先记下的频道地址返回 404，已剔除。"
+  }
+ ]
+}

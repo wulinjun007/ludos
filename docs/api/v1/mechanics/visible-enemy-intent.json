@@ -1,0 +1,94 @@
+{
+ "id": "visible-enemy-intent",
+ "name": "敌人意图公开",
+ "enName": "Visible Enemy Intent Telegraphing",
+ "layer": "L3",
+ "category": "信息透明",
+ "mda": [
+  "Challenge",
+  "Discovery"
+ ],
+ "genreDNA": [
+  "Deckbuilder",
+  "Tactics",
+  "Turn-Based-RPG"
+ ],
+ "problemSolved": "敌人下一回合要做什么、打多少伤害都提前公开，玩家可以算。",
+ "formalSpec": {
+  "verb": "EXPOSE_NEXT_ACTION(enemy.intent = {type, exact_dmg, target})",
+  "inputSignal": "玩家回合开始前，所有敌人头顶标出下一回合要做的动作和精确伤害数值。",
+  "stateTransition": "EnemyLocksIntent -> DisplayExactMath -> PlayerSolvesOptimizationPuzzle -> Resolve",
+  "resourceFlow": "Machinations: HiddenAIState -> TransparencyLens -> TacticalPrecision(+200%)"
+ },
+ "parameters": [
+  {
+   "key": "infoGranularity",
+   "label": "信息披露颗粒度",
+   "range": {
+    "text": "完整伤害数值 (StS) vs 目标格+顺序 (Into the Breach)",
+    "status": "pending"
+   },
+   "reference": {
+    "text": "披露越精确，策略解谜密度越高",
+    "status": "pending",
+    "correction": ""
+   }
+  }
+ ],
+ "synergies": [
+  "deckbuilding-cycle",
+  "turn-based-phase-split",
+  "input-rng-draw",
+  "deterministic-preview"
+ ],
+ "conflicts": [],
+ "degenerateTrap": "若敌人只有单调重复意图且无组合威胁，完全透明会退化成无聊的加减法算术题。",
+ "counterPatch": "给敌人配置「动态意图变化/状态反制」与「多敌交叉威胁」（防住 A 就必须卖血杀掉即将招怪的 B）。",
+ "killCriteria": "玩家每回合防御值溢出浪费（多叠无用护甲）的比例比盲猜制降低 60% 以上。",
+ "lineage": [
+  {
+   "year": {
+    "value": 2017,
+    "status": "pending"
+   },
+   "game": "Slay the Spire",
+   "mutation": {
+    "text": "用极简头顶意图图标彻底重构现代回合制卡牌体验",
+    "status": "pending"
+   }
+  },
+  {
+   "year": {
+    "value": 2018,
+    "status": "pending"
+   },
+   "game": "Into the Breach",
+   "mutation": {
+    "text": "把敌人下一回合的精确伤害和结算顺序全部公开，战斗变成可以推算的谜题",
+    "status": "pending"
+   }
+  }
+ ],
+ "primarySources": [
+  "GDC 2019 Anthony Giovannetti《Slay the Spire》Intent UI Iteration History",
+  "GDC 2019 Matthew Davis《Into the Breach Design Postmortem》"
+ ],
+ "review": "ai-draft",
+ "layerName": "信息与不确定性",
+ "sources": [
+  {
+   "text": "GDC 2019 Anthony Giovannetti《Slay the Spire》Intent UI Iteration History",
+   "status": "pending",
+   "correction": "",
+   "evidence": ""
+  },
+  {
+   "text": "GDC 2019 Matthew Davis《Into the Breach Design Postmortem》",
+   "status": "pending",
+   "correction": "",
+   "evidence": ""
+  }
+ ],
+ "codeStub": "export interface EnemyIntent {\n  kind: 'ATTACK' | 'DEFEND' | 'DEBUFF' | 'MULTI_ATTACK';\n  exactDamage?: number; hits?: number; targetId: string;\n}",
+ "markdown": "mechanics/visible-enemy-intent.md"
+}

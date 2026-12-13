@@ -1,0 +1,95 @@
+{
+ "id": "sandbox-emergent-affordance",
+ "name": "沙盒物理",
+ "enName": "Emergent Sandbox Affordance & Toybox",
+ "layer": "L4",
+ "category": "关卡结构",
+ "mda": [
+  "Expression",
+  "Discovery",
+  "Fellowship"
+ ],
+ "genreDNA": [
+  "Sandbox",
+  "Immersive-Sim",
+  "Survival-Craft"
+ ],
+ "problemSolved": "环境里的东西都遵循同一套物理规则，玩家可以自己拼出工具和玩法。",
+ "formalSpec": {
+  "verb": "COMBINE_PRIMITIVES(Physics + Joints + Redstone/Logic + WorldBlocks)",
+  "inputSignal": "给所有环境物体赋予一致物理质量、浮力、粘连、动力与逻辑信号，玩家自由拼装载具、红石机器或荒诞陷阱。",
+  "stateTransition": "ObserveAffordance -> PrototypeContraption -> EmergentResult -> ViralShare",
+  "resourceFlow": "Machinations: OrthogonalBuildingBlocks -> CombinatorialCreativity -> InfiniteUGC"
+ },
+ "parameters": [
+  {
+   "key": "affordanceClarity",
+   "label": "可供性直觉度",
+   "range": {
+    "text": "无需说明书即可从外观看懂功能",
+    "status": "pending"
+   },
+   "reference": {
+    "text": "Zelda Tears of the Kingdom 究极手+风扇/火箭零门槛造高达",
+    "status": "pending",
+    "correction": ""
+   }
+  }
+ ],
+ "synergies": [
+  "chemistry-state-engine",
+  "automation-belt-throughput",
+  "momentum-portal-conservation",
+  "durability-attrition"
+ ],
+ "conflicts": [],
+ "degenerateTrap": "如果完全没有宏观目标引导，非创造型玩家在 30 分钟后就会陷入“我不知道该干嘛”的虚无空旷感。",
+ "counterPatch": "采用「开放沙盒 + 轻量目标钩子（如《我的世界》末影龙/《王国之泪》神庙考题）」，先给具体问题再放任你用离谱手段破题。",
+ "killCriteria": "社交媒体 UGC 分享中，策划团队在开发期从未预想过的野生造物/玩法占比 ≥ 40%。",
+ "lineage": [
+  {
+   "year": {
+    "value": 2009,
+    "status": "pending"
+   },
+   "game": "Minecraft",
+   "mutation": {
+    "text": "体素破坏重建 + 红石图灵完备逻辑，打造史上最伟大沙盒",
+    "status": "pending"
+   }
+  },
+  {
+   "year": {
+    "value": 2023,
+    "status": "pending"
+   },
+   "game": "Zelda: Tears of the Kingdom",
+   "mutation": {
+    "text": "Ultrahand 物理刚体实时粘连+左纳乌组件把工程创造大众化",
+    "status": "pending"
+   }
+  }
+ ],
+ "primarySources": [
+  "GDC 2024 Takuhiro Dohta《Tunes of the Kingdom: Evolving Physics and Sounds for Tears of the Kingdom》",
+  "Don Norman《The Design of Everyday Things》Affordance Theory Applied to Games"
+ ],
+ "review": "ai-draft",
+ "layerName": "空间与节奏",
+ "sources": [
+  {
+   "text": "GDC 2024 Takuhiro Dohta《Tunes of the Kingdom: Evolving Physics and Sounds for Tears of the Kingdom》",
+   "status": "pending",
+   "correction": "",
+   "evidence": ""
+  },
+  {
+   "text": "Don Norman《The Design of Everyday Things》Affordance Theory Applied to Games",
+   "status": "pending",
+   "correction": "",
+   "evidence": ""
+  }
+ ],
+ "codeStub": "export interface PhysicalAffordance { mass: number; buoyancy: number; conductive: boolean; attachSockets: Vec3[]; }",
+ "markdown": "mechanics/sandbox-emergent-affordance.md"
+}

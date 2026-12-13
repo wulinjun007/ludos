@@ -1,0 +1,122 @@
+{
+ "id": "deckbuilding-cycle",
+ "name": "牌库构筑",
+ "enName": "Deckbuilding & Thinning Loop",
+ "layer": "L2",
+ "category": "构筑",
+ "mda": [
+  "Discovery",
+  "Expression",
+  "Challenge"
+ ],
+ "genreDNA": [
+  "Roguelike-Deckbuilder",
+  "Boardgame",
+  "Strategy"
+ ],
+ "problemSolved": "玩家改的是自己的牌库，删掉一张废牌有时比拿到强牌更有用。",
+ "formalSpec": {
+  "verb": "CYCLE_DECK(Draw -> Play -> Discard -> Reshuffle) + MUTATE(Add | Remove | Upgrade)",
+  "inputSignal": "玩家每回合从有限牌库抽固定张数，用完进入弃牌堆并重洗；战后三选一加牌或花钱删牌，动态改变单张核心牌的出现周期。",
+  "stateTransition": "DrawPile -> Hand -> Play(EnergyCost) -> DiscardPile -> [Empty? Shuffle]",
+  "resourceFlow": "Machinations: DeckSize(DilutionFriction) <-> CardRemoval(EfficiencyBoost) -> EngineCombo"
+ },
+ "parameters": [
+  {
+   "key": "handSize",
+   "label": "每回合抽牌数",
+   "range": {
+    "text": "4 – 6 张",
+    "status": "pending"
+   },
+   "reference": {
+    "text": "Dominion / Slay the Spire 黄金常量: 5 张（恰好适配工作记忆上限）",
+    "status": "pending",
+    "correction": ""
+   }
+  },
+  {
+   "key": "deckThinningCost",
+   "label": "删牌递增税",
+   "range": {
+    "text": "75g + 25g/次",
+    "status": "pending"
+   },
+   "reference": {
+    "text": "防止牌组被精简到几张就形成无限循环",
+    "status": "pending",
+    "correction": ""
+   }
+  }
+ ],
+ "synergies": [
+  "turn-based-phase-split",
+  "input-rng-draw",
+  "visible-enemy-intent",
+  "exponential-multiplier-scaling"
+ ],
+ "conflicts": [
+  "parry-deflection",
+  "commitment-animation"
+ ],
+ "degenerateTrap": "如果删牌太便宜、抽牌又不要钱，就会出现“0 费无限循环”，Boss 战变成看动画。",
+ "counterPatch": "给商店删牌加递增税 + 引入牌库污染机制（状态牌/诅咒牌）+ 少数 Boss 设单回合出牌上限(时光老头)。",
+ "killCriteria": "高手局中「主动跳过选牌(Skip Card)」的决策占比应达到 25%–45%（证明加牌存在真实稀释权衡）。",
+ "lineage": [
+  {
+   "year": {
+    "value": 2008,
+    "status": "pending"
+   },
+   "game": "Dominion 领土",
+   "mutation": {
+    "text": "Donald X. Vaccarino 发明桌游牌库构筑品类",
+    "status": "pending"
+   }
+  },
+  {
+   "year": {
+    "value": 2017,
+    "status": "pending"
+   },
+   "game": "Slay the Spire 杀戮尖塔",
+   "mutation": {
+    "text": "与肉鸽爬塔+遗物+敌方意图预告结合，引爆全球电子牌库浪潮",
+    "status": "pending"
+   }
+  },
+  {
+   "year": {
+    "value": 2024,
+    "status": "pending"
+   },
+   "game": "Balatro 小丑牌",
+   "mutation": {
+    "text": "把牌库修改和“小丑牌”的全局乘区分开，组合空间一下子变大",
+    "status": "pending"
+   }
+  }
+ ],
+ "primarySources": [
+  "GDC 2019 Anthony Giovannetti《Slay the Spire: Metrics Driven Design and Balance》",
+  "Donald X. Vaccarino《The Secret History of Dominion》Primary Essay"
+ ],
+ "review": "ai-draft",
+ "layerName": "资源与成长经济",
+ "sources": [
+  {
+   "text": "GDC 2019 Anthony Giovannetti《Slay the Spire: Metrics Driven Design and Balance》",
+   "status": "pending",
+   "correction": "",
+   "evidence": ""
+  },
+  {
+   "text": "Donald X. Vaccarino《The Secret History of Dominion》Primary Essay",
+   "status": "pending",
+   "correction": "",
+   "evidence": ""
+  }
+ ],
+ "codeStub": "export function drawCards(drawPile: Card[], discardPile: Card[], n: number): Card[] {\n  const hand: Card[] = [];\n  for (let i = 0; i < n; i++) {\n    if (drawPile.length === 0 && discardPile.length > 0) drawPile.push(...shuffle(discardPile.splice(0)));\n    if (drawPile.length > 0) hand.push(drawPile.pop()!);\n  }\n  return hand;\n}",
+ "markdown": "mechanics/deckbuilding-cycle.md"
+}

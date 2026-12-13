@@ -1,0 +1,119 @@
+{
+ "id": "ai-director-pacing",
+ "name": "节奏导演",
+ "enName": "AI Director Procedural Tension-Release Pacing",
+ "layer": "L4",
+ "category": "节奏控制",
+ "mda": [
+  "Sensation",
+  "Fellowship",
+  "Challenge"
+ ],
+ "genreDNA": [
+  "Co-op-Shooter",
+  "Horror",
+  "Survival",
+  "Roguelike"
+ ],
+ "problemSolved": "系统根据玩家的状态调整刷怪和补给，交替安排紧张和喘息。",
+ "formalSpec": {
+  "verb": "OBSERVE_PLAYER_INTENSITY() -> SWITCH_PHASE(BuildUp | Peak | Sustain | Relax)",
+  "inputSignal": "系统持续采样玩家血量、弹药、受击频率与站位密度合成“情感紧张度”，按正弦波目标动态增减刷怪与补给投放。",
+  "stateTransition": "BuildUp(SpawnHorde) -> Peak(Intensity>80%) -> PeakSustain(3-5s) -> Relax(StopSpawns+Supply)",
+  "resourceFlow": "Machinations: TelemetrySensor -> ClosedLoopPIDController -> TargetFlowSineWave"
+ },
+ "parameters": [
+  {
+   "key": "relaxDurationSec",
+   "label": "高潮后喘息冷却时长",
+   "range": {
+    "text": "30 – 45 秒",
+    "status": "pending"
+   },
+   "reference": {
+    "text": "Valve L4D AI Director 在峰值后强制停刷，让玩家重整情绪再迎下次惊吓",
+    "status": "pending",
+    "correction": ""
+   }
+  },
+  {
+   "key": "adaptiveSupply",
+   "label": "残局动态补给救场",
+   "range": {
+    "text": "队伍均血 < 35% 时提高下一房医药包概率",
+    "status": "pending"
+   },
+   "reference": {
+    "text": "在不显山露水的前提下制造“差一点全灭却翻盘”的电影感",
+    "status": "pending",
+    "correction": ""
+   }
+  }
+ ],
+ "synergies": [
+  "push-forward-sustain",
+  "auto-fire-movement-focus",
+  "rubber-banding-comeback"
+ ],
+ "conflicts": [],
+ "degenerateTrap": "如果动态难度调节太露骨（如玩家故意掉血就能白嫖神装，或打太好被恶意刷 10 只 Boss 惩罚），会摧毁公平信任。",
+ "counterPatch": "把动态调节严格限定在「节奏间隔与遭遇变体」，绝不暗改同一只怪的基础血量或伤害数值（如《生化危机4》隐式上限管控）。",
+ "killCriteria": "30 分钟合作关卡内呈现出 4–6 个清晰的心流峰谷波形，同一张图重玩 5 次的遭遇热点重合率 < 30%。",
+ "lineage": [
+  {
+   "year": {
+    "value": 2005,
+    "status": "pending"
+   },
+   "game": "Resident Evil 4",
+   "mutation": {
+    "text": "三上真司隐藏动态难度系统，保持生死一线恐怖张力",
+    "status": "pending"
+   }
+  },
+  {
+   "year": {
+    "value": 2008,
+    "status": "pending"
+   },
+   "game": "Left 4 Dead",
+   "mutation": {
+    "text": "Valve 公开介绍过 AI Director 的做法，之后很多游戏跟着做动态节奏",
+    "status": "pending"
+   }
+  },
+  {
+   "year": {
+    "value": 2014,
+    "status": "pending"
+   },
+   "game": "Alien: Isolation",
+   "mutation": {
+    "text": "双层 AI 导演（宏观导演知道玩家位置，异形本体仅获模糊线索）",
+    "status": "pending"
+   }
+  }
+ ],
+ "primarySources": [
+  "GDC 2009 Michael Booth (Valve)《The AI Systems of Left 4 Dead》Original Slides",
+  "AI and Games: Dual-AI Director Architecture of Alien: Isolation"
+ ],
+ "review": "ai-draft",
+ "layerName": "空间与节奏",
+ "sources": [
+  {
+   "text": "GDC 2009 Michael Booth (Valve)《The AI Systems of Left 4 Dead》Original Slides",
+   "status": "pending",
+   "correction": "",
+   "evidence": ""
+  },
+  {
+   "text": "AI and Games: Dual-AI Director Architecture of Alien: Isolation",
+   "status": "pending",
+   "correction": "",
+   "evidence": ""
+  }
+ ],
+ "codeStub": "export function stepDirector(intensity: number, phase: DirectorPhase, timer: number): DirectorPhase {\n  if (phase === 'BUILD_UP' && intensity > 0.85) return 'PEAK_FADE';\n  if (phase === 'PEAK_FADE' && intensity < 0.25) return 'RELAX';\n  if (phase === 'RELAX' && timer > 35) return 'BUILD_UP';\n  return phase;\n}",
+ "markdown": "mechanics/ai-director-pacing.md"
+}

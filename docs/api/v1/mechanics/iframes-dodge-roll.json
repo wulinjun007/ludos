@@ -1,0 +1,134 @@
+{
+ "id": "iframes-dodge-roll",
+ "name": "闪避与翻滚",
+ "enName": "Invincibility-Frame (i-Frame) Dodge",
+ "layer": "L0",
+ "category": "攻防判定",
+ "mda": [
+  "Challenge",
+  "Sensation"
+ ],
+ "genreDNA": [
+  "Souls-like",
+  "Action",
+  "Roguelike",
+  "Bullet-Hell"
+ ],
+ "problemSolved": "翻滚或闪避的一小段时间里角色不会受伤，玩家靠掐准时机躲开大范围攻击。",
+ "formalSpec": {
+  "verb": "PHASE_SHIFT(dir, stamina_cost)",
+  "inputSignal": "方向+闪避键；输入后立刻或短启动进入无碰撞伤害态，随后强制进入不可取消后摇。",
+  "stateTransition": "Neutral -> Startup(0-2f) -> Invulnerable(8-15f) -> VulnerableRecovery(8-14f)",
+  "resourceFlow": "Machinations: Drain(Stamina) -> TemporaryImmunity(iFrames) + Reposition"
+ },
+ "parameters": [
+  {
+   "key": "iFrames",
+   "label": "无敌帧数 (60fps)",
+   "range": {
+    "text": "8 – 16f (133–266ms)",
+    "status": "pending"
+   },
+   "reference": {
+    "text": "Elden Ring 中滚: 13f (总26f) | Monster Hunter: 7f | Hades Dash: 10f",
+    "status": "pending",
+    "correction": ""
+   }
+  },
+  {
+   "key": "recoveryFrames",
+   "label": "脆弱后摇帧",
+   "range": {
+    "text": "6 – 14f",
+    "status": "pending"
+   },
+   "reference": {
+    "text": "Elden Ring: 8f 易伤惩罚窗口防连滚",
+    "status": "pending",
+    "correction": ""
+   }
+  },
+  {
+   "key": "staminaCost",
+   "label": "精力/冷却成本",
+   "range": {
+    "text": "15–25% 精力条 或 0.4s CD",
+    "status": "pending"
+   },
+   "reference": {
+    "text": "Dark Souls 3 偏低精力耗导致翻滚过强",
+    "status": "pending",
+    "correction": ""
+   }
+  }
+ ],
+ "synergies": [
+  "stamina-commitment",
+  "telegraphed-windup",
+  "coyote-input-buffer",
+  "commitment-animation"
+ ],
+ "conflicts": [
+  "passive-regen"
+ ],
+ "degenerateTrap": "若无敌帧占比 >65% 或无精力/冷却限制，玩家可无限滚穿一切机制，Boss 攻击形同虚设。",
+ "counterPatch": "配合「快慢刀延时变速攻击（Roll-Catching）」与「后摇脆弱窗 + 精力耗尽惩罚」。",
+ "killCriteria": "若测试中新手靠盲目连按翻滚即可无伤通过 70% Boss 连段，说明无敌占比过高或敌人缺乏 Roll-Catch 节奏变化。",
+ "lineage": [
+  {
+   "year": {
+    "value": 2004,
+    "status": "pending"
+   },
+   "game": "Monster Hunter",
+   "mutation": {
+    "text": "极窄 6–7f 翻滚无敌帧，强调站位优先而非穿招",
+    "status": "pending"
+   }
+  },
+  {
+   "year": {
+    "value": 2009,
+    "status": "pending"
+   },
+   "game": "Demon’s Souls",
+   "mutation": {
+    "text": "负重分级决定翻滚帧数与后摇，构筑与动作耦合",
+    "status": "pending"
+   }
+  },
+  {
+   "year": {
+    "value": 2020,
+    "status": "pending"
+   },
+   "game": "Hades",
+   "mutation": {
+    "text": "极短冷却双冲刺 + 冲刺攻击派生，转向高频机动清屏",
+    "status": "pending"
+   }
+  }
+ ],
+ "primarySources": [
+  "Elden Ring Param Table (EquipLoad <70% Medium Roll = 13 iFrames / 21f cancel)",
+  "Supergiant Games《Hades》Dash I-Frame & Attack-Cancel Design Breakdown"
+ ],
+ "review": "ai-draft",
+ "layerName": "核心动词与手感",
+ "sources": [
+  {
+   "text": "Elden Ring Param Table (EquipLoad <70% Medium Roll = 13 iFrames / 21f cancel)",
+   "status": "pending",
+   "correction": "",
+   "evidence": ""
+  },
+  {
+   "text": "Supergiant Games《Hades》Dash I-Frame & Attack-Cancel Design Breakdown",
+   "status": "pending",
+   "correction": "",
+   "evidence": ""
+  }
+ ],
+ "codeStub": "export const ROLL_CONFIG = { totalFrames: 26, iFrameStart: 0, iFrameEnd: 13, staminaCost: 22 };\nexport function isInvulnerable(rollFrame: number): boolean {\n  return rollFrame >= ROLL_CONFIG.iFrameStart && rollFrame < ROLL_CONFIG.iFrameEnd;\n}",
+ "markdown": "mechanics/iframes-dodge-roll.md"
+}

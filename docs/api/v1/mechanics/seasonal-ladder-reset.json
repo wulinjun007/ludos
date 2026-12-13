@@ -1,0 +1,96 @@
+{
+ "id": "seasonal-ladder-reset",
+ "name": "赛季重置",
+ "enName": "Seasonal Ladder Reset & Fresh Economy Cycle",
+ "layer": "L5",
+ "category": "单局结构",
+ "mda": [
+  "Discovery",
+  "Fellowship",
+  "Challenge"
+ ],
+ "genreDNA": [
+  "ARPG",
+  "Extraction",
+  "Survival",
+  "Competitive"
+ ],
+ "problemSolved": "每隔几个月开一个新赛季，进度和经济重新开始，新老玩家站上同一条起跑线。",
+ "formalSpec": {
+  "verb": "ARCHIVE_OLD_REALM() -> LAUNCH_FRESH_LEAGUE(new_mechanic_M, zero_economy)",
+  "inputSignal": "旧角色保留在永久区，不删；新赛季开一个干净的经济环境，并加入一个当季专属的新机制。",
+  "stateTransition": "PeakLaunch -> 6WeekEconomyMaturity -> Saturation -> FreshSeasonHypeLoop",
+  "resourceFlow": "Machinations: PeriodicMacroReset -> Restores Day-1 Scarcity & Social Buzz"
+ },
+ "parameters": [
+  {
+   "key": "cadenceMonths",
+   "label": "黄金赛季周期",
+   "range": {
+    "text": "3 – 4 个月",
+    "status": "pending"
+   },
+   "reference": {
+    "text": "Path of Exile 13 周周期创造长达 11 年的持续增长脉冲曲线",
+    "status": "pending",
+    "correction": ""
+   }
+  }
+ ],
+ "synergies": [
+  "free-market-auction",
+  "hard-resource-sink",
+  "socket-combinatorics",
+  "loot-tier-gacha"
+ ],
+ "conflicts": [],
+ "degenerateTrap": "如果重置只是清空进度、新东西不够，玩家会觉得只是被逼着重刷一遍。",
+ "counterPatch": "每赛季必须交付至少 1 套改变核心构筑逻辑的新机制（并在赛季末择优吸收进永久核心库），且永久保留外观与图鉴。",
+ "killCriteria": "连续 4 个赛季开服首周峰值在线人数呈平稳或上升脉冲，而非单调衰减。",
+ "lineage": [
+  {
+   "year": {
+    "value": 2003,
+    "status": "pending"
+   },
+   "game": "Diablo II Ladder 1.10",
+   "mutation": {
+    "text": "天梯赛季重置与专属符文之语开启周期制刷宝浪潮",
+    "status": "pending"
+   }
+  },
+  {
+   "year": {
+    "value": 2013,
+    "status": "pending"
+   },
+   "game": "Path of Exile",
+   "mutation": {
+    "text": "把“13 周赛季实验场 + 择优并入主线”打磨成全球最稳健长线模式",
+    "status": "pending"
+   }
+  }
+ ],
+ "primarySources": [
+  "GDC 2019 Chris Wilson《Designing Path of Exile to Be Played Forever》SteamDB Concurrency Graphs",
+  "Rust / Escape from Tarkov Wipe Cycle Player Retention Telemetry"
+ ],
+ "review": "ai-draft",
+ "layerName": "长线、对抗与生态",
+ "sources": [
+  {
+   "text": "GDC 2019 Chris Wilson《Designing Path of Exile to Be Played Forever》SteamDB Concurrency Graphs",
+   "status": "pending",
+   "correction": "",
+   "evidence": ""
+  },
+  {
+   "text": "Rust / Escape from Tarkov Wipe Cycle Player Retention Telemetry",
+   "status": "pending",
+   "correction": "",
+   "evidence": ""
+  }
+ ],
+ "codeStub": "export function rolloverSeason(seasonNum: number, players: Account[]) {\n  players.forEach(p => { p.standardVault.push(...p.leagueStash); p.leagueStash = []; });\n  return { leagueId: `S${seasonNum + 1}`, economyInflation: 0 };\n}",
+ "markdown": "mechanics/seasonal-ladder-reset.md"
+}

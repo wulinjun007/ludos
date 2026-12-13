@@ -1,0 +1,120 @@
+{
+ "id": "turn-based-phase-split",
+ "name": "回合制与行动顺序",
+ "enName": "Turn-Based Phase Split & Initiative Timeline",
+ "layer": "L1",
+ "category": "决策结构",
+ "mda": [
+  "Challenge",
+  "Discovery",
+  "Expression"
+ ],
+ "genreDNA": [
+  "Tactics",
+  "Deckbuilder",
+  "JRPG",
+  "4X-Strategy"
+ ],
+ "problemSolved": "回合制下去掉了反应速度这个变量，玩家可以慢慢想。",
+ "formalSpec": {
+  "verb": "PHASE_LOOP(Upkeep -> PlayerDecision -> Resolution -> EnemyTurn)",
+  "inputSignal": "时间轴在玩家决策阶段完全静止；支持行动条插队(CTB/速度轴)或交替激活(Into the Breach / Baldur’s Gate 3)。",
+  "stateTransition": "Draw/APRefill -> PlayerPlan(InfiniteTime) -> CommitAction -> EnemyResolve",
+  "resourceFlow": "Machinations: TurnStart -> FixedBudget(AP/Mana) -> OptimalAllocation -> NextTurn"
+ },
+ "parameters": [
+  {
+   "key": "actionEconomy",
+   "label": "每回合决策动作数",
+   "range": {
+    "text": "2 – 5 个高含金量决策",
+    "status": "pending"
+   },
+   "reference": {
+    "text": "Slay the Spire 3 费 ≈ 出 2–4 张牌；过多动作易致分析瘫痪",
+    "status": "pending",
+    "correction": ""
+   }
+  },
+  {
+   "key": "initiativeType",
+   "label": "先手机制",
+   "range": {
+    "text": "全队交替 vs 速度行动条(CTB/ATB)",
+    "status": "pending"
+   },
+   "reference": {
+    "text": "崩坏星穹铁道/FFX 行动值(AV = 10000/Speed)创造拉条/推条深层维度",
+    "status": "pending",
+    "correction": ""
+   }
+  }
+ ],
+ "synergies": [
+  "deckbuilding-cycle",
+  "visible-enemy-intent",
+  "deterministic-preview",
+  "input-rng-draw"
+ ],
+ "conflicts": [],
+ "degenerateTrap": "若每回合大量低价值微操（如 20 个单位逐个点移动），会迅速拖慢节奏诱发疲劳（后期 4X 游戏通病）。",
+ "counterPatch": "严控可控单位上限(3–4 单位)、提供一键预演预览与撤销上一步移动(Undo Move)机制。",
+ "killCriteria": "单回合中“有实质分支权衡的决策”占比应 > 75%，无意义机械确认点击率 < 15%。",
+ "lineage": [
+  {
+   "year": {
+    "value": 1994,
+    "status": "pending"
+   },
+   "game": "X-COM: UFO Defense",
+   "mutation": {
+    "text": "时间单位(TU)+警戒射击(Overwatch)奠定现代战棋基础",
+    "status": "pending"
+   }
+  },
+  {
+   "year": {
+    "value": 2001,
+    "status": "pending"
+   },
+   "game": "Final Fantasy X",
+   "mutation": {
+    "text": "公开行动顺序条(CTB)让延迟/加速技能具备清晰可读规划性",
+    "status": "pending"
+   }
+  },
+  {
+   "year": {
+    "value": 2018,
+    "status": "pending"
+   },
+   "game": "Into the Breach",
+   "mutation": {
+    "text": "每局仅 5 回合×3 机甲，打造极高密度零废话回合制典范",
+    "status": "pending"
+   }
+  }
+ ],
+ "primarySources": [
+  "Keith Burgun《Clockwork Game Design》(Turn-Based Decision Density)",
+  "FFX CTB Action-Value Formula (AV = Base / Speed)"
+ ],
+ "review": "ai-draft",
+ "layerName": "技能原子与微循环",
+ "sources": [
+  {
+   "text": "Keith Burgun《Clockwork Game Design》(Turn-Based Decision Density)",
+   "status": "pending",
+   "correction": "",
+   "evidence": ""
+  },
+  {
+   "text": "FFX CTB Action-Value Formula (AV = Base / Speed)",
+   "status": "pending",
+   "correction": "",
+   "evidence": ""
+  }
+ ],
+ "codeStub": "export function advanceTimeline(units: CombatUnit[]): CombatUnit {\n  const minAV = Math.min(...units.map(u => u.actionValue));\n  units.forEach(u => u.actionValue -= minAV);\n  const actor = units.find(u => u.actionValue <= 0)!;\n  actor.actionValue = 10000 / actor.speed;\n  return actor;\n}",
+ "markdown": "mechanics/turn-based-phase-split.md"
+}

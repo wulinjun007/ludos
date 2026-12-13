@@ -1,0 +1,121 @@
+{
+ "id": "knowledge-gate-metroidbrainia",
+ "name": "知识门控",
+ "enName": "Knowledge-Gated Progression (Metroidbrainia)",
+ "layer": "L3",
+ "category": "信息",
+ "mda": [
+  "Discovery",
+  "Narrative"
+ ],
+ "genreDNA": [
+  "Mystery",
+  "Puzzle-Adventure",
+  "Time-Loop",
+  "Metroidbrainia"
+ ],
+ "problemSolved": "没有数值升级，一开始就有通关所需的全部能力，挡住玩家的只是自己还没想通。",
+ "formalSpec": {
+  "verb": "UNLOCK_DOOR(PlayerKnowledge) // Zero character stats persisted",
+  "inputSignal": "世界按固定的时间循环运转；每把锁背后都是一条规律、一段暗号或一个物理事实，想通之后可以很快通关。",
+  "stateTransition": "Ignorance(BlockedInPlainSight) -> CluesConnected -> Epiphany -> InstantAccessAnywhere",
+  "resourceFlow": "Machinations: Exploration -> MentalModelUpdate(PlayerBrain) -> GlobalWorldUnlock"
+ },
+ "parameters": [
+  {
+   "key": "loopDurationMin",
+   "label": "世界时间循环周期",
+   "range": {
+    "text": "20 – 25 分钟",
+    "status": "pending"
+   },
+   "reference": {
+    "text": "Outer Wilds 22 分钟超新星循环把宏大太阳系压缩为可读钟表",
+    "status": "pending",
+    "correction": ""
+   }
+  },
+  {
+   "key": "shipLogAid",
+   "label": "认知线索图谱辅助",
+   "range": {
+    "text": "自动汇总关联关系但不直接给答案",
+    "status": "pending"
+   },
+   "reference": {
+    "text": "防止玩家隔天回来忘记线索导致卡关",
+    "status": "pending",
+    "correction": ""
+   }
+  }
+ ],
+ "synergies": [
+  "chemistry-state-engine",
+  "rule-as-object-logic",
+  "ability-gate-metroidvania"
+ ],
+ "conflicts": [
+  "loot-tier-gacha",
+  "meta-progression-unlock"
+ ],
+ "degenerateTrap": "重玩价值极低（“真想失忆重玩一次”悖论）；且只要一条关键线索措辞晦涩，玩家就会卡死在开放世界里完全不知道下一步干嘛。",
+ "counterPatch": "用「多线索冗余指向同一核心秘密（三线索原则）」+ 自动生成的飞船线索关系网(Rumor Mode)兜底。",
+ "killCriteria": "不看外部攻略的盲测玩家中，核心谜题的自然顿悟通关率需 ≥ 70%，且被剧透前零数值卡关。",
+ "lineage": [
+  {
+   "year": {
+    "value": 2016,
+    "status": "pending"
+   },
+   "game": "The Witness",
+   "mutation": {
+    "text": "把环境视角规则本身变成无文字知识钥匙",
+    "status": "pending"
+   }
+  },
+  {
+   "year": {
+    "value": 2019,
+    "status": "pending"
+   },
+   "game": "Outer Wilds 星际拓荒",
+   "mutation": {
+    "text": "22 分钟循环的太阳系模拟，加上只靠知识才能过的锁",
+    "status": "pending"
+   }
+  },
+  {
+   "year": {
+    "value": 2022,
+    "status": "pending"
+   },
+   "game": "Tunic",
+   "mutation": {
+    "text": "用“看不懂的伪复古游戏说明书”逐页揭示早已存在的隐藏按键操作",
+    "status": "pending"
+   }
+  }
+ ],
+ "primarySources": [
+  "GDC 2020 Alex Beachum & Kelsey Beachum《Designing Outer Wilds: Curiosity-Driven Exploration》",
+  "Justin Alexander《The Three Clue Rule》Mystery Design Essay"
+ ],
+ "review": "ai-draft",
+ "layerName": "信息与不确定性",
+ "sources": [
+  {
+   "text": "GDC 2020 Alex Beachum & Kelsey Beachum《Designing Outer Wilds: Curiosity-Driven Exploration》",
+   "status": "pending",
+   "correction": "",
+   "evidence": ""
+  },
+  {
+   "text": "Justin Alexander《The Three Clue Rule》Mystery Design Essay",
+   "status": "pending",
+   "correction": "",
+   "evidence": ""
+  }
+ ],
+ "codeStub": "// No item check, no stat gate — only whether the player executes the discovered physical rule\nexport function canEnterQuantumTower(playerObservedRule: boolean, lightOff: boolean): boolean {\n  return lightOff; // Always mechanically possible from minute 0 once you know the rule!\n}",
+ "markdown": "mechanics/knowledge-gate-metroidbrainia.md"
+}

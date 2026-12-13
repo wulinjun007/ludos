@@ -1,0 +1,94 @@
+{
+ "id": "meta-insurance-floor",
+ "name": "保险与保底装备",
+ "enName": "Risk Insurance & Bankruptcy Floor",
+ "layer": "L5",
+ "category": "单局结构",
+ "mda": [
+  "Submission",
+  "Challenge"
+ ],
+ "genreDNA": [
+  "Extraction",
+  "MMO-FullLoot",
+  "Survival",
+  "Card-Draft"
+ ],
+ "problemSolved": "在高惩罚的全损游戏里留一层保底，既保住赌注的分量，也不至于让人一夜破产直接卸载。",
+ "formalSpec": {
+  "verb": "INSURE_LOADOUT(fee) + SAFE_POUCH(k_slots) + FREE_SCAV_KIT()",
+  "inputSignal": "进图前花 15% 保费投保装备（若未被其他玩家捡走则 24h 后邮寄退还）；随身安全箱保底；仓库见底自动发免费救济装。",
+  "stateTransition": "HighStakesDeath -> LoseLiquidLoot -> InsuranceReturnsBaseGear -> ImmediateRe-Entry",
+  "resourceFlow": "Machinations: BankruptcyRisk -> FloorValve(Insurance/Scav) -> Preserves ActivePlayerPool"
+ },
+ "parameters": [
+  {
+   "key": "insuranceFeePct",
+   "label": "投保费率（兼货币回收槽）",
+   "range": {
+    "text": "12% – 20% 装备估价",
+    "status": "pending"
+   },
+   "reference": {
+    "text": "一石二鸟：既托底防弃坑，又充当全服现金回收槽",
+    "status": "pending",
+    "correction": ""
+   }
+  }
+ ],
+ "synergies": [
+  "extraction-wipe",
+  "hard-resource-sink",
+  "output-rng-crit"
+ ],
+ "conflicts": [],
+ "degenerateTrap": "若安全箱过大导致所有最值钱的高级物品进图 1 分钟就被塞进安全箱，击杀对手将变得毫无收益，摧毁 PvP 动力。",
+ "counterPatch": "限制核心高价值物品（武器/大件战利品）无法塞入安全箱，或规定放入安全箱后失去“战局内发现(Found in Raid)”高价交易标签。",
+ "killCriteria": "遭遇连续 3 次全损阵亡玩家的 7 日留存率比无兜底对照组高出 ≥ 35%。",
+ "lineage": [
+  {
+   "year": {
+    "value": 2003,
+    "status": "pending"
+   },
+   "game": "EVE Online",
+   "mutation": {
+    "text": "飞船白金保险赔付机制维系全爆太空生态",
+    "status": "pending"
+   }
+  },
+  {
+   "year": {
+    "value": 2017,
+    "status": "pending"
+   },
+   "game": "Escape from Tarkov",
+   "mutation": {
+    "text": "Prapor 投保 + Gamma 安全箱 + 免费 Scav 模式构成搜打撤三层护垫",
+    "status": "pending"
+   }
+  }
+ ],
+ "primarySources": [
+  "EVE Online Ship Insurance Economic Sink/Faucet Documentation",
+  "Tarkov Insurance & Found-in-Raid (FiR) Anti-Hatchet-Runner Patch History"
+ ],
+ "review": "ai-draft",
+ "layerName": "长线、对抗与生态",
+ "sources": [
+  {
+   "text": "EVE Online Ship Insurance Economic Sink/Faucet Documentation",
+   "status": "pending",
+   "correction": "",
+   "evidence": ""
+  },
+  {
+   "text": "Tarkov Insurance & Found-in-Raid (FiR) Anti-Hatchet-Runner Patch History",
+   "status": "pending",
+   "correction": "",
+   "evidence": ""
+  }
+ ],
+ "codeStub": "export function evaluateInsuranceReturn(insuredItems: Item[], lootedByPlayers: Set<string>): Item[] {\n  return insuredItems.filter(it => !lootedByPlayers.has(it.id)); // Unlooted gear returns next day\n}",
+ "markdown": "mechanics/meta-insurance-floor.md"
+}

@@ -1,0 +1,1351 @@
+[
+ {
+  "id": "parry-deflection",
+  "name": "格挡与弹反",
+  "enName": "Parry & Timed Deflection",
+  "layer": "L0",
+  "layerName": "核心动词与手感",
+  "category": "攻防判定",
+  "mda": [
+   "Challenge",
+   "Sensation"
+  ],
+  "genreDNA": [
+   "Action",
+   "Souls-like",
+   "Fighting",
+   "Rhythm-Combat"
+  ],
+  "problemSolved": "防守不再只是被动挨打：掐准时机挡下攻击，就能换来一次反击的机会。",
+  "review": "ai-draft",
+  "url": "mechanics/parry-deflection.json"
+ },
+ {
+  "id": "iframes-dodge-roll",
+  "name": "闪避与翻滚",
+  "enName": "Invincibility-Frame (i-Frame) Dodge",
+  "layer": "L0",
+  "layerName": "核心动词与手感",
+  "category": "攻防判定",
+  "mda": [
+   "Challenge",
+   "Sensation"
+  ],
+  "genreDNA": [
+   "Souls-like",
+   "Action",
+   "Roguelike",
+   "Bullet-Hell"
+  ],
+  "problemSolved": "翻滚或闪避的一小段时间里角色不会受伤，玩家靠掐准时机躲开大范围攻击。",
+  "review": "ai-draft",
+  "url": "mechanics/iframes-dodge-roll.json"
+ },
+ {
+  "id": "hitstop-cancel-chain",
+  "name": "顿帧与连招取消",
+  "enName": "Hitstop, Cancel Routes & Juice",
+  "layer": "L0",
+  "layerName": "核心动词与手感",
+  "category": "打击感",
+  "mda": [
+   "Sensation",
+   "Expression"
+  ],
+  "genreDNA": [
+   "Fighting",
+   "Character-Action",
+   "Platformer",
+   "Beat-em-up"
+  ],
+  "problemSolved": "命中的瞬间画面停一下，再允许接下一招，打击感和连招空间都从这里来。",
+  "review": "ai-draft",
+  "url": "mechanics/hitstop-cancel-chain.json"
+ },
+ {
+  "id": "commitment-animation",
+  "name": "不可取消的出招",
+  "enName": "Animation Commitment",
+  "layer": "L0",
+  "layerName": "核心动词与手感",
+  "category": "出招节奏",
+  "mda": [
+   "Challenge",
+   "Submission"
+  ],
+  "genreDNA": [
+   "Souls-like",
+   "Monster-Hunter",
+   "Fighting"
+  ],
+  "problemSolved": "出招后有一段时间不能取消，按之前要想清楚，不能闭着眼乱按。",
+  "review": "ai-draft",
+  "url": "mechanics/commitment-animation.json"
+ },
+ {
+  "id": "coyote-input-buffer",
+  "name": "土狼时间与输入缓冲",
+  "enName": "Coyote Time, Input Buffering & Corner Correction",
+  "layer": "L0",
+  "layerName": "核心动词与手感",
+  "category": "手感宽容",
+  "mda": [
+   "Sensation",
+   "Challenge"
+  ],
+  "genreDNA": [
+   "Platformer",
+   "Action",
+   "Metroidvania",
+   "Fighting"
+  ],
+  "problemSolved": "刚离开平台的一瞬间还能跳，落地前按的跳跃也会生效，手感比物理判定更宽容。",
+  "review": "ai-draft",
+  "url": "mechanics/coyote-input-buffer.json"
+ },
+ {
+  "id": "telegraphed-windup",
+  "name": "攻击前摇与预警",
+  "enName": "Telegraphed Windup & Multi-Modal Signifiers",
+  "layer": "L0",
+  "layerName": "核心动词与手感",
+  "category": "出招节奏",
+  "mda": [
+   "Challenge",
+   "Discovery"
+  ],
+  "genreDNA": [
+   "Action",
+   "Souls-like",
+   "Boss-Rush",
+   "MMO-Raid"
+  ],
+  "problemSolved": "敌人出手前给足够清楚的提示，玩家死了知道是自己没看懂，而不是被偷袭。",
+  "review": "ai-draft",
+  "url": "mechanics/telegraphed-windup.json"
+ },
+ {
+  "id": "stamina-commitment",
+  "name": "精力条",
+  "enName": "Shared Stamina Budget",
+  "layer": "L0",
+  "layerName": "核心动词与手感",
+  "category": "出招节奏",
+  "mda": [
+   "Challenge"
+  ],
+  "genreDNA": [
+   "Souls-like",
+   "Survival",
+   "Monster-Hunter",
+   "Fighting"
+  ],
+  "problemSolved": "攻击、防御、闪避共用一条精力，玩家得决定什么时候贪一刀、什么时候收手。",
+  "review": "ai-draft",
+  "url": "mechanics/stamina-commitment.json"
+ },
+ {
+  "id": "momentum-portal-conservation",
+  "name": "动量保持",
+  "enName": "Momentum Conservation & Movement Chaining",
+  "layer": "L0",
+  "layerName": "核心动词与手感",
+  "category": "手感宽容",
+  "mda": [
+   "Sensation",
+   "Expression",
+   "Discovery"
+  ],
+  "genreDNA": [
+   "FPS",
+   "Platformer",
+   "Puzzle",
+   "Parkour"
+  ],
+  "problemSolved": "跑、滑、跳之间保留速度，移动本身成为值得练的技术，而不只是赶路。",
+  "review": "ai-draft",
+  "url": "mechanics/momentum-portal-conservation.json"
+ },
+ {
+  "id": "tactical-time-dilation",
+  "name": "子弹时间",
+  "enName": "Tactical Time Dilation & Active Pause",
+  "layer": "L0",
+  "layerName": "核心动词与手感",
+  "category": "时间控制",
+  "mda": [
+   "Challenge",
+   "Fantasy"
+  ],
+  "genreDNA": [
+   "Action-RPG",
+   "Tactical",
+   "FPS",
+   "Hybrid-Deckbuilder"
+  ],
+  "problemSolved": "需要规划的时候把时间放慢或停住，下完指令再回到实时执行。",
+  "review": "ai-draft",
+  "url": "mechanics/tactical-time-dilation.json"
+ },
+ {
+  "id": "auto-fire-movement-focus",
+  "name": "自动攻击与走位",
+  "enName": "Auto-Fire & Movement-Only Focus",
+  "layer": "L0",
+  "layerName": "核心动词与手感",
+  "category": "操作简化",
+  "mda": [
+   "Sensation",
+   "Submission",
+   "Challenge"
+  ],
+  "genreDNA": [
+   "Survivors-like",
+   "Bullet-Heaven",
+   "Mobile-Action"
+  ],
+  "problemSolved": "去掉瞄准和连按的负担，玩家只需要管走位和构筑三选一。",
+  "review": "ai-draft",
+  "url": "mechanics/auto-fire-movement-focus.json"
+ },
+ {
+  "id": "combo-decay-meter",
+  "name": "连击衰减与评分",
+  "enName": "Combo Decay & Style Rank Meter",
+  "layer": "L0",
+  "layerName": "核心动词与手感",
+  "category": "打击感",
+  "mda": [
+   "Expression",
+   "Challenge",
+   "Sensation"
+  ],
+  "genreDNA": [
+   "Character-Action",
+   "Arcade",
+   "Rhythm",
+   "Roguelike"
+  ],
+  "problemSolved": "连击分数会随时间往下掉，重复同一招加分很少，玩家得不停换招、保持进攻。",
+  "review": "ai-draft",
+  "url": "mechanics/combo-decay-meter.json"
+ },
+ {
+  "id": "posture-gauge",
+  "name": "架势条与处决",
+  "enName": "Posture / Stagger Break Dual-Track Health",
+  "layer": "L1",
+  "layerName": "技能原子与微循环",
+  "category": "战斗循环",
+  "mda": [
+   "Challenge",
+   "Sensation"
+  ],
+  "genreDNA": [
+   "Action",
+   "Souls-like",
+   "JRPG",
+   "Fighting"
+  ],
+  "problemSolved": "持续压制会累积敌人的架势，打满就能处决，不用把高血量的 Boss 一点点磨死。",
+  "review": "ai-draft",
+  "url": "mechanics/posture-gauge.json"
+ },
+ {
+  "id": "push-forward-sustain",
+  "name": "处决回血",
+  "enName": "Push-Forward Combat Sustain (Glory Kill Loop)",
+  "layer": "L1",
+  "layerName": "技能原子与微循环",
+  "category": "战斗循环",
+  "mda": [
+   "Sensation",
+   "Challenge",
+   "Fantasy"
+  ],
+  "genreDNA": [
+   "FPS",
+   "Action",
+   "Roguelike"
+  ],
+  "problemSolved": "残血时回血要靠近敌人处决，越缺血越得往前冲，躲起来回不了血。",
+  "review": "ai-draft",
+  "url": "mechanics/push-forward-sustain.json"
+ },
+ {
+  "id": "rally-regain",
+  "name": "受击后反击回血",
+  "enName": "Rally / Regain Counter-Attack Window",
+  "layer": "L1",
+  "layerName": "技能原子与微循环",
+  "category": "战斗循环",
+  "mda": [
+   "Sensation",
+   "Challenge"
+  ],
+  "genreDNA": [
+   "Souls-like",
+   "Action",
+   "Fighting"
+  ],
+  "problemSolved": "让玩家挨打后不急着后退喝药，而是马上反击，把刚掉的血抢回来。",
+  "review": "ai-draft",
+  "url": "mechanics/rally-regain.json"
+ },
+ {
+  "id": "passive-regen",
+  "name": "脱战自动回血",
+  "enName": "Passive Out-of-Combat Regeneration",
+  "layer": "L1",
+  "layerName": "技能原子与微循环",
+  "category": "战斗循环",
+  "mda": [
+   "Submission",
+   "Fantasy"
+  ],
+  "genreDNA": [
+   "Shooter",
+   "Open-World",
+   "MOBA",
+   "MMO"
+  ],
+  "problemSolved": "一段时间没受伤就自动回血，不用满地图找血包，每场战斗都能以满状态开始。",
+  "review": "ai-draft",
+  "url": "mechanics/passive-regen.json"
+ },
+ {
+  "id": "chemistry-state-engine",
+  "name": "元素与材质反应",
+  "enName": "Systemic Chemistry & Material State Engine",
+  "layer": "L1",
+  "layerName": "技能原子与微循环",
+  "category": "系统交互",
+  "mda": [
+   "Discovery",
+   "Expression"
+  ],
+  "genreDNA": [
+   "Immersive-Sim",
+   "Open-World",
+   "Sandbox",
+   "Roguelike"
+  ],
+  "problemSolved": "材质和元素之间按统一的规则互相反应，解法由玩家组合出来，不是脚本写死的。",
+  "review": "ai-draft",
+  "url": "mechanics/chemistry-state-engine.json"
+ },
+ {
+  "id": "part-break-stagger",
+  "name": "部位破坏",
+  "enName": "Targeted Part-Break & Functional Crippling",
+  "layer": "L1",
+  "layerName": "技能原子与微循环",
+  "category": "系统交互",
+  "mda": [
+   "Challenge",
+   "Discovery",
+   "Fantasy"
+  ],
+  "genreDNA": [
+   "Monster-Hunter",
+   "Action-RPG",
+   "Tactical",
+   "Mech"
+  ],
+  "problemSolved": "Boss 的部位可以单独打坏，打坏以后它的招式会变弱，不再只是一根大血条。",
+  "review": "ai-draft",
+  "url": "mechanics/part-break-stagger.json"
+ },
+ {
+  "id": "elemental-gauge-reaction",
+  "name": "元素附着与反应",
+  "enName": "Elemental Gauge Theory & Reaction Triggers",
+  "layer": "L1",
+  "layerName": "技能原子与微循环",
+  "category": "系统交互",
+  "mda": [
+   "Discovery",
+   "Expression",
+   "Challenge"
+  ],
+  "genreDNA": [
+   "Action-RPG",
+   "Gacha-RPG",
+   "Strategy",
+   "Roguelike"
+  ],
+  "problemSolved": "先手给敌人挂元素，后手用另一种元素触发反应，队伍因此需要搭配。",
+  "review": "ai-draft",
+  "url": "mechanics/elemental-gauge-reaction.json"
+ },
+ {
+  "id": "anti-heal-attrition",
+  "name": "治疗衰减与禁疗",
+  "enName": "Anti-Heal / Healing Dampening Pressure",
+  "layer": "L1",
+  "layerName": "技能原子与微循环",
+  "category": "战斗循环",
+  "mda": [
+   "Challenge"
+  ],
+  "genreDNA": [
+   "MOBA",
+   "Hero-Shooter",
+   "Arena-PvP",
+   "MMO-PvP"
+  ],
+  "problemSolved": "给治疗设上限或衰减，避免回血比伤害还快、谁都打不死谁。",
+  "review": "ai-draft",
+  "url": "mechanics/anti-heal-attrition.json"
+ },
+ {
+  "id": "turn-based-phase-split",
+  "name": "回合制与行动顺序",
+  "enName": "Turn-Based Phase Split & Initiative Timeline",
+  "layer": "L1",
+  "layerName": "技能原子与微循环",
+  "category": "决策结构",
+  "mda": [
+   "Challenge",
+   "Discovery",
+   "Expression"
+  ],
+  "genreDNA": [
+   "Tactics",
+   "Deckbuilder",
+   "JRPG",
+   "4X-Strategy"
+  ],
+  "problemSolved": "回合制下去掉了反应速度这个变量，玩家可以慢慢想。",
+  "review": "ai-draft",
+  "url": "mechanics/turn-based-phase-split.json"
+ },
+ {
+  "id": "rule-as-object-logic",
+  "name": "规则可改写",
+  "enName": "Rules-as-Objects Meta-Logic Manipulation",
+  "layer": "L1",
+  "layerName": "技能原子与微循环",
+  "category": "决策结构",
+  "mda": [
+   "Discovery",
+   "Expression"
+  ],
+  "genreDNA": [
+   "Puzzle",
+   "Experimental",
+   "Roguelike-Puzzle"
+  ],
+  "problemSolved": "规则本身是关卡里的方块，玩家推动方块就能改写规则。",
+  "review": "ai-draft",
+  "url": "mechanics/rule-as-object-logic.json"
+ },
+ {
+  "id": "cognitive-rule-escalation",
+  "name": "规则逐日叠加",
+  "enName": "Cognitive Rule Escalation & Bureaucratic Tension",
+  "layer": "L1",
+  "layerName": "技能原子与微循环",
+  "category": "决策结构",
+  "mda": [
+   "Challenge",
+   "Narrative"
+  ],
+  "genreDNA": [
+   "Simulation",
+   "Puzzle",
+   "Narrative",
+   "Time-Management"
+  ],
+  "problemSolved": "规则一天比一天多，时间又紧，查证件本身变成了游戏的压力来源。",
+  "review": "ai-draft",
+  "url": "mechanics/cognitive-rule-escalation.json"
+ },
+ {
+  "id": "deckbuilding-cycle",
+  "name": "牌库构筑",
+  "enName": "Deckbuilding & Thinning Loop",
+  "layer": "L2",
+  "layerName": "资源与成长经济",
+  "category": "构筑",
+  "mda": [
+   "Discovery",
+   "Expression",
+   "Challenge"
+  ],
+  "genreDNA": [
+   "Roguelike-Deckbuilder",
+   "Boardgame",
+   "Strategy"
+  ],
+  "problemSolved": "玩家改的是自己的牌库，删掉一张废牌有时比拿到强牌更有用。",
+  "review": "ai-draft",
+  "url": "mechanics/deckbuilding-cycle.json"
+ },
+ {
+  "id": "exponential-multiplier-scaling",
+  "name": "乘区叠乘",
+  "enName": "Multiplicative Scaling & Build Synergy Explosion",
+  "layer": "L2",
+  "layerName": "资源与成长经济",
+  "category": "构筑",
+  "mda": [
+   "Discovery",
+   "Fantasy",
+   "Expression"
+  ],
+  "genreDNA": [
+   "Roguelike",
+   "ARPG",
+   "Deckbuilder",
+   "Idle"
+  ],
+  "problemSolved": "把“+5 攻击力”这种线性成长，换成“加法 × 倍率 × 独立乘区 × 再次触发”的叠乘成长，后期能高出几个数量级。",
+  "review": "ai-draft",
+  "url": "mechanics/exponential-multiplier-scaling.json"
+ },
+ {
+  "id": "socket-combinatorics",
+  "name": "技能组合",
+  "enName": "Socketed Skill-Modifier Combinatorics",
+  "layer": "L2",
+  "layerName": "资源与成长经济",
+  "category": "构筑",
+  "mda": [
+   "Expression",
+   "Discovery"
+  ],
+  "genreDNA": [
+   "ARPG",
+   "Roguelike",
+   "Sandbox"
+  ],
+  "problemSolved": "几个主动技能配上若干修饰项就能组合出大量技能，不用手写几百个换皮技能。",
+  "review": "ai-draft",
+  "url": "mechanics/socket-combinatorics.json"
+ },
+ {
+  "id": "elixir-positive-trade",
+  "name": "费用交换",
+  "enName": "Real-Time Elixir Tempo & Positive Trade",
+  "layer": "L2",
+  "layerName": "资源与成长经济",
+  "category": "即时经济",
+  "mda": [
+   "Challenge"
+  ],
+  "genreDNA": [
+   "Real-Time-Strategy",
+   "Card-Battler",
+   "MOBA"
+  ],
+  "problemSolved": "把卡牌的法力值搬进实时对战：费用满了会溢出，用 3 费解掉 5 费就赚了差价，一局大约 3 分钟。",
+  "review": "ai-draft",
+  "url": "mechanics/elixir-positive-trade.json"
+ },
+ {
+  "id": "interest-compound-economy",
+  "name": "利息与连胜",
+  "enName": "Interest Compounding & Streak Economy",
+  "layer": "L2",
+  "layerName": "资源与成长经济",
+  "category": "局内经济",
+  "mda": [
+   "Challenge",
+   "Discovery"
+  ],
+  "genreDNA": [
+   "Auto-Battler",
+   "Strategy",
+   "Roguelike",
+   "4X"
+  ],
+  "problemSolved": "存钱有利息，花钱能保血量，玩家每回合都要在两者之间选。",
+  "review": "ai-draft",
+  "url": "mechanics/interest-compound-economy.json"
+ },
+ {
+  "id": "automation-belt-throughput",
+  "name": "传送带产能",
+  "enName": "Logistics Throughput & Backpressure Automation",
+  "layer": "L2",
+  "layerName": "资源与成长经济",
+  "category": "生产系统",
+  "mda": [
+   "Discovery",
+   "Expression",
+   "Submission"
+  ],
+  "genreDNA": [
+   "Factory-Builder",
+   "Simulation",
+   "Strategy"
+  ],
+  "problemSolved": "解决一个产能瓶颈，下游就会冒出下一个，玩家一直有东西可优化。",
+  "review": "ai-draft",
+  "url": "mechanics/automation-belt-throughput.json"
+ },
+ {
+  "id": "hard-resource-sink",
+  "name": "资源回收",
+  "enName": "Irreversible Hard Resource Sink",
+  "layer": "L2",
+  "layerName": "资源与成长经济",
+  "category": "经济平衡",
+  "mda": [
+   "Challenge",
+   "Submission"
+  ],
+  "genreDNA": [
+   "MMO",
+   "Extraction",
+   "ARPG",
+   "Live-Ops"
+  ],
+  "problemSolved": "持续产出的游戏里货币会贬值，需要真正销毁资源的渠道来维持价格。",
+  "review": "ai-draft",
+  "url": "mechanics/hard-resource-sink.json"
+ },
+ {
+  "id": "durability-attrition",
+  "name": "装备耐久",
+  "enName": "Equipment Durability & Breakage Cycling",
+  "layer": "L2",
+  "layerName": "资源与成长经济",
+  "category": "经济平衡",
+  "mda": [
+   "Challenge",
+   "Discovery"
+  ],
+  "genreDNA": [
+   "Survival",
+   "Open-World",
+   "Action-Adventure",
+   "Tactical"
+  ],
+  "problemSolved": "武器会坏，玩家得不断换武器，战利品一直有用。",
+  "review": "ai-draft",
+  "url": "mechanics/durability-attrition.json"
+ },
+ {
+  "id": "deterministic-crafting-converter",
+  "name": "保底合成",
+  "enName": "Deterministic Crafting & Bad-Luck Converter",
+  "layer": "L2",
+  "layerName": "资源与成长经济",
+  "category": "经济平衡",
+  "mda": [
+   "Discovery",
+   "Submission"
+  ],
+  "genreDNA": [
+   "ARPG",
+   "Survival",
+   "Card-Game",
+   "Monster-Hunter"
+  ],
+  "problemSolved": "重复的废掉落可以拆成材料，攒够就能直接合成想要的装备，给随机掉落兜底。",
+  "review": "ai-draft",
+  "url": "mechanics/deterministic-crafting-converter.json"
+ },
+ {
+  "id": "soft-pity-curve",
+  "name": "软保底",
+  "enName": "Soft-Pity & Hard-Pity Escalation Curve",
+  "layer": "L2",
+  "layerName": "资源与成长经济",
+  "category": "随机",
+  "mda": [
+   "Submission",
+   "Fantasy"
+  ],
+  "genreDNA": [
+   "Gacha-RPG",
+   "Live-Ops",
+   "ARPG-Loot"
+  ],
+  "problemSolved": "砍掉独立随机的长尾，避免有人几百抽都不出；中段开始加速，让人更早出货。",
+  "review": "ai-draft",
+  "url": "mechanics/soft-pity-curve.json"
+ },
+ {
+  "id": "free-market-auction",
+  "name": "玩家交易行",
+  "enName": "Global Free-Market Auction House",
+  "layer": "L2",
+  "layerName": "资源与成长经济",
+  "category": "经济平衡",
+  "mda": [
+   "Fellowship",
+   "Discovery",
+   "Expression"
+  ],
+  "genreDNA": [
+   "MMO",
+   "ARPG",
+   "Sandbox",
+   "Extraction"
+  ],
+  "problemSolved": "玩家之间可以自由挂单交易，挖矿、做装备、倒卖各成一职。",
+  "review": "ai-draft",
+  "url": "mechanics/free-market-auction.json"
+ },
+ {
+  "id": "input-rng-draw",
+  "name": "决策前随机",
+  "enName": "Input Randomness (Pre-Decision Entropy)",
+  "layer": "L3",
+  "layerName": "信息与不确定性",
+  "category": "随机",
+  "mda": [
+   "Discovery",
+   "Challenge"
+  ],
+  "genreDNA": [
+   "Deckbuilder",
+   "Roguelike",
+   "Tactics",
+   "Boardgame"
+  ],
+  "problemSolved": "随机发生在做决定之前（抽牌、生成地图），给玩家出新题，而不是拆玩家的计划。",
+  "review": "ai-draft",
+  "url": "mechanics/input-rng-draw.json"
+ },
+ {
+  "id": "output-rng-crit",
+  "name": "决策后随机",
+  "enName": "Output Randomness (Post-Decision Roll)",
+  "layer": "L3",
+  "layerName": "信息与不确定性",
+  "category": "随机",
+  "mda": [
+   "Sensation",
+   "Narrative",
+   "Challenge"
+  ],
+  "genreDNA": [
+   "Tactics",
+   "RPG",
+   "MOBA",
+   "Tabletop"
+  ],
+  "problemSolved": "随机发生在做决定之后（命中、暴击），同一套操作可能出不同的结果。",
+  "review": "ai-draft",
+  "url": "mechanics/output-rng-crit.json"
+ },
+ {
+  "id": "visible-enemy-intent",
+  "name": "敌人意图公开",
+  "enName": "Visible Enemy Intent Telegraphing",
+  "layer": "L3",
+  "layerName": "信息与不确定性",
+  "category": "信息透明",
+  "mda": [
+   "Challenge",
+   "Discovery"
+  ],
+  "genreDNA": [
+   "Deckbuilder",
+   "Tactics",
+   "Turn-Based-RPG"
+  ],
+  "problemSolved": "敌人下一回合要做什么、打多少伤害都提前公开，玩家可以算。",
+  "review": "ai-draft",
+  "url": "mechanics/visible-enemy-intent.json"
+ },
+ {
+  "id": "deterministic-preview",
+  "name": "结果预览",
+  "enName": "Deterministic Outcome Preview",
+  "layer": "L3",
+  "layerName": "信息与不确定性",
+  "category": "信息透明",
+  "mda": [
+   "Challenge",
+   "Discovery"
+  ],
+  "genreDNA": [
+   "Tactics",
+   "Puzzle",
+   "Strategy"
+  ],
+  "problemSolved": "按确认之前就把结果画出来，包括连锁和误伤，玩家不用猜规则。",
+  "review": "ai-draft",
+  "url": "mechanics/deterministic-preview.json"
+ },
+ {
+  "id": "pseudo-random-prd",
+  "name": "伪随机分布",
+  "enName": "Pseudo-Random Distribution (PRD)",
+  "layer": "L3",
+  "layerName": "信息与不确定性",
+  "category": "随机",
+  "mda": [
+   "Challenge",
+   "Sensation"
+  ],
+  "genreDNA": [
+   "MOBA",
+   "ARPG",
+   "Strategy",
+   "Fighting"
+  ],
+  "problemSolved": "触发过的概率会重置，一直没触发则更容易触发，减少连续暴击或连续不出。",
+  "review": "ai-draft",
+  "url": "mechanics/pseudo-random-prd.json"
+ },
+ {
+  "id": "fog-of-war-vision",
+  "name": "战争迷雾",
+  "enName": "Fog of War & Vision Control Economy",
+  "layer": "L3",
+  "layerName": "信息与不确定性",
+  "category": "信息",
+  "mda": [
+   "Challenge",
+   "Discovery",
+   "Narrative"
+  ],
+  "genreDNA": [
+   "RTS",
+   "MOBA",
+   "4X",
+   "Stealth",
+   "Extraction"
+  ],
+  "problemSolved": "看不见的地方需要花资源去侦察，信息本身成了可以争夺的东西。",
+  "review": "ai-draft",
+  "url": "mechanics/fog-of-war-vision.json"
+ },
+ {
+  "id": "loot-tier-gacha",
+  "name": "掉落分级",
+  "enName": "Tiered Loot Table & Variable-Ratio Reward",
+  "layer": "L3",
+  "layerName": "信息与不确定性",
+  "category": "随机",
+  "mda": [
+   "Sensation",
+   "Fantasy",
+   "Submission"
+  ],
+  "genreDNA": [
+   "ARPG",
+   "Looter-Shooter",
+   "MMO",
+   "Gacha"
+  ],
+  "problemSolved": "掉落按稀有度分级、各有一定概率，玩家为了稀有掉落反复去刷。",
+  "review": "ai-draft",
+  "url": "mechanics/loot-tier-gacha.json"
+ },
+ {
+  "id": "shared-pool-draft",
+  "name": "共享卡池",
+  "enName": "Shared-Pool Drafting & Self-Balancing Meta",
+  "layer": "L3",
+  "layerName": "信息与不确定性",
+  "category": "博弈",
+  "mda": [
+   "Challenge",
+   "Fellowship",
+   "Discovery"
+  ],
+  "genreDNA": [
+   "Auto-Battler",
+   "Draft-Card",
+   "Boardgame"
+  ],
+  "problemSolved": "所有玩家从同一个卡池里抽卡，抢同一个套路的人越多，每个人抽到的概率越低。",
+  "review": "ai-draft",
+  "url": "mechanics/shared-pool-draft.json"
+ },
+ {
+  "id": "stress-affliction-spiral",
+  "name": "压力与崩溃",
+  "enName": "Sanity / Stress & Affliction Spiral",
+  "layer": "L3",
+  "layerName": "信息与不确定性",
+  "category": "随机",
+  "mda": [
+   "Narrative",
+   "Challenge",
+   "Sensation"
+  ],
+  "genreDNA": [
+   "Dark-RPG",
+   "Horror",
+   "Survival",
+   "Roguelike"
+  ],
+  "problemSolved": "角色除了血量还有一条压力值，压力满了会出问题，恐惧也会成为战术的一部分。",
+  "review": "ai-draft",
+  "url": "mechanics/stress-affliction-spiral.json"
+ },
+ {
+  "id": "knowledge-gate-metroidbrainia",
+  "name": "知识门控",
+  "enName": "Knowledge-Gated Progression (Metroidbrainia)",
+  "layer": "L3",
+  "layerName": "信息与不确定性",
+  "category": "信息",
+  "mda": [
+   "Discovery",
+   "Narrative"
+  ],
+  "genreDNA": [
+   "Mystery",
+   "Puzzle-Adventure",
+   "Time-Loop",
+   "Metroidbrainia"
+  ],
+  "problemSolved": "没有数值升级，一开始就有通关所需的全部能力，挡住玩家的只是自己还没想通。",
+  "review": "ai-draft",
+  "url": "mechanics/knowledge-gate-metroidbrainia.json"
+ },
+ {
+  "id": "asymmetric-social-deduction",
+  "name": "隐藏身份推理",
+  "enName": "Asymmetric Hidden-Role Social Deduction",
+  "layer": "L3",
+  "layerName": "信息与不确定性",
+  "category": "信息",
+  "mda": [
+   "Fellowship",
+   "Narrative",
+   "Challenge"
+  ],
+  "genreDNA": [
+   "Social-Deduction",
+   "Party",
+   "Asymmetric-PvP"
+  ],
+  "problemSolved": "少数人知道身份，多数人靠观察、对质和投票来找出他们。",
+  "review": "ai-draft",
+  "url": "mechanics/asymmetric-social-deduction.json"
+ },
+ {
+  "id": "ability-gate-metroidvania",
+  "name": "能力门控与捷径",
+  "enName": "Ability-Gated Metroidvania Topology",
+  "layer": "L4",
+  "layerName": "空间与节奏",
+  "category": "关卡结构",
+  "mda": [
+   "Discovery",
+   "Challenge",
+   "Expression"
+  ],
+  "genreDNA": [
+   "Metroidvania",
+   "Action-Adventure",
+   "Souls-like"
+  ],
+  "problemSolved": "新能力同时是钥匙：先让玩家看见去不了的地方，拿到能力后再回来。",
+  "review": "ai-draft",
+  "url": "mechanics/ability-gate-metroidvania.json"
+ },
+ {
+  "id": "kishotenketsu-level-arc",
+  "name": "起承转合的关卡节奏",
+  "enName": "Kishōtenketsu 4-Beat Level Grammar",
+  "layer": "L4",
+  "layerName": "空间与节奏",
+  "category": "教学与节奏",
+  "mda": [
+   "Discovery",
+   "Challenge",
+   "Sensation"
+  ],
+  "genreDNA": [
+   "Platformer",
+   "Puzzle",
+   "Action-Adventure"
+  ],
+  "problemSolved": "不弹文字教程，在几分钟的一关里按“安全引入、组合、反转、收尾”的顺序教会玩家。",
+  "review": "ai-draft",
+  "url": "mechanics/kishotenketsu-level-arc.json"
+ },
+ {
+  "id": "shrinking-zone",
+  "name": "缩圈",
+  "enName": "Shrinking Safe-Zone Spatial Convergence",
+  "layer": "L4",
+  "layerName": "空间与节奏",
+  "category": "节奏控制",
+  "mda": [
+   "Challenge",
+   "Sensation",
+   "Fellowship"
+  ],
+  "genreDNA": [
+   "Battle-Royale",
+   "Extraction",
+   "Arena-PvP"
+  ],
+  "problemSolved": "可活动范围不断缩小，分散的玩家被逼到一起，对局一定会打起来。",
+  "review": "ai-draft",
+  "url": "mechanics/shrinking-zone.json"
+ },
+ {
+  "id": "oxygen-depth-tether",
+  "name": "氧气与深度",
+  "enName": "Oxygen / Fuel Depth Tether Tension",
+  "layer": "L4",
+  "layerName": "空间与节奏",
+  "category": "节奏控制",
+  "mda": [
+   "Discovery",
+   "Sensation",
+   "Challenge"
+  ],
+  "genreDNA": [
+   "Survival",
+   "Exploration",
+   "Roguelike",
+   "Horror"
+  ],
+  "problemSolved": "用一个只减不增的计时器，把“再往深处探一点拿宝藏”和“马上回头保命”绑在一起。",
+  "review": "ai-draft",
+  "url": "mechanics/oxygen-depth-tether.json"
+ },
+ {
+  "id": "attrition-checkpoint",
+  "name": "检查点与敌人复活",
+  "enName": "Bonfire Attrition & World-Reset Tradeoff",
+  "layer": "L4",
+  "layerName": "空间与节奏",
+  "category": "节奏控制",
+  "mda": [
+   "Challenge",
+   "Discovery"
+  ],
+  "genreDNA": [
+   "Souls-like",
+   "Metroidvania",
+   "Dungeon-Crawler"
+  ],
+  "problemSolved": "在检查点休息会回满状态，但敌人也会全部复活，玩家要决定走多远再休息。",
+  "review": "ai-draft",
+  "url": "mechanics/attrition-checkpoint.json"
+ },
+ {
+  "id": "ai-director-pacing",
+  "name": "节奏导演",
+  "enName": "AI Director Procedural Tension-Release Pacing",
+  "layer": "L4",
+  "layerName": "空间与节奏",
+  "category": "节奏控制",
+  "mda": [
+   "Sensation",
+   "Fellowship",
+   "Challenge"
+  ],
+  "genreDNA": [
+   "Co-op-Shooter",
+   "Horror",
+   "Survival",
+   "Roguelike"
+  ],
+  "problemSolved": "系统根据玩家的状态调整刷怪和补给，交替安排紧张和喘息。",
+  "review": "ai-draft",
+  "url": "mechanics/ai-director-pacing.json"
+ },
+ {
+  "id": "sandbox-emergent-affordance",
+  "name": "沙盒物理",
+  "enName": "Emergent Sandbox Affordance & Toybox",
+  "layer": "L4",
+  "layerName": "空间与节奏",
+  "category": "关卡结构",
+  "mda": [
+   "Expression",
+   "Discovery",
+   "Fellowship"
+  ],
+  "genreDNA": [
+   "Sandbox",
+   "Immersive-Sim",
+   "Survival-Craft"
+  ],
+  "problemSolved": "环境里的东西都遵循同一套物理规则，玩家可以自己拼出工具和玩法。",
+  "review": "ai-draft",
+  "url": "mechanics/sandbox-emergent-affordance.json"
+ },
+ {
+  "id": "objective-zone-control",
+  "name": "据点争夺",
+  "enName": "Objective Zone Control & Spatial Focal Points",
+  "layer": "L4",
+  "layerName": "空间与节奏",
+  "category": "多人目标",
+  "mda": [
+   "Challenge",
+   "Fellowship"
+  ],
+  "genreDNA": [
+   "Hero-Shooter",
+   "MOBA",
+   "Tactical-FPS",
+   "RTS"
+  ],
+  "problemSolved": "胜负看据点或推进目标，不看击杀数，队伍因此要围绕地点组织。",
+  "review": "ai-draft",
+  "url": "mechanics/objective-zone-control.json"
+ },
+ {
+  "id": "corpse-run-tension",
+  "name": "死亡掉落与跑尸",
+  "enName": "Corpse-Run Stakes & Double-or-Nothing Tension",
+  "layer": "L4",
+  "layerName": "空间与节奏",
+  "category": "死亡惩罚",
+  "mda": [
+   "Sensation",
+   "Challenge"
+  ],
+  "genreDNA": [
+   "Souls-like",
+   "Metroidvania",
+   "Survival"
+  ],
+  "problemSolved": "死后掉落的东西留在原地，跑回去可以捡回，再死一次就没了。",
+  "review": "ai-draft",
+  "url": "mechanics/corpse-run-tension.json"
+ },
+ {
+  "id": "extraction-wipe",
+  "name": "搜打撤",
+  "enName": "Extraction Risk-Curve & Full-Loot Wipe",
+  "layer": "L4",
+  "layerName": "空间与节奏",
+  "category": "死亡惩罚",
+  "mda": [
+   "Sensation",
+   "Challenge",
+   "Fellowship"
+  ],
+  "genreDNA": [
+   "Extraction-Shooter",
+   "PvPvE",
+   "Dungeon-Extraction"
+  ],
+  "problemSolved": "带出去才算你的，死了就全没，所以每一秒搜刮都有代价；在同一张有其他玩家的地图上，背叛、停火和见好就收会自己冒出来。",
+  "review": "ai-draft",
+  "url": "mechanics/extraction-wipe.json"
+ },
+ {
+  "id": "permadeath-run",
+  "name": "永久死亡",
+  "enName": "Permadeath Single-Run Reset",
+  "layer": "L5",
+  "layerName": "长线、对抗与生态",
+  "category": "单局结构",
+  "mda": [
+   "Challenge",
+   "Discovery",
+   "Narrative"
+  ],
+  "genreDNA": [
+   "Roguelike",
+   "Action-Roguelite",
+   "Deckbuilder"
+  ],
+  "problemSolved": "死了就重开，这一局的一切都清零，所以单局里可以给很大胆的构筑。",
+  "review": "ai-draft",
+  "url": "mechanics/permadeath-run.json"
+ },
+ {
+  "id": "meta-progression-unlock",
+  "name": "局外成长",
+  "enName": "Roguelite Meta-Progression & Narrative Return",
+  "layer": "L5",
+  "layerName": "长线、对抗与生态",
+  "category": "单局结构",
+  "mda": [
+   "Submission",
+   "Narrative",
+   "Discovery"
+  ],
+  "genreDNA": [
+   "Roguelite",
+   "Survivors-like",
+   "Action",
+   "Live-Ops"
+  ],
+  "problemSolved": "单局结束后带回局外资源，用来解锁新内容，输了也有进展。",
+  "review": "ai-draft",
+  "url": "mechanics/meta-progression-unlock.json"
+ },
+ {
+  "id": "meta-insurance-floor",
+  "name": "保险与保底装备",
+  "enName": "Risk Insurance & Bankruptcy Floor",
+  "layer": "L5",
+  "layerName": "长线、对抗与生态",
+  "category": "单局结构",
+  "mda": [
+   "Submission",
+   "Challenge"
+  ],
+  "genreDNA": [
+   "Extraction",
+   "MMO-FullLoot",
+   "Survival",
+   "Card-Draft"
+  ],
+  "problemSolved": "在高惩罚的全损游戏里留一层保底，既保住赌注的分量，也不至于让人一夜破产直接卸载。",
+  "review": "ai-draft",
+  "url": "mechanics/meta-insurance-floor.json"
+ },
+ {
+  "id": "seasonal-ladder-reset",
+  "name": "赛季重置",
+  "enName": "Seasonal Ladder Reset & Fresh Economy Cycle",
+  "layer": "L5",
+  "layerName": "长线、对抗与生态",
+  "category": "单局结构",
+  "mda": [
+   "Discovery",
+   "Fellowship",
+   "Challenge"
+  ],
+  "genreDNA": [
+   "ARPG",
+   "Extraction",
+   "Survival",
+   "Competitive"
+  ],
+  "problemSolved": "每隔几个月开一个新赛季，进度和经济重新开始，新老玩家站上同一条起跑线。",
+  "review": "ai-draft",
+  "url": "mechanics/seasonal-ladder-reset.json"
+ },
+ {
+  "id": "pvp-zero-sum-duel",
+  "name": "对称竞技",
+  "enName": "Zero-Sum Competitive Duel & RPS Yomi Layers",
+  "layer": "L5",
+  "layerName": "长线、对抗与生态",
+  "category": "对抗平衡",
+  "mda": [
+   "Challenge",
+   "Fellowship"
+  ],
+  "genreDNA": [
+   "Fighting",
+   "RTS",
+   "MOBA",
+   "Tactical-FPS",
+   "Card-Duel"
+  ],
+  "problemSolved": "用“攻击克投技、投技克防御、防御克攻击”的循环克制和读心博弈，让人类对手成为练不完的对手。",
+  "review": "ai-draft",
+  "url": "mechanics/pvp-zero-sum-duel.json"
+ },
+ {
+  "id": "kill-snowball-bounty",
+  "name": "击杀滚雪球",
+  "enName": "Kill-Snowball & Tempo Lead Amplification",
+  "layer": "L5",
+  "layerName": "长线、对抗与生态",
+  "category": "对抗平衡",
+  "mda": [
+   "Fantasy",
+   "Challenge"
+  ],
+  "genreDNA": [
+   "MOBA",
+   "FPS-Economy",
+   "Battle-Royale"
+  ],
+  "problemSolved": "让前期打出的优势变成实打实的装备和等级领先，胜方滚起来，对局也因此能结束。",
+  "review": "ai-draft",
+  "url": "mechanics/kill-snowball-bounty.json"
+ },
+ {
+  "id": "bounty-shutdown-sink",
+  "name": "终结悬赏",
+  "enName": "Shutdown Bounty & Risk-Transfer Valve",
+  "layer": "L5",
+  "layerName": "长线、对抗与生态",
+  "category": "对抗平衡",
+  "mda": [
+   "Challenge",
+   "Sensation"
+  ],
+  "genreDNA": [
+   "MOBA",
+   "Extraction",
+   "Battle-Royale",
+   "FPS"
+  ],
+  "problemSolved": "领跑者的装备照拿，但头上挂一笔赏金：劣势方只要协力击杀他一次，就能追回不少经济。",
+  "review": "ai-draft",
+  "url": "mechanics/bounty-shutdown-sink.json"
+ },
+ {
+  "id": "rubber-banding-comeback",
+  "name": "追赶机制",
+  "enName": "Negative-Feedback Rubber-Banding Comeback",
+  "layer": "L5",
+  "layerName": "长线、对抗与生态",
+  "category": "对抗平衡",
+  "mda": [
+   "Fellowship",
+   "Sensation"
+  ],
+  "genreDNA": [
+   "Party-Racing",
+   "Auto-Battler",
+   "Sports",
+   "MOBA"
+  ],
+  "problemSolved": "落后的玩家获得一些帮助，大部分人在大部分时间里都还有机会赢。",
+  "review": "ai-draft",
+  "url": "mechanics/rubber-banding-comeback.json"
+ },
+ {
+  "id": "role-trinity-synergy",
+  "name": "职业分工",
+  "enName": "Tank-DPS-Support Role Trinity",
+  "layer": "L5",
+  "layerName": "长线、对抗与生态",
+  "category": "多人协作",
+  "mda": [
+   "Fellowship",
+   "Fantasy",
+   "Challenge"
+  ],
+  "genreDNA": [
+   "MMO-Raid",
+   "Hero-Shooter",
+   "MOBA",
+   "Co-op-RPG"
+  ],
+  "problemSolved": "坦克、输出、治疗各缺一块，谁也替不了谁，组队因此有意义。",
+  "review": "ai-draft",
+  "url": "mechanics/role-trinity-synergy.json"
+ },
+ {
+  "id": "nemesis-procedural-rivalry",
+  "name": "宿敌系统",
+  "enName": "Nemesis Procedural Rivalry & Memory Graph",
+  "layer": "L5",
+  "layerName": "长线、对抗与生态",
+  "category": "个人叙事",
+  "mda": [
+   "Narrative",
+   "Discovery",
+   "Fantasy"
+  ],
+  "genreDNA": [
+   "Open-World",
+   "Action",
+   "Roguelike",
+   "Strategy"
+  ],
+  "problemSolved": "打败过你的敌人会被记住，他可能升职、变强，下次再回来找你。",
+  "review": "ai-draft",
+  "url": "mechanics/nemesis-procedural-rivalry.json"
+ }
+]

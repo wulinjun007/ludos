@@ -1,0 +1,109 @@
+{
+ "id": "rule-as-object-logic",
+ "name": "规则可改写",
+ "enName": "Rules-as-Objects Meta-Logic Manipulation",
+ "layer": "L1",
+ "category": "决策结构",
+ "mda": [
+  "Discovery",
+  "Expression"
+ ],
+ "genreDNA": [
+  "Puzzle",
+  "Experimental",
+  "Roguelike-Puzzle"
+ ],
+ "problemSolved": "规则本身是关卡里的方块，玩家推动方块就能改写规则。",
+ "formalSpec": {
+  "verb": "PARSE_WORLD_SENTENCES(SUBJECT + IS + PROPERTY)",
+  "inputSignal": "关卡内的文字方块构成实时生效的引擎规则（如 WALL IS STOP、BABA IS YOU）；推动一个方块即可重写物理法则。",
+  "stateTransition": "PushWordBlock -> RecompileRuleAST -> InstantWorldBehaviorShift -> EurekaSolution",
+  "resourceFlow": "Machinations: SpatialAction -> MetaRuleMutation -> NonLinearSolutionSpace"
+ },
+ "parameters": [
+  {
+   "key": "ruleGrammar",
+   "label": "语法词类上限",
+   "range": {
+    "text": "名词 + 连词(IS/HAS/AND) + 属性",
+    "status": "pending"
+   },
+   "reference": {
+    "text": "Baba Is You 用极简主系表语法支撑 200+ 烧脑关卡",
+    "status": "pending",
+    "correction": ""
+   }
+  },
+  {
+   "key": "undoDepth",
+   "label": "无限步撤销栈",
+   "range": {
+    "text": "必须支持 100% 状态快照回退",
+    "status": "pending"
+   },
+   "reference": {
+    "text": "消除实验挫败，鼓励大胆测试疯狂组合",
+    "status": "pending",
+    "correction": ""
+   }
+  }
+ ],
+ "synergies": [
+  "turn-based-phase-split",
+  "knowledge-gate-metroidbrainia",
+  "deterministic-preview"
+ ],
+ "conflicts": [
+  "parry-deflection",
+  "commitment-animation"
+ ],
+ "degenerateTrap": "规则交互组合爆炸极易产生“逃课解(Unintended Cheese)”或死锁；同时高抽象逻辑会挡住非硬核解谜人群。",
+ "counterPatch": "用自动化 SAT/BFS 求解器扫描关卡是否存在一步通关漏洞，并通过「单关仅引入 1 个新词汇」控制学习曲线。",
+ "killCriteria": "玩家产生“啊哈时刻(Aha! Moment)”后的通关执行步数应短小精悍（验证思路正确而非繁琐体力活）。",
+ "lineage": [
+  {
+   "year": {
+    "value": 2019,
+    "status": "pending"
+   },
+   "game": "Baba Is You",
+   "mutation": {
+    "text": "Game Jam 冠军作品，成为“规则即实体”元谜题品类代名词",
+    "status": "pending"
+   }
+  },
+  {
+   "year": {
+    "value": 2022,
+    "status": "pending"
+   },
+   "game": "Patrick’s Parabox",
+   "mutation": {
+    "text": "把“空间包含自身(递归盒子)”做成可推拉规则对象",
+    "status": "pending"
+   }
+  }
+ ],
+ "primarySources": [
+  "Arvi Teikari (Hempuli) GDC 2020《Reading the Rules of Baba Is You》",
+  "Nordic Game Jam 2017 Original Prototype Postmortem"
+ ],
+ "review": "ai-draft",
+ "layerName": "技能原子与微循环",
+ "sources": [
+  {
+   "text": "Arvi Teikari (Hempuli) GDC 2020《Reading the Rules of Baba Is You》",
+   "status": "pending",
+   "correction": "",
+   "evidence": ""
+  },
+  {
+   "text": "Nordic Game Jam 2017 Original Prototype Postmortem",
+   "status": "pending",
+   "correction": "",
+   "evidence": ""
+  }
+ ],
+ "codeStub": "// Live Rule Compiler: parses grid triplets [NOUN, 'IS', PROP] every step\nexport function compileRules(grid: Token[][]): Map<string, Set<string>> {\n  const rules = new Map<string, Set<string>>();\n  for (const [subj, verb, prop] of scanHorizontalAndVerticalTriplets(grid)) {\n    if (verb === 'IS') (rules.get(subj) ?? rules.set(subj, new Set()).get(subj)!).add(prop);\n  }\n  return rules;\n}",
+ "markdown": "mechanics/rule-as-object-logic.md"
+}

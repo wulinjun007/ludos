@@ -1,0 +1,96 @@
+{
+ "id": "elixir-positive-trade",
+ "name": "费用交换",
+ "enName": "Real-Time Elixir Tempo & Positive Trade",
+ "layer": "L2",
+ "category": "即时经济",
+ "mda": [
+  "Challenge"
+ ],
+ "genreDNA": [
+  "Real-Time-Strategy",
+  "Card-Battler",
+  "MOBA"
+ ],
+ "problemSolved": "把卡牌的法力值搬进实时对战：费用满了会溢出，用 3 费解掉 5 费就赚了差价，一局大约 3 分钟。",
+ "formalSpec": {
+  "verb": "SPEND_ELIXIR(cost) -> COUNTER_WITH_LOWER_COST(ΔElixir > 0)",
+  "inputSignal": "双方以完全相同的速率匀速生成圣水(上限 10)；用低费牌+防御塔协助解掉敌方高费推进即赚得费用差，反推致胜。",
+  "stateTransition": "ElixirRegen(1/2.8s) -> [Overflow? WastedTempo] -> CardDeploy -> PositiveTrade(+2) -> CounterPush",
+  "resourceFlow": "Machinations: SymmetricSource(Time) -> CappedPool(10) -> AsymmetricEfficiencyTrade"
+ },
+ "parameters": [
+  {
+   "key": "regenIntervalSec",
+   "label": "圣水生成速率",
+   "range": {
+    "text": "常规 2.8s/费 → 末段双倍 1.4s/费 → 三倍 0.9s/费",
+    "status": "pending"
+   },
+   "reference": {
+    "text": "Clash Royale 末分钟双倍圣水强制终结僵局",
+    "status": "pending",
+    "correction": ""
+   }
+  },
+  {
+   "key": "maxPool",
+   "label": "溢出硬上限",
+   "range": {
+    "text": "10 费",
+    "status": "pending"
+   },
+   "reference": {
+    "text": "惩罚双方开局干等不动",
+    "status": "pending",
+    "correction": ""
+   }
+  }
+ ],
+ "synergies": [
+  "pvp-zero-sum-duel",
+  "deckbuilding-cycle",
+  "objective-zone-control"
+ ],
+ "conflicts": [
+  "passive-regen"
+ ],
+ "degenerateTrap": "若防御塔火力过强导致“先手出牌必吃亏”，高分段双方会演变成死等满费发呆的自闭龟缩局。",
+ "counterPatch": "设计建筑类卡随时间自动掉血 + 末分钟 2x/3x 费用加速 + 决胜时刻自动扣血(Tiebreaker)。",
+ "killCriteria": "3 分钟对局内双方累计圣水溢出浪费时长均 < 8 秒，胜负分出率 > 92%。",
+ "lineage": [
+  {
+   "year": {
+    "value": 2016,
+    "status": "pending"
+   },
+   "game": "Clash Royale 皇室战争",
+   "mutation": {
+    "text": "将炉石费用+塔防+RTS 微操压缩进 3 分钟竖屏单局奇迹",
+    "status": "pending"
+   }
+  }
+ ],
+ "primarySources": [
+  "Supercell Clash Royale Official Elixir Rate & Double-Elixir Pacing Spec",
+  "GDC 2017 Mobile Competitive Pacing Postmortems"
+ ],
+ "review": "ai-draft",
+ "layerName": "资源与成长经济",
+ "sources": [
+  {
+   "text": "Supercell Clash Royale Official Elixir Rate & Double-Elixir Pacing Spec",
+   "status": "pending",
+   "correction": "",
+   "evidence": ""
+  },
+  {
+   "text": "GDC 2017 Mobile Competitive Pacing Postmortems",
+   "status": "pending",
+   "correction": "",
+   "evidence": ""
+  }
+ ],
+ "codeStub": "export function tickElixir(pool: number, dt: number, elapsedSec: number): number {\n  const rate = elapsedSec >= 180 ? 1 / 0.9 : elapsedSec >= 120 ? 1 / 1.4 : 1 / 2.8;\n  return Math.min(10, pool + rate * dt);\n}",
+ "markdown": "mechanics/elixir-positive-trade.md"
+}

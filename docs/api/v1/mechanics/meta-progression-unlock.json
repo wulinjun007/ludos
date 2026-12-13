@@ -1,0 +1,98 @@
+{
+ "id": "meta-progression-unlock",
+ "name": "局外成长",
+ "enName": "Roguelite Meta-Progression & Narrative Return",
+ "layer": "L5",
+ "category": "单局结构",
+ "mda": [
+  "Submission",
+  "Narrative",
+  "Discovery"
+ ],
+ "genreDNA": [
+  "Roguelite",
+  "Survivors-like",
+  "Action",
+  "Live-Ops"
+ ],
+ "problemSolved": "单局结束后带回局外资源，用来解锁新内容，输了也有进展。",
+ "formalSpec": {
+  "verb": "RUN_DEATH -> BANK_META_CURRENCY -> UNLOCK(Stats | Sidegrades | StoryBeats)",
+  "inputSignal": "单局哪怕倒在第 2 关，依然带回局外永久资源用于点亮天赋树、解锁武器池或触发营地 NPC 专属对白。",
+  "stateTransition": "DieInRun -> ReturnToHub -> SpendMetaCurrency + NewDialogue -> Stronger/WiderNextRun",
+  "resourceFlow": "Machinations: RunEffort -> PersistentPool(MetaCurrency) -> LongTermRetentionArc"
+ },
+ "parameters": [
+  {
+   "key": "verticalVsHorizontal",
+   "label": "纵向加数值 vs 横向加选项比例",
+   "range": {
+    "text": "建议 30% 软难度递减 + 70% 横向流派解锁",
+    "status": "pending"
+   },
+   "reference": {
+    "text": "Hades 暗夜之镜有明确上限，后期转入热度(Heat)高难挑战",
+    "status": "pending",
+    "correction": ""
+   }
+  }
+ ],
+ "synergies": [
+  "permadeath-run",
+  "auto-fire-movement-focus",
+  "soft-pity-curve"
+ ],
+ "conflicts": [
+  "knowledge-gate-metroidbrainia",
+  "free-market-auction"
+ ],
+ "degenerateTrap": "若设计成“不刷够 10 小时局外数值绝对打不过第一关”，游戏就从技巧肉鸽退化成了伪装成肉鸽的枯燥肝游。",
+ "counterPatch": "保证顶级玩家开 0 养成新档也能靠纯技术首局通关（Hades 首局通关实测可行），把局外养成做成自然的自适应难度扶梯。",
+ "killCriteria": "第 1 次死亡后返回主城触发新内容/升级的次日留存提升 ≥ 25%，且全满局外后仍有 50+ 小时高难词条复玩空间。",
+ "lineage": [
+  {
+   "year": {
+    "value": 2013,
+    "status": "pending"
+   },
+   "game": "Rogue Legacy",
+   "mutation": {
+    "text": "确立“死后花金币升级城堡再换后代出征”现代 Roguelite 模板",
+    "status": "pending"
+   }
+  },
+  {
+   "year": {
+    "value": 2020,
+    "status": "pending"
+   },
+   "game": "Hades",
+   "mutation": {
+    "text": "把“死亡回家”变成全游戏最期待的剧情演出与人际关系推进器",
+    "status": "pending"
+   }
+  }
+ ],
+ "primarySources": [
+  "GDC 2021 Greg Kasavin《Hades: Building a Narrative-Driven Roguelike》",
+  "Cellar Door Games Rogue Legacy Meta-Progression Postmortem"
+ ],
+ "review": "ai-draft",
+ "layerName": "长线、对抗与生态",
+ "sources": [
+  {
+   "text": "GDC 2021 Greg Kasavin《Hades: Building a Narrative-Driven Roguelike》",
+   "status": "pending",
+   "correction": "",
+   "evidence": ""
+  },
+  {
+   "text": "Cellar Door Games Rogue Legacy Meta-Progression Postmortem",
+   "status": "pending",
+   "correction": "",
+   "evidence": ""
+  }
+ ],
+ "codeStub": "export function completeRunMeta(runCurrency: number, hub: HubState) {\n  hub.darkness += runCurrency;\n  hub.runsCompleted += 1;\n  return hub.pickFreshDialogue(hub.lastKilledByBossId); // Turns death into story reward\n}",
+ "markdown": "mechanics/meta-progression-unlock.md"
+}

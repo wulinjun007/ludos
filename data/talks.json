@@ -1,0 +1,49 @@
+{
+  "note": "Talks are listed only after the video was confirmed to exist (YouTube oEmbed returned its title and uploader) and, where a GDC Vault page exists, the session page was opened for the year and speakers. Which mechanic a talk is filed under is an editorial choice, not a claim that the talk is about that mechanic. Verified 2026-12-14.",
+  "talks": [
+    {
+      "mechanicIds": ["deckbuilding-cycle"],
+      "title": "'Slay the Spire': Metrics Driven Design and Balance",
+      "speaker": "",
+      "year": 2019,
+      "url": "https://www.youtube.com/watch?v=7rqfbvnO_H0",
+      "youtubeId": "7rqfbvnO_H0",
+      "uploader": "GDC Festival of Gaming",
+      "evidence": "https://www.gdcvault.com/play/1025731/-Slay-the-Spire-Metrics",
+      "verifiedAt": "2026-12-14"
+    },
+    {
+      "mechanicIds": ["visible-enemy-intent", "input-rng-draw"],
+      "title": "'Into the Breach' Design Postmortem",
+      "speaker": "Matthew Davis",
+      "year": 2019,
+      "url": "https://www.youtube.com/watch?v=s_I07Iq_2XM",
+      "youtubeId": "s_I07Iq_2XM",
+      "uploader": "GDC Festival of Gaming",
+      "evidence": "https://www.gdcvault.com/play/1025772/-Into-the-Breach-Design",
+      "verifiedAt": "2026-12-14"
+    },
+    {
+      "mechanicIds": ["chemistry-state-engine", "sandbox-emergent-affordance"],
+      "title": "Change and Constant: Breaking Conventions with 'The Legend of Zelda: Breath of the Wild'",
+      "speaker": "Hidemaro Fujibayashi、Satoru Takizawa、Takuhiro Dohta",
+      "year": 2017,
+      "url": "https://www.youtube.com/watch?v=QyMsF31NdNc",
+      "youtubeId": "QyMsF31NdNc",
+      "uploader": "GDC Festival of Gaming",
+      "evidence": "https://www.gdcvault.com/play/1024562/Change-and-Constant-Breaking-Conventions",
+      "verifiedAt": "2026-12-14"
+    },
+    {
+      "mechanicIds": ["hitstop-cancel-chain"],
+      "title": "Juice it or lose it",
+      "speaker": "Martin Jonasson、Petri Purho",
+      "year": null,
+      "url": "https://www.youtube.com/watch?v=Fy0aCDmgnxg",
+      "youtubeId": "Fy0aCDmgnxg",
+      "uploader": "grapefrukt（讲者本人的频道）",
+      "evidence": "",
+      "verifiedAt": "2026-12-14"
+    }
+  ]
+}

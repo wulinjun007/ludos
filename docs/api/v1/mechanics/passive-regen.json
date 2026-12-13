@@ -1,0 +1,111 @@
+{
+ "id": "passive-regen",
+ "name": "脱战自动回血",
+ "enName": "Passive Out-of-Combat Regeneration",
+ "layer": "L1",
+ "category": "战斗循环",
+ "mda": [
+  "Submission",
+  "Fantasy"
+ ],
+ "genreDNA": [
+  "Shooter",
+  "Open-World",
+  "MOBA",
+  "MMO"
+ ],
+ "problemSolved": "一段时间没受伤就自动回血，不用满地图找血包，每场战斗都能以满状态开始。",
+ "formalSpec": {
+  "verb": "AUTO_RECOVER(no_damage_sec > delay)",
+  "inputSignal": "连续 N 秒未受伤害后自动高速恢复生命或护盾至上限。",
+  "stateTransition": "Damaged -> WaitInCover(4-6s) -> FastRegen -> FullReady",
+  "resourceFlow": "Machinations: Time(NoHit) -> FreeSource(HP/Shield) -> Pool(Health)"
+ },
+ "parameters": [
+  {
+   "key": "delaySec",
+   "label": "脱战触发延迟",
+   "range": {
+    "text": "4.0 – 7.0s",
+    "status": "pending"
+   },
+   "reference": {
+    "text": "Halo CE 护盾: 5s | Call of Duty 呼吸回血: ~4.5s",
+    "status": "pending",
+    "correction": ""
+   }
+  },
+  {
+   "key": "hybridSplit",
+   "label": "护盾+实血混合比",
+   "range": {
+    "text": "50% 可再生护盾 + 50% 永久耗损血",
+    "status": "pending"
+   },
+   "reference": {
+    "text": "Halo CE / Borderlands：回血快，紧张感也还在",
+    "status": "pending",
+    "correction": ""
+   }
+  }
+ ],
+ "synergies": [
+  "ai-director-pacing",
+  "objective-zone-control"
+ ],
+ "conflicts": [
+  "attrition-checkpoint",
+  "corpse-run-tension",
+  "pvp-zero-sum-duel",
+  "role-trinity-synergy"
+ ],
+ "degenerateTrap": "极易诱发“缩墙角呼吸回血”龟缩最优解，并让长期资源管理与治疗道具彻底失效。",
+ "counterPatch": "采用 Halo 混合模式（仅护盾自动恢复，底血需搜集）或叠加区域毒圈/限时推进目标。",
+ "killCriteria": "单场交火中玩家躲在掩体后纯等回血的时间占比不得超过总交战时长的 20%。",
+ "lineage": [
+  {
+   "year": {
+    "value": 2001,
+    "status": "pending"
+   },
+   "game": "Halo: Combat Evolved",
+   "mutation": {
+    "text": "能量护盾再生 + 底层血包双层架构改变全球射击游戏史",
+    "status": "pending"
+   }
+  },
+  {
+   "year": {
+    "value": 2005,
+    "status": "pending"
+   },
+   "game": "Call of Duty 2",
+   "mutation": {
+    "text": "完全取消血包改为纯呼吸回血，催生掩体射击时代",
+    "status": "pending"
+   }
+  }
+ ],
+ "primarySources": [
+  "Bungie Jaime Griesemer《Halo Combat Design》Interviews",
+  "GDC Postmortems on Regenerating Health vs Medkits"
+ ],
+ "review": "ai-draft",
+ "layerName": "技能原子与微循环",
+ "sources": [
+  {
+   "text": "Bungie Jaime Griesemer《Halo Combat Design》Interviews",
+   "status": "pending",
+   "correction": "",
+   "evidence": ""
+  },
+  {
+   "text": "GDC Postmortems on Regenerating Health vs Medkits",
+   "status": "pending",
+   "correction": "",
+   "evidence": ""
+  }
+ ],
+ "codeStub": "export function tickShieldRegen(p: Player, dt: number) {\n  p.sinceLastHit += dt;\n  if (p.sinceLastHit >= 5.0) p.shield = Math.min(p.maxShield, p.shield + p.maxShield * 0.4 * dt);\n}",
+ "markdown": "mechanics/passive-regen.md"
+}

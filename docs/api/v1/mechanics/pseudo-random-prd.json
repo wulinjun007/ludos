@@ -1,0 +1,107 @@
+{
+ "id": "pseudo-random-prd",
+ "name": "伪随机分布",
+ "enName": "Pseudo-Random Distribution (PRD)",
+ "layer": "L3",
+ "category": "随机",
+ "mda": [
+  "Challenge",
+  "Sensation"
+ ],
+ "genreDNA": [
+  "MOBA",
+  "ARPG",
+  "Strategy",
+  "Fighting"
+ ],
+ "problemSolved": "触发过的概率会重置，一直没触发则更容易触发，减少连续暴击或连续不出。",
+ "formalSpec": {
+  "verb": "P(N) = min(1.0, C * N); reset N=1 on proc, N++ on miss",
+  "inputSignal": "第 1 次触发概率低于标称值(C)，每次未触发概率线性叠加 +C，一旦触发立刻重置 N=1，长期均值仍严格等于标称概率 P。",
+  "stateTransition": "Miss(N=1, P=C) -> Miss(N=2, P=2C) -> ... -> Proc -> Reset(N=1)",
+  "resourceFlow": "Machinations: NegativeAutocorrelation -> SmoothVariance -> FairCompetitiveSkill"
+ },
+ "parameters": [
+  {
+   "key": "cConstant",
+   "label": "PRD 常数 C (对应标称 25%)",
+   "range": {
+    "text": "P=25% => C ≈ 0.084744",
+    "status": "pending"
+   },
+   "reference": {
+    "text": "Dota 2 / Warcraft III 核心暴击与重击底层公式",
+    "status": "pending",
+    "correction": ""
+   }
+  },
+  {
+   "key": "maxDryStreak",
+   "label": "理论最大连续未触发",
+   "range": {
+    "text": "ceil(1 / C) 次必出",
+    "status": "pending"
+   },
+   "reference": {
+    "text": "25% 暴击最多 12 刀必暴，而纯随机 12 刀不暴概率达 3.2%",
+    "status": "pending",
+    "correction": ""
+   }
+  }
+ ],
+ "synergies": [
+  "output-rng-crit",
+  "pvp-zero-sum-duel",
+  "loot-tier-gacha"
+ ],
+ "conflicts": [],
+ "degenerateTrap": "高手可故意“对小兵空砍 3 刀不出暴击来垫刀(Priming)”，然后闪现秒杀敌方英雄（Dota 2 幻影刺客经典垫刀技）。",
+ "counterPatch": "PVP 竞技中可决定是拥抱“垫刀深度”，还是按目标/脱战 5 秒后重置计数防提前蓄刀。",
+ "killCriteria": "10 万次模拟下长期触发频率与标称值误差 < 0.1%，且连串方差比纯独立随机下降 ≥ 40%。",
+ "lineage": [
+  {
+   "year": {
+    "value": 2002,
+    "status": "pending"
+   },
+   "game": "Warcraft III",
+   "mutation": {
+    "text": "暴雪首次在 RTS 引擎底层实装 PRD 驯服剑圣致命一击方差",
+    "status": "pending"
+   }
+  },
+  {
+   "year": {
+    "value": 2013,
+    "status": "pending"
+   },
+   "game": "Dota 2",
+   "mutation": {
+    "text": "全面将暴击、眩晕、闪避迁移至精确 PRD 常数表",
+    "status": "pending"
+   }
+  }
+ ],
+ "primarySources": [
+  "Liquipedia / Dota 2 Wiki: Exact PRD Constant Table (P=5%..85% analytical C solutions)",
+  "Warcraft III Engine Reverse-Engineered Critical Strike Algorithm"
+ ],
+ "review": "ai-draft",
+ "layerName": "信息与不确定性",
+ "sources": [
+  {
+   "text": "Liquipedia / Dota 2 Wiki: Exact PRD Constant Table (P=5%..85% analytical C solutions)",
+   "status": "pending",
+   "correction": "",
+   "evidence": ""
+  },
+  {
+   "text": "Warcraft III Engine Reverse-Engineered Critical Strike Algorithm",
+   "status": "pending",
+   "correction": "",
+   "evidence": ""
+  }
+ ],
+ "codeStub": "// Exact PRD solver & roller (for nominal 25%, C = 0.084744)\nexport function rollPRD(state: { misses: number }, C = 0.084744): boolean {\n  const proc = Math.random() < Math.min(1, C * (state.misses + 1));\n  state.misses = proc ? 0 : state.misses + 1;\n  return proc;\n}",
+ "markdown": "mechanics/pseudo-random-prd.md"
+}

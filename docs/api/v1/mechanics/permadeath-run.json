@@ -1,0 +1,97 @@
+{
+ "id": "permadeath-run",
+ "name": "永久死亡",
+ "enName": "Permadeath Single-Run Reset",
+ "layer": "L5",
+ "category": "单局结构",
+ "mda": [
+  "Challenge",
+  "Discovery",
+  "Narrative"
+ ],
+ "genreDNA": [
+  "Roguelike",
+  "Action-Roguelite",
+  "Deckbuilder"
+ ],
+ "problemSolved": "死了就重开，这一局的一切都清零，所以单局里可以给很大胆的构筑。",
+ "formalSpec": {
+  "verb": "ON_RUN_END() => WIPE_BUILD_AND_LEVEL() -> NEW_SEED_RUN()",
+  "inputSignal": "角色死亡即本局构筑、道具、进度全部清零，从第 1 层重新生成随机地图开跑。",
+  "stateTransition": "FreshRun -> SnowballBuild -> WinOrDie -> CleanSlate -> NextDistinctStory",
+  "resourceFlow": "Machinations: HardRunReset -> Eliminates Long-Term Inflation -> Enables Extreme Power Spikes"
+ },
+ "parameters": [
+  {
+   "key": "runDurationMin",
+   "label": "黄金单局时长",
+   "range": {
+    "text": "25 – 55 分钟",
+    "status": "pending"
+   },
+   "reference": {
+    "text": "超过 90 分钟的永久死亡会显著放大重开倦怠感",
+    "status": "pending",
+    "correction": ""
+   }
+  }
+ ],
+ "synergies": [
+  "exponential-multiplier-scaling",
+  "deckbuilding-cycle",
+  "input-rng-draw",
+  "meta-progression-unlock"
+ ],
+ "conflicts": [
+  "output-rng-crit"
+ ],
+ "degenerateTrap": "纯硬核零继承(Traditional Roguelike)在前 5 局连续惨死时，容易让泛用户产生“白玩 2 小时毫无收获”的虚无感。",
+ "counterPatch": "区分「横向解锁池（新卡牌/新武器/剧情对话，如 Hades/杀戮尖塔）」与「纵向数值膨胀」，优先用横向丰富度驱动重开。",
+ "killCriteria": "玩家在单局阵亡后的 10 秒内直接点击“再来一局(One More Run)”的比率 ≥ 55%。",
+ "lineage": [
+  {
+   "year": {
+    "value": 1980,
+    "status": "pending"
+   },
+   "game": "Rogue",
+   "mutation": {
+    "text": "ASCII 字符随机地牢+永久死亡开创整条 Roguelike 血脉",
+    "status": "pending"
+   }
+  },
+  {
+   "year": {
+    "value": 2008,
+    "status": "pending"
+   },
+   "game": "Spelunky",
+   "mutation": {
+    "text": "Derek Yu 将永久死亡与即时动作平台结合，开启现代肉鸽黄金时代",
+    "status": "pending"
+   }
+  }
+ ],
+ "primarySources": [
+  "Derek Yu《Spelunky》(Boss Fight Books, 2016) Primary Design Reflections",
+  "Berlin Interpretation of Roguelikes (2008)"
+ ],
+ "review": "ai-draft",
+ "layerName": "长线、对抗与生态",
+ "sources": [
+  {
+   "text": "Derek Yu《Spelunky》(Boss Fight Books, 2016) Primary Design Reflections",
+   "status": "pending",
+   "correction": "",
+   "evidence": ""
+  },
+  {
+   "text": "Berlin Interpretation of Roguelikes (2008)",
+   "status": "pending",
+   "correction": "",
+   "evidence": ""
+  }
+ ],
+ "codeStub": "export function startNewRun(metaPool: UnlockPool, seed = Date.now()) {\n  return { seed, floor: 1, hp: 80, deck: createStarterDeck(), availableRewards: metaPool.unlockedIds };\n}",
+ "markdown": "mechanics/permadeath-run.md"
+}

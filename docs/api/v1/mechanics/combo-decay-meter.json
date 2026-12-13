@@ -1,0 +1,110 @@
+{
+ "id": "combo-decay-meter",
+ "name": "连击衰减与评分",
+ "enName": "Combo Decay & Style Rank Meter",
+ "layer": "L0",
+ "category": "打击感",
+ "mda": [
+  "Expression",
+  "Challenge",
+  "Sensation"
+ ],
+ "genreDNA": [
+  "Character-Action",
+  "Arcade",
+  "Rhythm",
+  "Roguelike"
+ ],
+ "problemSolved": "连击分数会随时间往下掉，重复同一招加分很少，玩家得不停换招、保持进攻。",
+ "formalSpec": {
+  "verb": "SCORE_VARIETY(move_id) - DECAY(dt)",
+  "inputSignal": "每次使用不同招式命中提升评分槽；重复同一招式收益急剧递减；停止进攻或受击大幅扣槽。",
+  "stateTransition": "D -> C -> B -> A -> S -> SS -> SSS (dynamic BGM layer & reward multiplier)",
+  "resourceFlow": "Machinations: VarietyAction -> Source(Style) <-> ContinuousDrain(TimeDecay + HitPenalty)"
+ },
+ "parameters": [
+  {
+   "key": "repeatPenalty",
+   "label": "复读同一招式衰减",
+   "range": {
+    "text": "第2次 50% / 第3次 0%",
+    "status": "pending"
+   },
+   "reference": {
+    "text": "DMC5 & ULTRAKILL 均强制切换武器/招式才能升至 SSS",
+    "status": "pending",
+    "correction": ""
+   }
+  },
+  {
+   "key": "decayDelaySec",
+   "label": "脱战掉槽延迟",
+   "range": {
+    "text": "2.5 – 4.5s",
+    "status": "pending"
+   },
+   "reference": {
+    "text": "驱动玩家主动用位移拉近下一只怪",
+    "status": "pending",
+    "correction": ""
+   }
+  }
+ ],
+ "synergies": [
+  "hitstop-cancel-chain",
+  "push-forward-sustain",
+  "parry-deflection"
+ ],
+ "conflicts": [
+  "passive-regen"
+ ],
+ "degenerateTrap": "若高评分只给虚荣字母却不挂钩动态音乐、资源掉落或机制强化，中段玩家很快会无视评分系统。",
+ "counterPatch": "把评分等级绑定动态编曲音轨（DMC5）+ 经验/货币倍率 + ULTRAKILL 式按风格等级降低硬伤害上限。",
+ "killCriteria": "通关玩家平均使用的不同招式种类占比应 ≥ 角色招式库总数的 60%。",
+ "lineage": [
+  {
+   "year": {
+    "value": 2001,
+    "status": "pending"
+   },
+   "game": "Devil May Cry",
+   "mutation": {
+    "text": "发明 D–SSS 风格评价体系，重塑动作游戏核心目标函数",
+    "status": "pending"
+   }
+  },
+  {
+   "year": {
+    "value": 2020,
+    "status": "pending"
+   },
+   "game": "ULTRAKILL",
+   "mutation": {
+    "text": "引入武器新鲜度(Freshness) + 风格等级抵消血量上限污染",
+    "status": "pending"
+   }
+  }
+ ],
+ "primarySources": [
+  "Hideaki Itsuno GDC 2019《Devil May Cry 5》Style Rank & Dynamic Audio System",
+  "ULTRAKILL Wiki: Weapon Freshness Multiplier Formula (1.5x -> 0.0x)"
+ ],
+ "review": "ai-draft",
+ "layerName": "核心动词与手感",
+ "sources": [
+  {
+   "text": "Hideaki Itsuno GDC 2019《Devil May Cry 5》Style Rank & Dynamic Audio System",
+   "status": "pending",
+   "correction": "",
+   "evidence": ""
+  },
+  {
+   "text": "ULTRAKILL Wiki: Weapon Freshness Multiplier Formula (1.5x -> 0.0x)",
+   "status": "pending",
+   "correction": "",
+   "evidence": ""
+  }
+ ],
+ "codeStub": "export function calcStyleGain(moveId: string, recentQueue: string[], baseGain: number): number {\n  const repeats = recentQueue.filter(id => id === moveId).length;\n  return baseGain * Math.max(0, 1 - repeats * 0.45);\n}",
+ "markdown": "mechanics/combo-decay-meter.md"
+}

@@ -1,0 +1,111 @@
+{
+ "id": "auto-fire-movement-focus",
+ "name": "自动攻击与走位",
+ "enName": "Auto-Fire & Movement-Only Focus",
+ "layer": "L0",
+ "category": "操作简化",
+ "mda": [
+  "Sensation",
+  "Submission",
+  "Challenge"
+ ],
+ "genreDNA": [
+  "Survivors-like",
+  "Bullet-Heaven",
+  "Mobile-Action"
+ ],
+ "problemSolved": "去掉瞄准和连按的负担，玩家只需要管走位和构筑三选一。",
+ "formalSpec": {
+  "verb": "AUTO_CAST(weapon_cd) + VECTOR_MOVE(xy)",
+  "inputSignal": "仅需单摇杆/WASD 控制位移；武器按冷却、朝向或最近目标自动倾泻弹幕。",
+  "stateTransition": "Move & Dodge -> AutoTriggerWeapons -> CollectXP -> Pause & DraftUpgrade(1 of 3)",
+  "resourceFlow": "Machinations: Time(CD) -> AutoSource(Projectiles) -> Kills -> Pool(XP) -> ExponentialBuild"
+ },
+ "parameters": [
+  {
+   "key": "inputChannels",
+   "label": "核心输入通道数",
+   "range": {
+    "text": "仅 1 个 (2D 方向矢量)",
+    "status": "pending"
+   },
+   "reference": {
+    "text": "Vampire Survivors 单手即可玩完 30 分钟全流程",
+    "status": "pending",
+    "correction": ""
+   }
+  },
+  {
+   "key": "upgradeIntervalSec",
+   "label": "升级间隔",
+   "range": {
+    "text": "前期 15–30s / 后期 60–90s",
+    "status": "pending"
+   },
+   "reference": {
+    "text": "前 3 分钟高密度升级建立正反馈钩子",
+    "status": "pending",
+    "correction": ""
+   }
+  }
+ ],
+ "synergies": [
+  "exponential-multiplier-scaling",
+  "input-rng-draw",
+  "meta-progression-unlock",
+  "ai-director-pacing"
+ ],
+ "conflicts": [
+  "parry-deflection",
+  "commitment-animation"
+ ],
+ "degenerateTrap": "中后期数值成型后若怪物无压迫机制，游戏会退化为“站桩挂机屏幕保护程序”，失去任何操作意义。",
+ "counterPatch": "引入强制位移目标（限时宝箱/激光圈/精英撞击预警）与《Brotato》式波次间商店深度决策。",
+ "killCriteria": "第 15 分钟时，玩家完全松开方向键站桩存活时间不得超过 15 秒。",
+ "lineage": [
+  {
+   "year": {
+    "value": 2019,
+    "status": "pending"
+   },
+   "game": "Archero 弓箭传说",
+   "mutation": {
+    "text": "停步自动射击开创移动端单手动作肉鸽浪潮",
+    "status": "pending"
+   }
+  },
+  {
+   "year": {
+    "value": 2021,
+    "status": "pending"
+   },
+   "game": "Vampire Survivors",
+   "mutation": {
+    "text": "彻底取消停步限制+全自动武器进化，引爆全球类幸存者品类",
+    "status": "pending"
+   }
+  }
+ ],
+ "primarySources": [
+  "Luca Galante (poncle) GDC / BAFTA Postmortem on Vampire Survivors Slot-Machine Feedback",
+  "Brotato Wave Economy & Risk-Reward Analysis"
+ ],
+ "review": "ai-draft",
+ "layerName": "核心动词与手感",
+ "sources": [
+  {
+   "text": "Luca Galante (poncle) GDC / BAFTA Postmortem on Vampire Survivors Slot-Machine Feedback",
+   "status": "pending",
+   "correction": "",
+   "evidence": ""
+  },
+  {
+   "text": "Brotato Wave Economy & Risk-Reward Analysis",
+   "status": "pending",
+   "correction": "",
+   "evidence": ""
+  }
+ ],
+ "codeStub": "export function tickAutoWeapon(w: Weapon, dt: number, nearestEnemy: Entity | null) {\n  w.timer -= dt;\n  if (w.timer <= 0 && nearestEnemy) { fireToward(w, nearestEnemy); w.timer = w.cooldown; }\n}",
+ "markdown": "mechanics/auto-fire-movement-focus.md"
+}

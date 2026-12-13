@@ -1,0 +1,95 @@
+{
+ "id": "input-rng-draw",
+ "name": "决策前随机",
+ "enName": "Input Randomness (Pre-Decision Entropy)",
+ "layer": "L3",
+ "category": "随机",
+ "mda": [
+  "Discovery",
+  "Challenge"
+ ],
+ "genreDNA": [
+  "Deckbuilder",
+  "Roguelike",
+  "Tactics",
+  "Boardgame"
+ ],
+ "problemSolved": "随机发生在做决定之前（抽牌、生成地图），给玩家出新题，而不是拆玩家的计划。",
+ "formalSpec": {
+  "verb": "ROLL_PROBLEM_BEFORE_CHOICE() -> DETERMINISTIC_EXECUTION()",
+  "inputSignal": "回合/关卡开始先随机发牌或生成地形，随后玩家的每一步操作 100% 按规则精确结算，绝不莫名其妙 Miss。",
+  "stateTransition": "RandomProblemPresented -> PlayerAnalyzesAllInfo -> ExactExecution -> NewRandomProblem",
+  "resourceFlow": "Machinations: Entropy(Pre-Decision) -> ProblemVariety -> HighSkillExpression"
+ },
+ "parameters": [
+  {
+   "key": "mitigationTools",
+   "label": "防鬼抽调节手段",
+   "range": {
+    "text": "调度(Mulligan) / 过牌 / 保留手牌",
+    "status": "pending"
+   },
+   "reference": {
+    "text": "Slay the Spire / Into the Breach 让高手能把烂牌打成神局",
+    "status": "pending",
+    "correction": ""
+   }
+  }
+ ],
+ "synergies": [
+  "deckbuilding-cycle",
+  "visible-enemy-intent",
+  "deterministic-preview",
+  "turn-based-phase-split"
+ ],
+ "conflicts": [],
+ "degenerateTrap": "若题面存在“绝对无解的死亡发牌”(如首回合全废牌吃满 40 点斩杀)，输入随机也会退化为隐性不公平。",
+ "counterPatch": "给初始发牌设保底约束（例如必含至少 1 张低费防御/启动牌）并提供 1 次免费起手换牌(Mulligan)。",
+ "killCriteria": "顶级高手在最高难度下的连续胜率能稳定达到 60%–85%（证明随机提供变数但技巧统治胜负）。",
+ "lineage": [
+  {
+   "year": {
+    "value": 2012,
+    "status": "pending"
+   },
+   "game": "FTL / Spelunky",
+   "mutation": {
+    "text": "过程化房间与遭遇生成把输入随机推向现代肉鸽主流",
+    "status": "pending"
+   }
+  },
+  {
+   "year": {
+    "value": 2017,
+    "status": "pending"
+   },
+   "game": "Slay the Spire",
+   "mutation": {
+    "text": "完全去除命中率输出随机，确立“纯输入随机+透明结算”黄金范式",
+    "status": "pending"
+   }
+  }
+ ],
+ "primarySources": [
+  "Greg Costikyan《Uncertainty in Games》(MIT Press 2013)",
+  "Geoff Engelstein《Input Randomness vs Output Randomness》GDC / Ludology Analysis"
+ ],
+ "review": "ai-draft",
+ "layerName": "信息与不确定性",
+ "sources": [
+  {
+   "text": "Greg Costikyan《Uncertainty in Games》(MIT Press 2013)",
+   "status": "pending",
+   "correction": "",
+   "evidence": ""
+  },
+  {
+   "text": "Geoff Engelstein《Input Randomness vs Output Randomness》GDC / Ludology Analysis",
+   "status": "pending",
+   "correction": "",
+   "evidence": ""
+  }
+ ],
+ "codeStub": "// Guaranteed playable opening hand: ensures at least 1 low-cost card\nexport function drawFairOpeningHand(deck: Card[], size = 5): Card[] {\n  const hand = shuffle(deck).slice(0, size);\n  if (!hand.some(c => c.cost <= 1)) { /* swap 1 slot with a 1-cost card */ }\n  return hand;\n}",
+ "markdown": "mechanics/input-rng-draw.md"
+}

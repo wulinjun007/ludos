@@ -1,0 +1,94 @@
+{
+ "id": "kishotenketsu-level-arc",
+ "name": "起承转合的关卡节奏",
+ "enName": "Kishōtenketsu 4-Beat Level Grammar",
+ "layer": "L4",
+ "category": "教学与节奏",
+ "mda": [
+  "Discovery",
+  "Challenge",
+  "Sensation"
+ ],
+ "genreDNA": [
+  "Platformer",
+  "Puzzle",
+  "Action-Adventure"
+ ],
+ "problemSolved": "不弹文字教程，在几分钟的一关里按“安全引入、组合、反转、收尾”的顺序教会玩家。",
+ "formalSpec": {
+  "verb": "BEAT_SEQUENCE(IntroSafe -> DevelopRisk -> TwistCombine -> ConclusionCelebration)",
+  "inputSignal": "起（安全地试错）→ 承（加风险、变节奏）→ 转（和另一个机制组合出新情况）→ 合（收尾）。",
+  "stateTransition": "SafeRoom -> EscalatedTest -> SurprisingTwist -> MasteryFinale",
+  "resourceFlow": "Machinations: SkillAtomIntro -> MasteryRamp -> CreativeTwist -> IntrinsicJoy"
+ },
+ "parameters": [
+  {
+   "key": "safeIntroDeaths",
+   "label": "“起”段容错率",
+   "range": {
+    "text": "失败零死亡或 0 秒原地复活",
+    "status": "pending"
+   },
+   "reference": {
+    "text": "Nintendo EPD Super Mario 3D World：关卡常用的四段结构",
+    "status": "pending",
+    "correction": ""
+   }
+  }
+ ],
+ "synergies": [
+  "coyote-input-buffer",
+  "momentum-portal-conservation",
+  "ability-gate-metroidvania"
+ ],
+ "conflicts": [],
+ "degenerateTrap": "如果关卡只重复同一个机关 10 次而缺乏“转(Twist)”，玩家第 2 分钟就会陷入审美疲劳。",
+ "counterPatch": "每关只围绕 1 个核心新机制展开，但在第 3 段强制把该机制和另一基础规则做一次惊喜反转。",
+ "killCriteria": "关闭所有 UI 教程弹窗后，90% 以上新手仍能在 60 秒内自主学会“起”段机制并通过“承”段考验。",
+ "lineage": [
+  {
+   "year": {
+    "value": 1985,
+    "status": "pending"
+   },
+   "game": "Super Mario Bros. World 1-1",
+   "mutation": {
+    "text": "宫本茂用单屏构图完成史上最伟大无文字教学",
+    "status": "pending"
+   }
+  },
+  {
+   "year": {
+    "value": 2013,
+    "status": "pending"
+   },
+   "game": "Super Mario 3D World",
+   "mutation": {
+    "text": "林田宏一公开“起承转合”四步关卡设计方法论，轰动全球业界",
+    "status": "pending"
+   }
+  }
+ ],
+ "primarySources": [
+  "GDC 2012 Koichi Hayashida《Thinking in 3D: Kishōtenketsu Level Design in Super Mario》",
+  "GMTK《Super Mario 3D World’s 4 Step Level Design》"
+ ],
+ "review": "ai-draft",
+ "layerName": "空间与节奏",
+ "sources": [
+  {
+   "text": "GDC 2012 Koichi Hayashida《Thinking in 3D: Kishōtenketsu Level Design in Super Mario》",
+   "status": "pending",
+   "correction": "",
+   "evidence": ""
+  },
+  {
+   "text": "GMTK《Super Mario 3D World’s 4 Step Level Design》",
+   "status": "pending",
+   "correction": "",
+   "evidence": ""
+  }
+ ],
+ "codeStub": "export const LEVEL_BEATS = ['KI_SAFE_INTRO', 'SHO_ESCALATE', 'TEN_TWIST_COMBO', 'KETSU_FINALE'] as const;",
+ "markdown": "mechanics/kishotenketsu-level-arc.md"
+}

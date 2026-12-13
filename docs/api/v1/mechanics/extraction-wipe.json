@@ -1,0 +1,123 @@
+{
+ "id": "extraction-wipe",
+ "name": "搜打撤",
+ "enName": "Extraction Risk-Curve & Full-Loot Wipe",
+ "layer": "L4",
+ "category": "死亡惩罚",
+ "mda": [
+  "Sensation",
+  "Challenge",
+  "Fellowship"
+ ],
+ "genreDNA": [
+  "Extraction-Shooter",
+  "PvPvE",
+  "Dungeon-Extraction"
+ ],
+ "problemSolved": "带出去才算你的，死了就全没，所以每一秒搜刮都有代价；在同一张有其他玩家的地图上，背叛、停火和见好就收会自己冒出来。",
+ "formalSpec": {
+  "verb": "ENTER_WITH_GEAR(Risk) -> LOOT_ACCUMULATE -> REACH_EXTRACT(KeepAll) | DIE(LoseAll)",
+  "inputSignal": "玩家自主决定带多少昂贵装备进局(自选筹码)；局内越贪心包里越值钱，脚步声与撤离倒计时引发全图高价值狙击。",
+  "stateTransition": "GearUp(BetSize) -> RaidLoot(GrowingExposure) -> ExtractSignal(HighTension) -> BankOrWipe",
+  "resourceFlow": "Machinations: PlayerGearStake -> HighRiskPvPvE -> HardGearSink + MassiveDopamineSpike"
+ },
+ "parameters": [
+  {
+   "key": "safePouchSlots",
+   "label": "安全箱保底格数",
+   "range": {
+    "text": "2–6 格死亡不掉落",
+    "status": "pending"
+   },
+   "reference": {
+    "text": "Escape from Tarkov 安全箱缓冲极端破产绝望，保留底线正反馈",
+    "status": "pending",
+    "correction": ""
+   }
+  },
+  {
+   "key": "extractTimeSec",
+   "label": "撤离点倒计时暴露窗",
+   "range": {
+    "text": "7 – 30 秒 (含拉闸全图警报)",
+    "status": "pending"
+   },
+   "reference": {
+    "text": "最后 10 秒最紧张",
+    "status": "pending",
+    "correction": ""
+   }
+  }
+ ],
+ "synergies": [
+  "hard-resource-sink",
+  "meta-insurance-floor",
+  "fog-of-war-vision",
+  "shrinking-zone",
+  "free-market-auction"
+ ],
+ "conflicts": [
+  "output-rng-crit",
+  "passive-regen"
+ ],
+ "degenerateTrap": "若无保底保险/低保跑刀机制且外挂横行，底层玩家连输 3 局彻底破产后瞬间永久退游，生态池枯竭。",
+ "counterPatch": "必须内置「安全箱 + 免费拾荒者模式(Scav Run) + 装备分级战备匹配区间 + 强反外挂/死亡回放补偿」。",
+ "killCriteria": "破产玩家通过免费低保局在 2 局内恢复常规进图战力的成功率 ≥ 85%；撤离率维持在 35%–55% 张力区间。",
+ "lineage": [
+  {
+   "year": {
+    "value": 2016,
+    "status": "pending"
+   },
+   "game": "The Division Dark Zone",
+   "mutation": {
+    "text": "首次将暗区掠夺与直升机拉绳撤离带入主流视野",
+    "status": "pending"
+   }
+  },
+  {
+   "year": {
+    "value": 2017,
+    "status": "pending"
+   },
+   "game": "Escape from Tarkov 逃离塔科夫",
+   "mutation": {
+    "text": "把自选进局筹码、安全箱、跳蚤市场与 Scav 拾荒整合为“搜打撤”完整品类",
+    "status": "pending"
+   }
+  },
+  {
+   "year": {
+    "value": 2023,
+    "status": "pending"
+   },
+   "game": "Dark and Darker / 暗区突围",
+   "mutation": {
+    "text": "向奇幻冷兵器与移动端轻度化跨品类扩散",
+    "status": "pending"
+   }
+  }
+ ],
+ "primarySources": [
+  "Battlestate Games Tarkov Risk/Scav/Insurance Loop Structural Analysis",
+  "GDC 2023–2025 Extraction Genre Economy & Retention Postmortems"
+ ],
+ "review": "ai-draft",
+ "layerName": "空间与节奏",
+ "sources": [
+  {
+   "text": "Battlestate Games Tarkov Risk/Scav/Insurance Loop Structural Analysis",
+   "status": "pending",
+   "correction": "",
+   "evidence": ""
+  },
+  {
+   "text": "GDC 2023–2025 Extraction Genre Economy & Retention Postmortems",
+   "status": "pending",
+   "correction": "",
+   "evidence": ""
+  }
+ ],
+ "codeStub": "export function resolveRaidEnd(extracted: boolean, gear: Item[], loot: Item[], safeBox: Item[]) {\n  if (extracted) return [...gear, ...loot, ...safeBox];\n  return [...safeBox]; // Everything outside safeBox enters the world loot/sink ecosystem\n}",
+ "markdown": "mechanics/extraction-wipe.md"
+}

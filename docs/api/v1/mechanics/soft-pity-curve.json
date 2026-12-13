@@ -1,0 +1,106 @@
+{
+ "id": "soft-pity-curve",
+ "name": "软保底",
+ "enName": "Soft-Pity & Hard-Pity Escalation Curve",
+ "layer": "L2",
+ "category": "随机",
+ "mda": [
+  "Submission",
+  "Fantasy"
+ ],
+ "genreDNA": [
+  "Gacha-RPG",
+  "Live-Ops",
+  "ARPG-Loot"
+ ],
+ "problemSolved": "砍掉独立随机的长尾，避免有人几百抽都不出；中段开始加速，让人更早出货。",
+ "formalSpec": {
+  "verb": "P(n) = n < SoftStart ? p0 : min(1, p0 + k * (n - SoftStart + 1))",
+  "inputSignal": "前 73 抽保持基础概率 0.6%，从第 74 抽起每抽斜率猛增 +6%，至第 90 抽强制 100% 触发硬保底。",
+  "stateTransition": "FlatBase(1..73) -> SoftPityRamp(74..89, P rises +6%/pull) -> HardCap(90, P=1.0)",
+  "resourceFlow": "Machinations: FailedPullCounter -> EscalatingProbabilityGate -> BoundedTailRisk"
+ },
+ "parameters": [
+  {
+   "key": "baseRate",
+   "label": "基础单抽概率",
+   "range": {
+    "text": "0.6% – 2.0%",
+    "status": "pending"
+   },
+   "reference": {
+    "text": "Genshin Impact: 0.6% 基础 / 第74抽启动软保底 +6%/抽 / 90硬保底",
+    "status": "pending",
+    "correction": ""
+   }
+  },
+  {
+   "key": "consolidatedRate",
+   "label": "含保底综合期望",
+   "range": {
+    "text": "1.6% – 2.5% (~62.5 抽期望)",
+    "status": "pending"
+   },
+   "reference": {
+    "text": "软保底使 80% 玩家在第 75–81 抽提前出金，远好于卡死第 90 抽",
+    "status": "pending",
+    "correction": ""
+   }
+  }
+ ],
+ "synergies": [
+  "loot-tier-gacha",
+  "deterministic-crafting-converter",
+  "meta-progression-unlock"
+ ],
+ "conflicts": [],
+ "degenerateTrap": "若商业化完全凌驾于核心玩法乐趣之上且信息不透明，会引发严重社区反噬与合规监管风险。",
+ "counterPatch": "100% 公开真实综合概率、继承跨卡池保底计数，并确保零氪玩家靠玩法内容能完整体验主线。",
+ "killCriteria": "99.9% 样本在硬保底前完成交付，实际大样本实测均值与公示综合概率偏差 < 0.05%。",
+ "lineage": [
+  {
+   "year": {
+    "value": 2016,
+    "status": "pending"
+   },
+   "game": "Granblue Fantasy",
+   "mutation": {
+    "text": "“猴门事件”推动日本业界设立 300 抽天井硬保底行业自律",
+    "status": "pending"
+   }
+  },
+  {
+   "year": {
+    "value": 2020,
+    "status": "pending"
+   },
+   "game": "Genshin Impact",
+   "mutation": {
+    "text": "74 抽陡峭软保底 + 大小保底跨池继承，建立现代抽卡数学范本",
+    "status": "pending"
+   }
+  }
+ ],
+ "primarySources": [
+  "Paimon.moe Millions-Pull Empirical Dataset (Confirming Pull 74 +6%/pull Soft Pity Piecewise Curve)",
+  "CESA Japan Gacha Probability Disclosure Guidelines"
+ ],
+ "review": "ai-draft",
+ "layerName": "资源与成长经济",
+ "sources": [
+  {
+   "text": "Paimon.moe Millions-Pull Empirical Dataset (Confirming Pull 74 +6%/pull Soft Pity Piecewise Curve)",
+   "status": "pending",
+   "correction": "",
+   "evidence": ""
+  },
+  {
+   "text": "CESA Japan Gacha Probability Disclosure Guidelines",
+   "status": "pending",
+   "correction": "",
+   "evidence": ""
+  }
+ ],
+ "codeStub": "export function softPityProb(pullIndex: number, p0 = 0.006, softStart = 74, step = 0.06, hard = 90): number {\n  if (pullIndex >= hard) return 1.0;\n  if (pullIndex < softStart) return p0;\n  return Math.min(1.0, p0 + (pullIndex - softStart + 1) * step);\n}",
+ "markdown": "mechanics/soft-pity-curve.md"
+}

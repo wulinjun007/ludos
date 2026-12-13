@@ -1,0 +1,119 @@
+{
+ "id": "part-break-stagger",
+ "name": "部位破坏",
+ "enName": "Targeted Part-Break & Functional Crippling",
+ "layer": "L1",
+ "category": "系统交互",
+ "mda": [
+  "Challenge",
+  "Discovery",
+  "Fantasy"
+ ],
+ "genreDNA": [
+  "Monster-Hunter",
+  "Action-RPG",
+  "Tactical",
+  "Mech"
+ ],
+ "problemSolved": "Boss 的部位可以单独打坏，打坏以后它的招式会变弱，不再只是一根大血条。",
+ "formalSpec": {
+  "verb": "DAMAGE_SUBPART(part_id) -> BREAK_AND_CRIPPLE(enemy_moveset)",
+  "inputSignal": "敌人按头部/尾部/翅膀/护甲独立计算肉质倍率与破坏阈值；打爆部位立刻触发大硬直、改变招式范围并产出专属素材。",
+  "stateTransition": "PartIntact -> ThresholdReached -> VisualSever + BigStagger + MoveNerf + BonusLoot",
+  "resourceFlow": "Machinations: PrecisionTargeting -> Converter(PartBreak) -> TacticalAdvantage + RareResource"
+ },
+ "parameters": [
+  {
+   "key": "hitzoneMultiplier",
+   "label": "肉质伤害差异倍率",
+   "range": {
+    "text": "0.2x (弹刀硬甲) – 1.8x (弱点)",
+    "status": "pending"
+   },
+   "reference": {
+    "text": "Monster Hunter 肉质表直接引导玩家主动抢占危险弱点身位",
+    "status": "pending",
+    "correction": ""
+   }
+  },
+  {
+   "key": "mechanicalPayoff",
+   "label": "破坏后机制削弱",
+   "range": {
+    "text": "断尾缩减扫尾判定 40% / 破翼取消起飞",
+    "status": "pending"
+   },
+   "reference": {
+    "text": "Horizon Zero Dawn 拆下机器炮台反手捡起射击",
+    "status": "pending",
+    "correction": ""
+   }
+  }
+ ],
+ "synergies": [
+  "commitment-animation",
+  "hitstop-cancel-chain",
+  "deterministic-crafting-converter"
+ ],
+ "conflicts": [],
+ "degenerateTrap": "如果打非弱点全部无脑刮痧且弱点永远够不着（如一直浮空），会给近战武器造成极大折磨。",
+ "counterPatch": "设计“打脚倒地 → 倒地露头输出”的部位连锁链（修脚倒地 loop），给所有武器留出主动制造窗口的手段。",
+ "killCriteria": "玩家在 Boss 战中有明确靶向攻击特定部位的命中占比应 > 60%，且部位破坏后明显改变后半场打法。",
+ "lineage": [
+  {
+   "year": {
+    "value": 2004,
+    "status": "pending"
+   },
+   "game": "Monster Hunter",
+   "mutation": {
+    "text": "断尾破头改变攻击判定并挂钩锻造掉落，开创狩猎共斗支柱",
+    "status": "pending"
+   }
+  },
+  {
+   "year": {
+    "value": 2008,
+    "status": "pending"
+   },
+   "game": "Dead Space",
+   "mutation": {
+    "text": "战术断肢取代传统爆头，把部位破坏做成恐怖射击核心",
+    "status": "pending"
+   }
+  },
+  {
+   "year": {
+    "value": 2017,
+    "status": "pending"
+   },
+   "game": "Horizon Zero Dawn",
+   "mutation": {
+    "text": "把破坏拆下的重武器转化为玩家可拾取武器",
+    "status": "pending"
+   }
+  }
+ ],
+ "primarySources": [
+  "Capcom Monster Hunter Hitzone & Part-Break Threshold Tables (Kiranico)",
+  "GDC 2009 Dead Space Strategic Dismemberment Design Talk"
+ ],
+ "review": "ai-draft",
+ "layerName": "技能原子与微循环",
+ "sources": [
+  {
+   "text": "Capcom Monster Hunter Hitzone & Part-Break Threshold Tables (Kiranico)",
+   "status": "pending",
+   "correction": "",
+   "evidence": ""
+  },
+  {
+   "text": "GDC 2009 Dead Space Strategic Dismemberment Design Talk",
+   "status": "pending",
+   "correction": "",
+   "evidence": ""
+  }
+ ],
+ "codeStub": "export function hitPart(boss: Boss, partId: string, rawDmg: number) {\n  const part = boss.parts[partId];\n  const dmg = rawDmg * part.hitzoneMult;\n  boss.hp -= dmg; part.breakAccum += dmg;\n  if (!part.broken && part.breakAccum >= part.threshold) { part.broken = true; boss.disableMoves(part.linkedMoves); }\n}",
+ "markdown": "mechanics/part-break-stagger.md"
+}

@@ -1,0 +1,122 @@
+{
+ "id": "free-market-auction",
+ "name": "玩家交易行",
+ "enName": "Global Free-Market Auction House",
+ "layer": "L2",
+ "category": "经济平衡",
+ "mda": [
+  "Fellowship",
+  "Discovery",
+  "Expression"
+ ],
+ "genreDNA": [
+  "MMO",
+  "ARPG",
+  "Sandbox",
+  "Extraction"
+ ],
+ "problemSolved": "玩家之间可以自由挂单交易，挖矿、做装备、倒卖各成一职。",
+ "formalSpec": {
+  "verb": "MATCH_ORDER(Bid, Ask) - MARKET_TAX",
+  "inputSignal": "全服玩家挂单买卖非绑定资产；价格由供需决定，成交快。",
+  "stateTransition": "FarmLoot -> ListOnMarket -> GlobalPriceDiscovery -> InstantGearUpgrade",
+  "resourceFlow": "Machinations: GlobalSupplyPooling -> LiquidityAcceleration -> PriceCompression(WithoutSinks!)"
+ },
+ "parameters": [
+  {
+   "key": "frictionLevel",
+   "label": "市场摩擦系数",
+   "range": {
+    "text": "全服一键秒买 vs 区域独立市场 vs 面对面交易",
+    "status": "pending"
+   },
+   "reference": {
+    "text": "Albion Online 刻意按城市隔离拍卖行，制造真实“运货跑商劫镖”玩法",
+    "status": "pending",
+    "correction": ""
+   }
+  },
+  {
+   "key": "bindPolicy",
+   "label": "装备绑定策略",
+   "range": {
+    "text": "拾取绑定(BoP) / 装备绑定(BoE) / 永不绑定(全爆)",
+    "status": "pending"
+   },
+   "reference": {
+    "text": "无 BoE/全爆销毁槽的一键拍卖行必毁刷宝游戏",
+    "status": "pending",
+    "correction": ""
+   }
+  }
+ ],
+ "synergies": [
+  "hard-resource-sink",
+  "extraction-wipe",
+  "seasonal-ladder-reset"
+ ],
+ "conflicts": [
+  "exponential-multiplier-scaling",
+  "loot-tier-gacha"
+ ],
+ "degenerateTrap": "零摩擦全服交易行 + 无硬销毁槽 = 全服最强装备价格雪崩、工作室脚本垄断、玩家变成“盯盘炒股模拟器”（暗黑3 2012 惨案）。",
+ "counterPatch": "必须配套「至少一项硬销毁槽（装备绑定/全掉落损毁/赛季重置）」或「空间隔离市场摩擦（Albion 跨城押镖）」。",
+ "killCriteria": "玩家通过自己游玩产出的装备使用占比应 > 40%，而非 99% 全靠买地板价二手货。",
+ "lineage": [
+  {
+   "year": {
+    "value": 2003,
+    "status": "pending"
+   },
+   "game": "EVE Online",
+   "mutation": {
+    "text": "区域独立订单簿催生吉他(Jita)星际金融中心与真实商战",
+    "status": "pending"
+   }
+  },
+  {
+   "year": {
+    "value": 2012,
+    "status": "pending"
+   },
+   "game": "Diablo III (反面教材)",
+   "mutation": {
+    "text": "无硬销毁槽+全服一键拍卖行击穿 ARPG 核心循环，2014 永久关闭",
+    "status": "pending"
+   }
+  },
+  {
+   "year": {
+    "value": 2017,
+    "status": "pending"
+   },
+   "game": "Albion Online",
+   "mutation": {
+    "text": "黑区全爆销毁 + 城市独立市场，验证自由市场与刷宝共存条件",
+    "status": "pending"
+   }
+  }
+ ],
+ "primarySources": [
+  "GDC 2015 Joshua Mosqueira《Diablo III Reaper of Souls Postmortem》",
+  "Albion Online Dev Talks on Localized Markets & Full-Loot Sinks"
+ ],
+ "review": "ai-draft",
+ "layerName": "资源与成长经济",
+ "sources": [
+  {
+   "text": "GDC 2015 Joshua Mosqueira《Diablo III Reaper of Souls Postmortem》",
+   "status": "pending",
+   "correction": "",
+   "evidence": ""
+  },
+  {
+   "text": "Albion Online Dev Talks on Localized Markets & Full-Loot Sinks",
+   "status": "pending",
+   "correction": "",
+   "evidence": ""
+  }
+ ],
+ "codeStub": "export function settleMarketTrade(price: number, taxRate = 0.08): { sellerNet: number; burnedSink: number } {\n  const burnedSink = Math.round(price * taxRate);\n  return { sellerNet: price - burnedSink, burnedSink };\n}",
+ "markdown": "mechanics/free-market-auction.md"
+}

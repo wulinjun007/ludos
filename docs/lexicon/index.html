@@ -1,0 +1,419 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>词库 · LUDOS</title>
+<meta name="description" content="按六个层级浏览 64 个核心玩法机制，可按名称、类别或问题描述搜索。">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f5f5f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0a0c10" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:title" content="词库 · LUDOS">
+<meta property="og:description" content="按六个层级浏览 64 个核心玩法机制，可按名称、类别或问题描述搜索。">
+<link rel="icon" href="../assets/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/site.css">
+<script>try{var t=localStorage.getItem("ludos-theme");if(t)document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+<header class="nav" id="site-menu"><div class="nav-inner">
+  <a class="brand" href="../" aria-label="LUDOS 首页"><svg class="brand-mark" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><circle class="bm-0" cx="12.00" cy="4.00" r="3.1"/><circle class="bm-1" cx="18.93" cy="8.00" r="3.1"/><circle class="bm-2" cx="18.93" cy="16.00" r="3.1"/><circle class="bm-3" cx="12.00" cy="20.00" r="3.1"/><circle class="bm-4" cx="5.07" cy="16.00" r="3.1"/><circle class="bm-5" cx="5.07" cy="8.00" r="3.1"/></svg><span>LUDOS</span></a>
+  <nav class="nav-links" id="nav-links" aria-label="主导航"><a href="../lexicon/" aria-current="page">词库</a><a href="../graph/">星图</a><a href="../timeline/">时间线</a><a href="../reactor/">反应堆</a><a href="../labs/">实验室</a><a href="../resources/">资料库</a><a href="../method/">方法</a></nav>
+  <button class="nav-menu" type="button" data-menu-toggle aria-expanded="false" aria-controls="nav-links">菜单</button>
+  <button class="theme-toggle" type="button" data-theme-toggle aria-label="在深色和浅色之间切换"><svg class="ic ic-sun" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="ic ic-moon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5z"/></svg></button>
+</div></header>
+<main id="main">
+  <section class="page-head">
+    <div class="wrap">
+      <p class="eyebrow">词库</p>
+      <h1 class="display2">64 个机制</h1>
+      <p class="lead">按层级排列。可以搜中英文名称，也可以直接描述你的问题，比如“玩家总是躲在掩体后面”。</p>
+      <div class="toolbar">
+        <label class="search"><svg class="ic " viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="q" type="search" placeholder="搜索机制，或者描述一个问题" autocomplete="off" aria-label="搜索机制"></label>
+        <div class="seg" role="group" aria-label="按层级筛选" id="layer-seg">
+          <button class="seg-btn is-on" type="button" data-layer="">全部</button>
+          <button class="seg-btn ln-L0" type="button" data-layer="L0"><i class="dot"></i>L0</button><button class="seg-btn ln-L1" type="button" data-layer="L1"><i class="dot"></i>L1</button><button class="seg-btn ln-L2" type="button" data-layer="L2"><i class="dot"></i>L2</button><button class="seg-btn ln-L3" type="button" data-layer="L3"><i class="dot"></i>L3</button><button class="seg-btn ln-L4" type="button" data-layer="L4"><i class="dot"></i>L4</button><button class="seg-btn ln-L5" type="button" data-layer="L5"><i class="dot"></i>L5</button>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="wrap"><p class="result-count" id="count" aria-live="polite"></p><p class="section-note"><span class="tag tag--draft" title="这段内容由 AI 起草，尚未经过人工评审。">AI 起草 · 未评审</span> 所有条目都是 AI 起草的初稿，没有经过人工评审。</p></div>
+  <section class="wrap layer-section ln-L0" id="L0" data-layer-section="L0">
+    <header class="layer-head">
+      <span class="layer-badge ln-L0">L0</span>
+      <div class="layer-title"><h2 class="title1">核心动词与手感</h2><p class="layer-en">Core verbs &amp; feel</p></div>
+      <p class="layer-desc">按下按键后的几百毫秒里发生了什么？<span>判定窗口、无敌帧、顿帧、输入缓冲、动作承诺。这一层决定操作“跟不跟手”。</span></p>
+    </header>
+    <div class="card-grid"><a class="mcard ln-L0" href="parry-deflection/" data-layer="L0" data-search="格挡与弹反 parry &amp; timed deflection 攻防判定 l0 核心动词与手感 按下按键后的几百毫秒里发生了什么？ 防守不再只是被动挨打：掐准时机挡下攻击，就能换来一次反击的机会。 action souls-like fighting rhythm-combat">
+  <div class="mcard-top"><span class="chip chip--plain">攻防判定</span></div>
+  <h3 class="mcard-name">格挡与弹反</h3>
+  <p class="mcard-en">Parry &amp; Timed Deflection</p>
+  <p class="mcard-problem">防守不再只是被动挨打：掐准时机挡下攻击，就能换来一次反击的机会。</p>
+</a><a class="mcard ln-L0" href="iframes-dodge-roll/" data-layer="L0" data-search="闪避与翻滚 invincibility-frame (i-frame) dodge 攻防判定 l0 核心动词与手感 按下按键后的几百毫秒里发生了什么？ 翻滚或闪避的一小段时间里角色不会受伤，玩家靠掐准时机躲开大范围攻击。 souls-like action roguelike bullet-hell">
+  <div class="mcard-top"><span class="chip chip--plain">攻防判定</span></div>
+  <h3 class="mcard-name">闪避与翻滚</h3>
+  <p class="mcard-en">Invincibility-Frame (i-Frame) Dodge</p>
+  <p class="mcard-problem">翻滚或闪避的一小段时间里角色不会受伤，玩家靠掐准时机躲开大范围攻击。</p>
+</a><a class="mcard ln-L0" href="hitstop-cancel-chain/" data-layer="L0" data-search="顿帧与连招取消 hitstop, cancel routes &amp; juice 打击感 l0 核心动词与手感 按下按键后的几百毫秒里发生了什么？ 命中的瞬间画面停一下，再允许接下一招，打击感和连招空间都从这里来。 fighting character-action platformer beat-em-up">
+  <div class="mcard-top"><span class="chip chip--plain">打击感</span></div>
+  <h3 class="mcard-name">顿帧与连招取消</h3>
+  <p class="mcard-en">Hitstop, Cancel Routes &amp; Juice</p>
+  <p class="mcard-problem">命中的瞬间画面停一下，再允许接下一招，打击感和连招空间都从这里来。</p>
+</a><a class="mcard ln-L0" href="commitment-animation/" data-layer="L0" data-search="不可取消的出招 animation commitment 出招节奏 l0 核心动词与手感 按下按键后的几百毫秒里发生了什么？ 出招后有一段时间不能取消，按之前要想清楚，不能闭着眼乱按。 souls-like monster-hunter fighting">
+  <div class="mcard-top"><span class="chip chip--plain">出招节奏</span></div>
+  <h3 class="mcard-name">不可取消的出招</h3>
+  <p class="mcard-en">Animation Commitment</p>
+  <p class="mcard-problem">出招后有一段时间不能取消，按之前要想清楚，不能闭着眼乱按。</p>
+</a><a class="mcard ln-L0" href="coyote-input-buffer/" data-layer="L0" data-search="土狼时间与输入缓冲 coyote time, input buffering &amp; corner correction 手感宽容 l0 核心动词与手感 按下按键后的几百毫秒里发生了什么？ 刚离开平台的一瞬间还能跳，落地前按的跳跃也会生效，手感比物理判定更宽容。 platformer action metroidvania fighting">
+  <div class="mcard-top"><span class="chip chip--plain">手感宽容</span></div>
+  <h3 class="mcard-name">土狼时间与输入缓冲</h3>
+  <p class="mcard-en">Coyote Time, Input Buffering &amp; Corner Correction</p>
+  <p class="mcard-problem">刚离开平台的一瞬间还能跳，落地前按的跳跃也会生效，手感比物理判定更宽容。</p>
+</a><a class="mcard ln-L0" href="telegraphed-windup/" data-layer="L0" data-search="攻击前摇与预警 telegraphed windup &amp; multi-modal signifiers 出招节奏 l0 核心动词与手感 按下按键后的几百毫秒里发生了什么？ 敌人出手前给足够清楚的提示，玩家死了知道是自己没看懂，而不是被偷袭。 action souls-like boss-rush mmo-raid">
+  <div class="mcard-top"><span class="chip chip--plain">出招节奏</span></div>
+  <h3 class="mcard-name">攻击前摇与预警</h3>
+  <p class="mcard-en">Telegraphed Windup &amp; Multi-Modal Signifiers</p>
+  <p class="mcard-problem">敌人出手前给足够清楚的提示，玩家死了知道是自己没看懂，而不是被偷袭。</p>
+</a><a class="mcard ln-L0" href="stamina-commitment/" data-layer="L0" data-search="精力条 shared stamina budget 出招节奏 l0 核心动词与手感 按下按键后的几百毫秒里发生了什么？ 攻击、防御、闪避共用一条精力，玩家得决定什么时候贪一刀、什么时候收手。 souls-like survival monster-hunter fighting">
+  <div class="mcard-top"><span class="chip chip--plain">出招节奏</span></div>
+  <h3 class="mcard-name">精力条</h3>
+  <p class="mcard-en">Shared Stamina Budget</p>
+  <p class="mcard-problem">攻击、防御、闪避共用一条精力，玩家得决定什么时候贪一刀、什么时候收手。</p>
+</a><a class="mcard ln-L0" href="momentum-portal-conservation/" data-layer="L0" data-search="动量保持 momentum conservation &amp; movement chaining 手感宽容 l0 核心动词与手感 按下按键后的几百毫秒里发生了什么？ 跑、滑、跳之间保留速度，移动本身成为值得练的技术，而不只是赶路。 fps platformer puzzle parkour">
+  <div class="mcard-top"><span class="chip chip--plain">手感宽容</span></div>
+  <h3 class="mcard-name">动量保持</h3>
+  <p class="mcard-en">Momentum Conservation &amp; Movement Chaining</p>
+  <p class="mcard-problem">跑、滑、跳之间保留速度，移动本身成为值得练的技术，而不只是赶路。</p>
+</a><a class="mcard ln-L0" href="tactical-time-dilation/" data-layer="L0" data-search="子弹时间 tactical time dilation &amp; active pause 时间控制 l0 核心动词与手感 按下按键后的几百毫秒里发生了什么？ 需要规划的时候把时间放慢或停住，下完指令再回到实时执行。 action-rpg tactical fps hybrid-deckbuilder">
+  <div class="mcard-top"><span class="chip chip--plain">时间控制</span></div>
+  <h3 class="mcard-name">子弹时间</h3>
+  <p class="mcard-en">Tactical Time Dilation &amp; Active Pause</p>
+  <p class="mcard-problem">需要规划的时候把时间放慢或停住，下完指令再回到实时执行。</p>
+</a><a class="mcard ln-L0" href="auto-fire-movement-focus/" data-layer="L0" data-search="自动攻击与走位 auto-fire &amp; movement-only focus 操作简化 l0 核心动词与手感 按下按键后的几百毫秒里发生了什么？ 去掉瞄准和连按的负担，玩家只需要管走位和构筑三选一。 survivors-like bullet-heaven mobile-action">
+  <div class="mcard-top"><span class="chip chip--plain">操作简化</span></div>
+  <h3 class="mcard-name">自动攻击与走位</h3>
+  <p class="mcard-en">Auto-Fire &amp; Movement-Only Focus</p>
+  <p class="mcard-problem">去掉瞄准和连按的负担，玩家只需要管走位和构筑三选一。</p>
+</a><a class="mcard ln-L0" href="combo-decay-meter/" data-layer="L0" data-search="连击衰减与评分 combo decay &amp; style rank meter 打击感 l0 核心动词与手感 按下按键后的几百毫秒里发生了什么？ 连击分数会随时间往下掉，重复同一招加分很少，玩家得不停换招、保持进攻。 character-action arcade rhythm roguelike">
+  <div class="mcard-top"><span class="chip chip--plain">打击感</span></div>
+  <h3 class="mcard-name">连击衰减与评分</h3>
+  <p class="mcard-en">Combo Decay &amp; Style Rank Meter</p>
+  <p class="mcard-problem">连击分数会随时间往下掉，重复同一招加分很少，玩家得不停换招、保持进攻。</p>
+</a></div>
+  </section><section class="wrap layer-section ln-L1" id="L1" data-layer-section="L1">
+    <header class="layer-head">
+      <span class="layer-badge ln-L1">L1</span>
+      <div class="layer-title"><h2 class="title1">技能原子与微循环</h2><p class="layer-en">Skill atoms &amp; micro-loops</p></div>
+      <p class="layer-desc">玩家在 3 到 30 秒里反复做的那件事是什么？<span>架势、续航、部位破坏、回合拆分。这一层决定单场战斗的节奏与张力。</span></p>
+    </header>
+    <div class="card-grid"><a class="mcard ln-L1" href="posture-gauge/" data-layer="L1" data-search="架势条与处决 posture / stagger break dual-track health 战斗循环 l1 技能原子与微循环 玩家在 3 到 30 秒里反复做的那件事是什么？ 持续压制会累积敌人的架势，打满就能处决，不用把高血量的 boss 一点点磨死。 action souls-like jrpg fighting">
+  <div class="mcard-top"><span class="chip chip--plain">战斗循环</span></div>
+  <h3 class="mcard-name">架势条与处决</h3>
+  <p class="mcard-en">Posture / Stagger Break Dual-Track Health</p>
+  <p class="mcard-problem">持续压制会累积敌人的架势，打满就能处决，不用把高血量的 Boss 一点点磨死。</p>
+</a><a class="mcard ln-L1" href="push-forward-sustain/" data-layer="L1" data-search="处决回血 push-forward combat sustain (glory kill loop) 战斗循环 l1 技能原子与微循环 玩家在 3 到 30 秒里反复做的那件事是什么？ 残血时回血要靠近敌人处决，越缺血越得往前冲，躲起来回不了血。 fps action roguelike">
+  <div class="mcard-top"><span class="chip chip--plain">战斗循环</span></div>
+  <h3 class="mcard-name">处决回血</h3>
+  <p class="mcard-en">Push-Forward Combat Sustain (Glory Kill Loop)</p>
+  <p class="mcard-problem">残血时回血要靠近敌人处决，越缺血越得往前冲，躲起来回不了血。</p>
+</a><a class="mcard ln-L1" href="rally-regain/" data-layer="L1" data-search="受击后反击回血 rally / regain counter-attack window 战斗循环 l1 技能原子与微循环 玩家在 3 到 30 秒里反复做的那件事是什么？ 让玩家挨打后不急着后退喝药，而是马上反击，把刚掉的血抢回来。 souls-like action fighting">
+  <div class="mcard-top"><span class="chip chip--plain">战斗循环</span></div>
+  <h3 class="mcard-name">受击后反击回血</h3>
+  <p class="mcard-en">Rally / Regain Counter-Attack Window</p>
+  <p class="mcard-problem">让玩家挨打后不急着后退喝药，而是马上反击，把刚掉的血抢回来。</p>
+</a><a class="mcard ln-L1" href="passive-regen/" data-layer="L1" data-search="脱战自动回血 passive out-of-combat regeneration 战斗循环 l1 技能原子与微循环 玩家在 3 到 30 秒里反复做的那件事是什么？ 一段时间没受伤就自动回血，不用满地图找血包，每场战斗都能以满状态开始。 shooter open-world moba mmo">
+  <div class="mcard-top"><span class="chip chip--plain">战斗循环</span></div>
+  <h3 class="mcard-name">脱战自动回血</h3>
+  <p class="mcard-en">Passive Out-of-Combat Regeneration</p>
+  <p class="mcard-problem">一段时间没受伤就自动回血，不用满地图找血包，每场战斗都能以满状态开始。</p>
+</a><a class="mcard ln-L1" href="chemistry-state-engine/" data-layer="L1" data-search="元素与材质反应 systemic chemistry &amp; material state engine 系统交互 l1 技能原子与微循环 玩家在 3 到 30 秒里反复做的那件事是什么？ 材质和元素之间按统一的规则互相反应，解法由玩家组合出来，不是脚本写死的。 immersive-sim open-world sandbox roguelike">
+  <div class="mcard-top"><span class="chip chip--plain">系统交互</span></div>
+  <h3 class="mcard-name">元素与材质反应</h3>
+  <p class="mcard-en">Systemic Chemistry &amp; Material State Engine</p>
+  <p class="mcard-problem">材质和元素之间按统一的规则互相反应，解法由玩家组合出来，不是脚本写死的。</p>
+</a><a class="mcard ln-L1" href="part-break-stagger/" data-layer="L1" data-search="部位破坏 targeted part-break &amp; functional crippling 系统交互 l1 技能原子与微循环 玩家在 3 到 30 秒里反复做的那件事是什么？ boss 的部位可以单独打坏，打坏以后它的招式会变弱，不再只是一根大血条。 monster-hunter action-rpg tactical mech">
+  <div class="mcard-top"><span class="chip chip--plain">系统交互</span></div>
+  <h3 class="mcard-name">部位破坏</h3>
+  <p class="mcard-en">Targeted Part-Break &amp; Functional Crippling</p>
+  <p class="mcard-problem">Boss 的部位可以单独打坏，打坏以后它的招式会变弱，不再只是一根大血条。</p>
+</a><a class="mcard ln-L1" href="elemental-gauge-reaction/" data-layer="L1" data-search="元素附着与反应 elemental gauge theory &amp; reaction triggers 系统交互 l1 技能原子与微循环 玩家在 3 到 30 秒里反复做的那件事是什么？ 先手给敌人挂元素，后手用另一种元素触发反应，队伍因此需要搭配。 action-rpg gacha-rpg strategy roguelike">
+  <div class="mcard-top"><span class="chip chip--plain">系统交互</span></div>
+  <h3 class="mcard-name">元素附着与反应</h3>
+  <p class="mcard-en">Elemental Gauge Theory &amp; Reaction Triggers</p>
+  <p class="mcard-problem">先手给敌人挂元素，后手用另一种元素触发反应，队伍因此需要搭配。</p>
+</a><a class="mcard ln-L1" href="anti-heal-attrition/" data-layer="L1" data-search="治疗衰减与禁疗 anti-heal / healing dampening pressure 战斗循环 l1 技能原子与微循环 玩家在 3 到 30 秒里反复做的那件事是什么？ 给治疗设上限或衰减，避免回血比伤害还快、谁都打不死谁。 moba hero-shooter arena-pvp mmo-pvp">
+  <div class="mcard-top"><span class="chip chip--plain">战斗循环</span></div>
+  <h3 class="mcard-name">治疗衰减与禁疗</h3>
+  <p class="mcard-en">Anti-Heal / Healing Dampening Pressure</p>
+  <p class="mcard-problem">给治疗设上限或衰减，避免回血比伤害还快、谁都打不死谁。</p>
+</a><a class="mcard ln-L1" href="turn-based-phase-split/" data-layer="L1" data-search="回合制与行动顺序 turn-based phase split &amp; initiative timeline 决策结构 l1 技能原子与微循环 玩家在 3 到 30 秒里反复做的那件事是什么？ 回合制下去掉了反应速度这个变量，玩家可以慢慢想。 tactics deckbuilder jrpg 4x-strategy">
+  <div class="mcard-top"><span class="chip chip--plain">决策结构</span></div>
+  <h3 class="mcard-name">回合制与行动顺序</h3>
+  <p class="mcard-en">Turn-Based Phase Split &amp; Initiative Timeline</p>
+  <p class="mcard-problem">回合制下去掉了反应速度这个变量，玩家可以慢慢想。</p>
+</a><a class="mcard ln-L1" href="rule-as-object-logic/" data-layer="L1" data-search="规则可改写 rules-as-objects meta-logic manipulation 决策结构 l1 技能原子与微循环 玩家在 3 到 30 秒里反复做的那件事是什么？ 规则本身是关卡里的方块，玩家推动方块就能改写规则。 puzzle experimental roguelike-puzzle">
+  <div class="mcard-top"><span class="chip chip--plain">决策结构</span></div>
+  <h3 class="mcard-name">规则可改写</h3>
+  <p class="mcard-en">Rules-as-Objects Meta-Logic Manipulation</p>
+  <p class="mcard-problem">规则本身是关卡里的方块，玩家推动方块就能改写规则。</p>
+</a><a class="mcard ln-L1" href="cognitive-rule-escalation/" data-layer="L1" data-search="规则逐日叠加 cognitive rule escalation &amp; bureaucratic tension 决策结构 l1 技能原子与微循环 玩家在 3 到 30 秒里反复做的那件事是什么？ 规则一天比一天多，时间又紧，查证件本身变成了游戏的压力来源。 simulation puzzle narrative time-management">
+  <div class="mcard-top"><span class="chip chip--plain">决策结构</span></div>
+  <h3 class="mcard-name">规则逐日叠加</h3>
+  <p class="mcard-en">Cognitive Rule Escalation &amp; Bureaucratic Tension</p>
+  <p class="mcard-problem">规则一天比一天多，时间又紧，查证件本身变成了游戏的压力来源。</p>
+</a></div>
+  </section><section class="wrap layer-section ln-L2" id="L2" data-layer-section="L2">
+    <header class="layer-head">
+      <span class="layer-badge ln-L2">L2</span>
+      <div class="layer-title"><h2 class="title1">资源与成长经济</h2><p class="layer-en">Resources &amp; progression</p></div>
+      <p class="layer-desc">什么东西在产生、沉淀、被消耗？<span>牌库循环、乘区、保底、回收槽。这一层决定玩家的投入如何积累，以及会不会失控。</span></p>
+    </header>
+    <div class="card-grid"><a class="mcard ln-L2" href="deckbuilding-cycle/" data-layer="L2" data-search="牌库构筑 deckbuilding &amp; thinning loop 构筑 l2 资源与成长经济 什么东西在产生、沉淀、被消耗？ 玩家改的是自己的牌库，删掉一张废牌有时比拿到强牌更有用。 roguelike-deckbuilder boardgame strategy">
+  <div class="mcard-top"><span class="chip chip--plain">构筑</span></div>
+  <h3 class="mcard-name">牌库构筑</h3>
+  <p class="mcard-en">Deckbuilding &amp; Thinning Loop</p>
+  <p class="mcard-problem">玩家改的是自己的牌库，删掉一张废牌有时比拿到强牌更有用。</p>
+</a><a class="mcard ln-L2" href="exponential-multiplier-scaling/" data-layer="L2" data-search="乘区叠乘 multiplicative scaling &amp; build synergy explosion 构筑 l2 资源与成长经济 什么东西在产生、沉淀、被消耗？ 把“+5 攻击力”这种线性成长，换成“加法 × 倍率 × 独立乘区 × 再次触发”的叠乘成长，后期能高出几个数量级。 roguelike arpg deckbuilder idle">
+  <div class="mcard-top"><span class="chip chip--plain">构筑</span></div>
+  <h3 class="mcard-name">乘区叠乘</h3>
+  <p class="mcard-en">Multiplicative Scaling &amp; Build Synergy Explosion</p>
+  <p class="mcard-problem">把“+5 攻击力”这种线性成长，换成“加法 × 倍率 × 独立乘区 × 再次触发”的叠乘成长，后期能高出几个数量级。</p>
+</a><a class="mcard ln-L2" href="socket-combinatorics/" data-layer="L2" data-search="技能组合 socketed skill-modifier combinatorics 构筑 l2 资源与成长经济 什么东西在产生、沉淀、被消耗？ 几个主动技能配上若干修饰项就能组合出大量技能，不用手写几百个换皮技能。 arpg roguelike sandbox">
+  <div class="mcard-top"><span class="chip chip--plain">构筑</span></div>
+  <h3 class="mcard-name">技能组合</h3>
+  <p class="mcard-en">Socketed Skill-Modifier Combinatorics</p>
+  <p class="mcard-problem">几个主动技能配上若干修饰项就能组合出大量技能，不用手写几百个换皮技能。</p>
+</a><a class="mcard ln-L2" href="elixir-positive-trade/" data-layer="L2" data-search="费用交换 real-time elixir tempo &amp; positive trade 即时经济 l2 资源与成长经济 什么东西在产生、沉淀、被消耗？ 把卡牌的法力值搬进实时对战：费用满了会溢出，用 3 费解掉 5 费就赚了差价，一局大约 3 分钟。 real-time-strategy card-battler moba">
+  <div class="mcard-top"><span class="chip chip--plain">即时经济</span></div>
+  <h3 class="mcard-name">费用交换</h3>
+  <p class="mcard-en">Real-Time Elixir Tempo &amp; Positive Trade</p>
+  <p class="mcard-problem">把卡牌的法力值搬进实时对战：费用满了会溢出，用 3 费解掉 5 费就赚了差价，一局大约 3 分钟。</p>
+</a><a class="mcard ln-L2" href="interest-compound-economy/" data-layer="L2" data-search="利息与连胜 interest compounding &amp; streak economy 局内经济 l2 资源与成长经济 什么东西在产生、沉淀、被消耗？ 存钱有利息，花钱能保血量，玩家每回合都要在两者之间选。 auto-battler strategy roguelike 4x">
+  <div class="mcard-top"><span class="chip chip--plain">局内经济</span></div>
+  <h3 class="mcard-name">利息与连胜</h3>
+  <p class="mcard-en">Interest Compounding &amp; Streak Economy</p>
+  <p class="mcard-problem">存钱有利息，花钱能保血量，玩家每回合都要在两者之间选。</p>
+</a><a class="mcard ln-L2" href="automation-belt-throughput/" data-layer="L2" data-search="传送带产能 logistics throughput &amp; backpressure automation 生产系统 l2 资源与成长经济 什么东西在产生、沉淀、被消耗？ 解决一个产能瓶颈，下游就会冒出下一个，玩家一直有东西可优化。 factory-builder simulation strategy">
+  <div class="mcard-top"><span class="chip chip--plain">生产系统</span></div>
+  <h3 class="mcard-name">传送带产能</h3>
+  <p class="mcard-en">Logistics Throughput &amp; Backpressure Automation</p>
+  <p class="mcard-problem">解决一个产能瓶颈，下游就会冒出下一个，玩家一直有东西可优化。</p>
+</a><a class="mcard ln-L2" href="hard-resource-sink/" data-layer="L2" data-search="资源回收 irreversible hard resource sink 经济平衡 l2 资源与成长经济 什么东西在产生、沉淀、被消耗？ 持续产出的游戏里货币会贬值，需要真正销毁资源的渠道来维持价格。 mmo extraction arpg live-ops">
+  <div class="mcard-top"><span class="chip chip--plain">经济平衡</span></div>
+  <h3 class="mcard-name">资源回收</h3>
+  <p class="mcard-en">Irreversible Hard Resource Sink</p>
+  <p class="mcard-problem">持续产出的游戏里货币会贬值，需要真正销毁资源的渠道来维持价格。</p>
+</a><a class="mcard ln-L2" href="durability-attrition/" data-layer="L2" data-search="装备耐久 equipment durability &amp; breakage cycling 经济平衡 l2 资源与成长经济 什么东西在产生、沉淀、被消耗？ 武器会坏，玩家得不断换武器，战利品一直有用。 survival open-world action-adventure tactical">
+  <div class="mcard-top"><span class="chip chip--plain">经济平衡</span></div>
+  <h3 class="mcard-name">装备耐久</h3>
+  <p class="mcard-en">Equipment Durability &amp; Breakage Cycling</p>
+  <p class="mcard-problem">武器会坏，玩家得不断换武器，战利品一直有用。</p>
+</a><a class="mcard ln-L2" href="deterministic-crafting-converter/" data-layer="L2" data-search="保底合成 deterministic crafting &amp; bad-luck converter 经济平衡 l2 资源与成长经济 什么东西在产生、沉淀、被消耗？ 重复的废掉落可以拆成材料，攒够就能直接合成想要的装备，给随机掉落兜底。 arpg survival card-game monster-hunter">
+  <div class="mcard-top"><span class="chip chip--plain">经济平衡</span></div>
+  <h3 class="mcard-name">保底合成</h3>
+  <p class="mcard-en">Deterministic Crafting &amp; Bad-Luck Converter</p>
+  <p class="mcard-problem">重复的废掉落可以拆成材料，攒够就能直接合成想要的装备，给随机掉落兜底。</p>
+</a><a class="mcard ln-L2" href="soft-pity-curve/" data-layer="L2" data-search="软保底 soft-pity &amp; hard-pity escalation curve 随机 l2 资源与成长经济 什么东西在产生、沉淀、被消耗？ 砍掉独立随机的长尾，避免有人几百抽都不出；中段开始加速，让人更早出货。 gacha-rpg live-ops arpg-loot">
+  <div class="mcard-top"><span class="chip chip--plain">随机</span></div>
+  <h3 class="mcard-name">软保底</h3>
+  <p class="mcard-en">Soft-Pity &amp; Hard-Pity Escalation Curve</p>
+  <p class="mcard-problem">砍掉独立随机的长尾，避免有人几百抽都不出；中段开始加速，让人更早出货。</p>
+</a><a class="mcard ln-L2" href="free-market-auction/" data-layer="L2" data-search="玩家交易行 global free-market auction house 经济平衡 l2 资源与成长经济 什么东西在产生、沉淀、被消耗？ 玩家之间可以自由挂单交易，挖矿、做装备、倒卖各成一职。 mmo arpg sandbox extraction">
+  <div class="mcard-top"><span class="chip chip--plain">经济平衡</span></div>
+  <h3 class="mcard-name">玩家交易行</h3>
+  <p class="mcard-en">Global Free-Market Auction House</p>
+  <p class="mcard-problem">玩家之间可以自由挂单交易，挖矿、做装备、倒卖各成一职。</p>
+</a></div>
+  </section><section class="wrap layer-section ln-L3" id="L3" data-layer-section="L3">
+    <header class="layer-head">
+      <span class="layer-badge ln-L3">L3</span>
+      <div class="layer-title"><h2 class="title1">信息与不确定性</h2><p class="layer-en">Information &amp; uncertainty</p></div>
+      <p class="layer-desc">玩家做决定时知道什么，不知道什么？<span>输入随机、输出随机、意图预告、伪随机分布。这一层决定输赢能否归因于玩家自己。</span></p>
+    </header>
+    <div class="card-grid"><a class="mcard ln-L3" href="input-rng-draw/" data-layer="L3" data-search="决策前随机 input randomness (pre-decision entropy) 随机 l3 信息与不确定性 玩家做决定时知道什么，不知道什么？ 随机发生在做决定之前（抽牌、生成地图），给玩家出新题，而不是拆玩家的计划。 deckbuilder roguelike tactics boardgame">
+  <div class="mcard-top"><span class="chip chip--plain">随机</span></div>
+  <h3 class="mcard-name">决策前随机</h3>
+  <p class="mcard-en">Input Randomness (Pre-Decision Entropy)</p>
+  <p class="mcard-problem">随机发生在做决定之前（抽牌、生成地图），给玩家出新题，而不是拆玩家的计划。</p>
+</a><a class="mcard ln-L3" href="output-rng-crit/" data-layer="L3" data-search="决策后随机 output randomness (post-decision roll) 随机 l3 信息与不确定性 玩家做决定时知道什么，不知道什么？ 随机发生在做决定之后（命中、暴击），同一套操作可能出不同的结果。 tactics rpg moba tabletop">
+  <div class="mcard-top"><span class="chip chip--plain">随机</span></div>
+  <h3 class="mcard-name">决策后随机</h3>
+  <p class="mcard-en">Output Randomness (Post-Decision Roll)</p>
+  <p class="mcard-problem">随机发生在做决定之后（命中、暴击），同一套操作可能出不同的结果。</p>
+</a><a class="mcard ln-L3" href="visible-enemy-intent/" data-layer="L3" data-search="敌人意图公开 visible enemy intent telegraphing 信息透明 l3 信息与不确定性 玩家做决定时知道什么，不知道什么？ 敌人下一回合要做什么、打多少伤害都提前公开，玩家可以算。 deckbuilder tactics turn-based-rpg">
+  <div class="mcard-top"><span class="chip chip--plain">信息透明</span></div>
+  <h3 class="mcard-name">敌人意图公开</h3>
+  <p class="mcard-en">Visible Enemy Intent Telegraphing</p>
+  <p class="mcard-problem">敌人下一回合要做什么、打多少伤害都提前公开，玩家可以算。</p>
+</a><a class="mcard ln-L3" href="deterministic-preview/" data-layer="L3" data-search="结果预览 deterministic outcome preview 信息透明 l3 信息与不确定性 玩家做决定时知道什么，不知道什么？ 按确认之前就把结果画出来，包括连锁和误伤，玩家不用猜规则。 tactics puzzle strategy">
+  <div class="mcard-top"><span class="chip chip--plain">信息透明</span></div>
+  <h3 class="mcard-name">结果预览</h3>
+  <p class="mcard-en">Deterministic Outcome Preview</p>
+  <p class="mcard-problem">按确认之前就把结果画出来，包括连锁和误伤，玩家不用猜规则。</p>
+</a><a class="mcard ln-L3" href="pseudo-random-prd/" data-layer="L3" data-search="伪随机分布 pseudo-random distribution (prd) 随机 l3 信息与不确定性 玩家做决定时知道什么，不知道什么？ 触发过的概率会重置，一直没触发则更容易触发，减少连续暴击或连续不出。 moba arpg strategy fighting">
+  <div class="mcard-top"><span class="chip chip--plain">随机</span></div>
+  <h3 class="mcard-name">伪随机分布</h3>
+  <p class="mcard-en">Pseudo-Random Distribution (PRD)</p>
+  <p class="mcard-problem">触发过的概率会重置，一直没触发则更容易触发，减少连续暴击或连续不出。</p>
+</a><a class="mcard ln-L3" href="fog-of-war-vision/" data-layer="L3" data-search="战争迷雾 fog of war &amp; vision control economy 信息 l3 信息与不确定性 玩家做决定时知道什么，不知道什么？ 看不见的地方需要花资源去侦察，信息本身成了可以争夺的东西。 rts moba 4x stealth extraction">
+  <div class="mcard-top"><span class="chip chip--plain">信息</span></div>
+  <h3 class="mcard-name">战争迷雾</h3>
+  <p class="mcard-en">Fog of War &amp; Vision Control Economy</p>
+  <p class="mcard-problem">看不见的地方需要花资源去侦察，信息本身成了可以争夺的东西。</p>
+</a><a class="mcard ln-L3" href="loot-tier-gacha/" data-layer="L3" data-search="掉落分级 tiered loot table &amp; variable-ratio reward 随机 l3 信息与不确定性 玩家做决定时知道什么，不知道什么？ 掉落按稀有度分级、各有一定概率，玩家为了稀有掉落反复去刷。 arpg looter-shooter mmo gacha">
+  <div class="mcard-top"><span class="chip chip--plain">随机</span></div>
+  <h3 class="mcard-name">掉落分级</h3>
+  <p class="mcard-en">Tiered Loot Table &amp; Variable-Ratio Reward</p>
+  <p class="mcard-problem">掉落按稀有度分级、各有一定概率，玩家为了稀有掉落反复去刷。</p>
+</a><a class="mcard ln-L3" href="shared-pool-draft/" data-layer="L3" data-search="共享卡池 shared-pool drafting &amp; self-balancing meta 博弈 l3 信息与不确定性 玩家做决定时知道什么，不知道什么？ 所有玩家从同一个卡池里抽卡，抢同一个套路的人越多，每个人抽到的概率越低。 auto-battler draft-card boardgame">
+  <div class="mcard-top"><span class="chip chip--plain">博弈</span></div>
+  <h3 class="mcard-name">共享卡池</h3>
+  <p class="mcard-en">Shared-Pool Drafting &amp; Self-Balancing Meta</p>
+  <p class="mcard-problem">所有玩家从同一个卡池里抽卡，抢同一个套路的人越多，每个人抽到的概率越低。</p>
+</a><a class="mcard ln-L3" href="stress-affliction-spiral/" data-layer="L3" data-search="压力与崩溃 sanity / stress &amp; affliction spiral 随机 l3 信息与不确定性 玩家做决定时知道什么，不知道什么？ 角色除了血量还有一条压力值，压力满了会出问题，恐惧也会成为战术的一部分。 dark-rpg horror survival roguelike">
+  <div class="mcard-top"><span class="chip chip--plain">随机</span></div>
+  <h3 class="mcard-name">压力与崩溃</h3>
+  <p class="mcard-en">Sanity / Stress &amp; Affliction Spiral</p>
+  <p class="mcard-problem">角色除了血量还有一条压力值，压力满了会出问题，恐惧也会成为战术的一部分。</p>
+</a><a class="mcard ln-L3" href="knowledge-gate-metroidbrainia/" data-layer="L3" data-search="知识门控 knowledge-gated progression (metroidbrainia) 信息 l3 信息与不确定性 玩家做决定时知道什么，不知道什么？ 没有数值升级，一开始就有通关所需的全部能力，挡住玩家的只是自己还没想通。 mystery puzzle-adventure time-loop metroidbrainia">
+  <div class="mcard-top"><span class="chip chip--plain">信息</span></div>
+  <h3 class="mcard-name">知识门控</h3>
+  <p class="mcard-en">Knowledge-Gated Progression (Metroidbrainia)</p>
+  <p class="mcard-problem">没有数值升级，一开始就有通关所需的全部能力，挡住玩家的只是自己还没想通。</p>
+</a><a class="mcard ln-L3" href="asymmetric-social-deduction/" data-layer="L3" data-search="隐藏身份推理 asymmetric hidden-role social deduction 信息 l3 信息与不确定性 玩家做决定时知道什么，不知道什么？ 少数人知道身份，多数人靠观察、对质和投票来找出他们。 social-deduction party asymmetric-pvp">
+  <div class="mcard-top"><span class="chip chip--plain">信息</span></div>
+  <h3 class="mcard-name">隐藏身份推理</h3>
+  <p class="mcard-en">Asymmetric Hidden-Role Social Deduction</p>
+  <p class="mcard-problem">少数人知道身份，多数人靠观察、对质和投票来找出他们。</p>
+</a></div>
+  </section><section class="wrap layer-section ln-L4" id="L4" data-layer-section="L4">
+    <header class="layer-head">
+      <span class="layer-badge ln-L4">L4</span>
+      <div class="layer-title"><h2 class="title1">空间与节奏</h2><p class="layer-en">Space &amp; pacing</p></div>
+      <p class="layer-desc">玩家往哪里走，什么时候紧、什么时候松？<span>能力门控、缩圈、检查点、AI 导演。这一层决定一次游玩的起伏。</span></p>
+    </header>
+    <div class="card-grid"><a class="mcard ln-L4" href="ability-gate-metroidvania/" data-layer="L4" data-search="能力门控与捷径 ability-gated metroidvania topology 关卡结构 l4 空间与节奏 玩家往哪里走，什么时候紧、什么时候松？ 新能力同时是钥匙：先让玩家看见去不了的地方，拿到能力后再回来。 metroidvania action-adventure souls-like">
+  <div class="mcard-top"><span class="chip chip--plain">关卡结构</span></div>
+  <h3 class="mcard-name">能力门控与捷径</h3>
+  <p class="mcard-en">Ability-Gated Metroidvania Topology</p>
+  <p class="mcard-problem">新能力同时是钥匙：先让玩家看见去不了的地方，拿到能力后再回来。</p>
+</a><a class="mcard ln-L4" href="kishotenketsu-level-arc/" data-layer="L4" data-search="起承转合的关卡节奏 kishōtenketsu 4-beat level grammar 教学与节奏 l4 空间与节奏 玩家往哪里走，什么时候紧、什么时候松？ 不弹文字教程，在几分钟的一关里按“安全引入、组合、反转、收尾”的顺序教会玩家。 platformer puzzle action-adventure">
+  <div class="mcard-top"><span class="chip chip--plain">教学与节奏</span></div>
+  <h3 class="mcard-name">起承转合的关卡节奏</h3>
+  <p class="mcard-en">Kishōtenketsu 4-Beat Level Grammar</p>
+  <p class="mcard-problem">不弹文字教程，在几分钟的一关里按“安全引入、组合、反转、收尾”的顺序教会玩家。</p>
+</a><a class="mcard ln-L4" href="shrinking-zone/" data-layer="L4" data-search="缩圈 shrinking safe-zone spatial convergence 节奏控制 l4 空间与节奏 玩家往哪里走，什么时候紧、什么时候松？ 可活动范围不断缩小，分散的玩家被逼到一起，对局一定会打起来。 battle-royale extraction arena-pvp">
+  <div class="mcard-top"><span class="chip chip--plain">节奏控制</span></div>
+  <h3 class="mcard-name">缩圈</h3>
+  <p class="mcard-en">Shrinking Safe-Zone Spatial Convergence</p>
+  <p class="mcard-problem">可活动范围不断缩小，分散的玩家被逼到一起，对局一定会打起来。</p>
+</a><a class="mcard ln-L4" href="oxygen-depth-tether/" data-layer="L4" data-search="氧气与深度 oxygen / fuel depth tether tension 节奏控制 l4 空间与节奏 玩家往哪里走，什么时候紧、什么时候松？ 用一个只减不增的计时器，把“再往深处探一点拿宝藏”和“马上回头保命”绑在一起。 survival exploration roguelike horror">
+  <div class="mcard-top"><span class="chip chip--plain">节奏控制</span></div>
+  <h3 class="mcard-name">氧气与深度</h3>
+  <p class="mcard-en">Oxygen / Fuel Depth Tether Tension</p>
+  <p class="mcard-problem">用一个只减不增的计时器，把“再往深处探一点拿宝藏”和“马上回头保命”绑在一起。</p>
+</a><a class="mcard ln-L4" href="attrition-checkpoint/" data-layer="L4" data-search="检查点与敌人复活 bonfire attrition &amp; world-reset tradeoff 节奏控制 l4 空间与节奏 玩家往哪里走，什么时候紧、什么时候松？ 在检查点休息会回满状态，但敌人也会全部复活，玩家要决定走多远再休息。 souls-like metroidvania dungeon-crawler">
+  <div class="mcard-top"><span class="chip chip--plain">节奏控制</span></div>
+  <h3 class="mcard-name">检查点与敌人复活</h3>
+  <p class="mcard-en">Bonfire Attrition &amp; World-Reset Tradeoff</p>
+  <p class="mcard-problem">在检查点休息会回满状态，但敌人也会全部复活，玩家要决定走多远再休息。</p>
+</a><a class="mcard ln-L4" href="ai-director-pacing/" data-layer="L4" data-search="节奏导演 ai director procedural tension-release pacing 节奏控制 l4 空间与节奏 玩家往哪里走，什么时候紧、什么时候松？ 系统根据玩家的状态调整刷怪和补给，交替安排紧张和喘息。 co-op-shooter horror survival roguelike">
+  <div class="mcard-top"><span class="chip chip--plain">节奏控制</span></div>
+  <h3 class="mcard-name">节奏导演</h3>
+  <p class="mcard-en">AI Director Procedural Tension-Release Pacing</p>
+  <p class="mcard-problem">系统根据玩家的状态调整刷怪和补给，交替安排紧张和喘息。</p>
+</a><a class="mcard ln-L4" href="sandbox-emergent-affordance/" data-layer="L4" data-search="沙盒物理 emergent sandbox affordance &amp; toybox 关卡结构 l4 空间与节奏 玩家往哪里走，什么时候紧、什么时候松？ 环境里的东西都遵循同一套物理规则，玩家可以自己拼出工具和玩法。 sandbox immersive-sim survival-craft">
+  <div class="mcard-top"><span class="chip chip--plain">关卡结构</span></div>
+  <h3 class="mcard-name">沙盒物理</h3>
+  <p class="mcard-en">Emergent Sandbox Affordance &amp; Toybox</p>
+  <p class="mcard-problem">环境里的东西都遵循同一套物理规则，玩家可以自己拼出工具和玩法。</p>
+</a><a class="mcard ln-L4" href="objective-zone-control/" data-layer="L4" data-search="据点争夺 objective zone control &amp; spatial focal points 多人目标 l4 空间与节奏 玩家往哪里走，什么时候紧、什么时候松？ 胜负看据点或推进目标，不看击杀数，队伍因此要围绕地点组织。 hero-shooter moba tactical-fps rts">
+  <div class="mcard-top"><span class="chip chip--plain">多人目标</span></div>
+  <h3 class="mcard-name">据点争夺</h3>
+  <p class="mcard-en">Objective Zone Control &amp; Spatial Focal Points</p>
+  <p class="mcard-problem">胜负看据点或推进目标，不看击杀数，队伍因此要围绕地点组织。</p>
+</a><a class="mcard ln-L4" href="corpse-run-tension/" data-layer="L4" data-search="死亡掉落与跑尸 corpse-run stakes &amp; double-or-nothing tension 死亡惩罚 l4 空间与节奏 玩家往哪里走，什么时候紧、什么时候松？ 死后掉落的东西留在原地，跑回去可以捡回，再死一次就没了。 souls-like metroidvania survival">
+  <div class="mcard-top"><span class="chip chip--plain">死亡惩罚</span></div>
+  <h3 class="mcard-name">死亡掉落与跑尸</h3>
+  <p class="mcard-en">Corpse-Run Stakes &amp; Double-or-Nothing Tension</p>
+  <p class="mcard-problem">死后掉落的东西留在原地，跑回去可以捡回，再死一次就没了。</p>
+</a><a class="mcard ln-L4" href="extraction-wipe/" data-layer="L4" data-search="搜打撤 extraction risk-curve &amp; full-loot wipe 死亡惩罚 l4 空间与节奏 玩家往哪里走，什么时候紧、什么时候松？ 带出去才算你的，死了就全没，所以每一秒搜刮都有代价；在同一张有其他玩家的地图上，背叛、停火和见好就收会自己冒出来。 extraction-shooter pvpve dungeon-extraction">
+  <div class="mcard-top"><span class="chip chip--plain">死亡惩罚</span></div>
+  <h3 class="mcard-name">搜打撤</h3>
+  <p class="mcard-en">Extraction Risk-Curve &amp; Full-Loot Wipe</p>
+  <p class="mcard-problem">带出去才算你的，死了就全没，所以每一秒搜刮都有代价；在同一张有其他玩家的地图上，背叛、停火和见好就收会自己冒出来。</p>
+</a></div>
+  </section><section class="wrap layer-section ln-L5" id="L5" data-layer-section="L5">
+    <header class="layer-head">
+      <span class="layer-badge ln-L5">L5</span>
+      <div class="layer-title"><h2 class="title1">长线、对抗与生态</h2><p class="layer-en">Meta, competition &amp; ecosystem</p></div>
+      <p class="layer-desc">一局结束之后，还剩下什么？<span>永久死亡、元成长、赛季重置、滚雪球与追赶。这一层决定一款游戏能活多久。</span></p>
+    </header>
+    <div class="card-grid"><a class="mcard ln-L5" href="permadeath-run/" data-layer="L5" data-search="永久死亡 permadeath single-run reset 单局结构 l5 长线、对抗与生态 一局结束之后，还剩下什么？ 死了就重开，这一局的一切都清零，所以单局里可以给很大胆的构筑。 roguelike action-roguelite deckbuilder">
+  <div class="mcard-top"><span class="chip chip--plain">单局结构</span></div>
+  <h3 class="mcard-name">永久死亡</h3>
+  <p class="mcard-en">Permadeath Single-Run Reset</p>
+  <p class="mcard-problem">死了就重开，这一局的一切都清零，所以单局里可以给很大胆的构筑。</p>
+</a><a class="mcard ln-L5" href="meta-progression-unlock/" data-layer="L5" data-search="局外成长 roguelite meta-progression &amp; narrative return 单局结构 l5 长线、对抗与生态 一局结束之后，还剩下什么？ 单局结束后带回局外资源，用来解锁新内容，输了也有进展。 roguelite survivors-like action live-ops">
+  <div class="mcard-top"><span class="chip chip--plain">单局结构</span></div>
+  <h3 class="mcard-name">局外成长</h3>
+  <p class="mcard-en">Roguelite Meta-Progression &amp; Narrative Return</p>
+  <p class="mcard-problem">单局结束后带回局外资源，用来解锁新内容，输了也有进展。</p>
+</a><a class="mcard ln-L5" href="meta-insurance-floor/" data-layer="L5" data-search="保险与保底装备 risk insurance &amp; bankruptcy floor 单局结构 l5 长线、对抗与生态 一局结束之后，还剩下什么？ 在高惩罚的全损游戏里留一层保底，既保住赌注的分量，也不至于让人一夜破产直接卸载。 extraction mmo-fullloot survival card-draft">
+  <div class="mcard-top"><span class="chip chip--plain">单局结构</span></div>
+  <h3 class="mcard-name">保险与保底装备</h3>
+  <p class="mcard-en">Risk Insurance &amp; Bankruptcy Floor</p>
+  <p class="mcard-problem">在高惩罚的全损游戏里留一层保底，既保住赌注的分量，也不至于让人一夜破产直接卸载。</p>
+</a><a class="mcard ln-L5" href="seasonal-ladder-reset/" data-layer="L5" data-search="赛季重置 seasonal ladder reset &amp; fresh economy cycle 单局结构 l5 长线、对抗与生态 一局结束之后，还剩下什么？ 每隔几个月开一个新赛季，进度和经济重新开始，新老玩家站上同一条起跑线。 arpg extraction survival competitive">
+  <div class="mcard-top"><span class="chip chip--plain">单局结构</span></div>
+  <h3 class="mcard-name">赛季重置</h3>
+  <p class="mcard-en">Seasonal Ladder Reset &amp; Fresh Economy Cycle</p>
+  <p class="mcard-problem">每隔几个月开一个新赛季，进度和经济重新开始，新老玩家站上同一条起跑线。</p>
+</a><a class="mcard ln-L5" href="pvp-zero-sum-duel/" data-layer="L5" data-search="对称竞技 zero-sum competitive duel &amp; rps yomi layers 对抗平衡 l5 长线、对抗与生态 一局结束之后，还剩下什么？ 用“攻击克投技、投技克防御、防御克攻击”的循环克制和读心博弈，让人类对手成为练不完的对手。 fighting rts moba tactical-fps card-duel">
+  <div class="mcard-top"><span class="chip chip--plain">对抗平衡</span></div>
+  <h3 class="mcard-name">对称竞技</h3>
+  <p class="mcard-en">Zero-Sum Competitive Duel &amp; RPS Yomi Layers</p>
+  <p class="mcard-problem">用“攻击克投技、投技克防御、防御克攻击”的循环克制和读心博弈，让人类对手成为练不完的对手。</p>
+</a><a class="mcard ln-L5" href="kill-snowball-bounty/" data-layer="L5" data-search="击杀滚雪球 kill-snowball &amp; tempo lead amplification 对抗平衡 l5 长线、对抗与生态 一局结束之后，还剩下什么？ 让前期打出的优势变成实打实的装备和等级领先，胜方滚起来，对局也因此能结束。 moba fps-economy battle-royale">
+  <div class="mcard-top"><span class="chip chip--plain">对抗平衡</span></div>
+  <h3 class="mcard-name">击杀滚雪球</h3>
+  <p class="mcard-en">Kill-Snowball &amp; Tempo Lead Amplification</p>
+  <p class="mcard-problem">让前期打出的优势变成实打实的装备和等级领先，胜方滚起来，对局也因此能结束。</p>
+</a><a class="mcard ln-L5" href="bounty-shutdown-sink/" data-layer="L5" data-search="终结悬赏 shutdown bounty &amp; risk-transfer valve 对抗平衡 l5 长线、对抗与生态 一局结束之后，还剩下什么？ 领跑者的装备照拿，但头上挂一笔赏金：劣势方只要协力击杀他一次，就能追回不少经济。 moba extraction battle-royale fps">
+  <div class="mcard-top"><span class="chip chip--plain">对抗平衡</span></div>
+  <h3 class="mcard-name">终结悬赏</h3>
+  <p class="mcard-en">Shutdown Bounty &amp; Risk-Transfer Valve</p>
+  <p class="mcard-problem">领跑者的装备照拿，但头上挂一笔赏金：劣势方只要协力击杀他一次，就能追回不少经济。</p>
+</a><a class="mcard ln-L5" href="rubber-banding-comeback/" data-layer="L5" data-search="追赶机制 negative-feedback rubber-banding comeback 对抗平衡 l5 长线、对抗与生态 一局结束之后，还剩下什么？ 落后的玩家获得一些帮助，大部分人在大部分时间里都还有机会赢。 party-racing auto-battler sports moba">
+  <div class="mcard-top"><span class="chip chip--plain">对抗平衡</span></div>
+  <h3 class="mcard-name">追赶机制</h3>
+  <p class="mcard-en">Negative-Feedback Rubber-Banding Comeback</p>
+  <p class="mcard-problem">落后的玩家获得一些帮助，大部分人在大部分时间里都还有机会赢。</p>
+</a><a class="mcard ln-L5" href="role-trinity-synergy/" data-layer="L5" data-search="职业分工 tank-dps-support role trinity 多人协作 l5 长线、对抗与生态 一局结束之后，还剩下什么？ 坦克、输出、治疗各缺一块，谁也替不了谁，组队因此有意义。 mmo-raid hero-shooter moba co-op-rpg">
+  <div class="mcard-top"><span class="chip chip--plain">多人协作</span></div>
+  <h3 class="mcard-name">职业分工</h3>
+  <p class="mcard-en">Tank-DPS-Support Role Trinity</p>
+  <p class="mcard-problem">坦克、输出、治疗各缺一块，谁也替不了谁，组队因此有意义。</p>
+</a><a class="mcard ln-L5" href="nemesis-procedural-rivalry/" data-layer="L5" data-search="宿敌系统 nemesis procedural rivalry &amp; memory graph 个人叙事 l5 长线、对抗与生态 一局结束之后，还剩下什么？ 打败过你的敌人会被记住，他可能升职、变强，下次再回来找你。 open-world action roguelike strategy">
+  <div class="mcard-top"><span class="chip chip--plain">个人叙事</span></div>
+  <h3 class="mcard-name">宿敌系统</h3>
+  <p class="mcard-en">Nemesis Procedural Rivalry &amp; Memory Graph</p>
+  <p class="mcard-problem">打败过你的敌人会被记住，他可能升职、变强，下次再回来找你。</p>
+</a></div>
+  </section>
+  <p class="wrap empty" id="empty" hidden>没有匹配的机制。换个说法试试，或者到 <a href="../method/#contribute">方法页</a> 告诉我们缺了什么。</p></main>
+<footer class="footer">
+  <div class="wrap footer-grid">
+    <div class="footer-intro"><p class="footer-brand"><svg class="brand-mark" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><circle class="bm-0" cx="12.00" cy="4.00" r="3.1"/><circle class="bm-1" cx="18.93" cy="8.00" r="3.1"/><circle class="bm-2" cx="18.93" cy="16.00" r="3.1"/><circle class="bm-3" cx="12.00" cy="20.00" r="3.1"/><circle class="bm-4" cx="5.07" cy="16.00" r="3.1"/><circle class="bm-5" cx="5.07" cy="8.00" r="3.1"/></svg><span>LUDOS</span></p><p>游戏玩法知识库。内容目前是 AI 起草的初稿，还没有经过人工评审。每一条陈述都标着它可不可信。</p></div>
+    <nav class="footer-col" aria-label="浏览"><p class="footer-h">浏览</p><a href="../lexicon/">词库</a><a href="../graph/">星图</a><a href="../timeline/">时间线</a></nav>
+    <nav class="footer-col" aria-label="动手"><p class="footer-h">动手</p><a href="../reactor/">组合反应堆</a><a href="../labs/uncertainty/">不确定性实验室</a><a href="../labs/timing/">帧律沙盒</a></nav>
+    <nav class="footer-col" aria-label="依据"><p class="footer-h">依据</p><a href="../resources/">资料库</a><a href="../method/">方法与可信度</a><a href="../api/">JSON 接口</a><a href="../llms.txt">llms.txt</a></nav>
+  </div>
+  <div class="wrap footer-colophon"><p>静态生成。没有追踪脚本，没有 Cookie，不加载外部字体。词条页里的演讲视频，点了播放才从 YouTube 加载。64 个机制，构建于 2026年12月14日。</p><p>六层结构和冲突规则是本站自己的编辑框架，不是业界标准。</p></div>
+</footer>
+<script type="module" src="../assets/app.js"></script>
+
+</body>
+</html>

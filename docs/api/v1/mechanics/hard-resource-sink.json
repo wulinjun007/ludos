@@ -1,0 +1,108 @@
+{
+ "id": "hard-resource-sink",
+ "name": "资源回收",
+ "enName": "Irreversible Hard Resource Sink",
+ "layer": "L2",
+ "category": "经济平衡",
+ "mda": [
+  "Challenge",
+  "Submission"
+ ],
+ "genreDNA": [
+  "MMO",
+  "Extraction",
+  "ARPG",
+  "Live-Ops"
+ ],
+ "problemSolved": "持续产出的游戏里货币会贬值，需要真正销毁资源的渠道来维持价格。",
+ "formalSpec": {
+  "verb": "PERMANENT_DESTROY(item | currency) -> STATUS_OR_CHANCE_CONVERT",
+  "inputSignal": "通过装备击毁全爆(EVE)、洗词条高额销毁(PoE 通货直接消耗)、交易行税率、耐久报废或声望捐献将存量永久移出经济体。",
+  "stateTransition": "SurplusSupply -> HardSinkBurn -> ScarcityRestored -> ProductionRemainsValuable",
+  "resourceFlow": "Machinations: Mandatory Drain(t) >= Source(t) * EquilibriumFactor"
+ },
+ "parameters": [
+  {
+   "key": "sinkToFaucetRatio",
+   "label": "目标回收/产出比",
+   "range": {
+    "text": "0.88 – 1.02 (成熟服)",
+    "status": "pending"
+   },
+   "reference": {
+    "text": "EVE Online Monthly Economic Report 公开监控 ISK 产出/回收比",
+    "status": "pending",
+    "correction": ""
+   }
+  },
+  {
+   "key": "taxRate",
+   "label": "交易行系统税",
+   "range": {
+    "text": "5% – 15%",
+    "status": "pending"
+   },
+   "reference": {
+    "text": "WoW / Albion 拍卖行手续费是基础静态稳压阀",
+    "status": "pending",
+    "correction": ""
+   }
+  }
+ ],
+ "synergies": [
+  "free-market-auction",
+  "extraction-wipe",
+  "durability-attrition",
+  "socket-combinatorics"
+ ],
+ "conflicts": [],
+ "degenerateTrap": "若回收槽全是“强迫交修理费”这类纯负面税，玩家只会感到恶心；而纯外观槽又吸不动工作室印钞量。",
+ "counterPatch": "让回收本身也有吸引力，例如 PoE 的混沌石既是货币又是洗装备的材料，或者靠全掉落 PvP 自然消耗装备。",
+ "killCriteria": "运行 90 天后，基础资源相对核心锚定物的汇率通胀波动控制在 ±25% 以内。",
+ "lineage": [
+  {
+   "year": {
+    "value": 2003,
+    "status": "pending"
+   },
+   "game": "EVE Online",
+   "mutation": {
+    "text": "飞船击毁永久爆毁 + 聘请现实经济学博士发布月度经济报告(MER)",
+    "status": "pending"
+   }
+  },
+  {
+   "year": {
+    "value": 2013,
+    "status": "pending"
+   },
+   "game": "Path of Exile",
+   "mutation": {
+    "text": "取消金币，一切货币本身即洗装备硬耗材，彻底根治通货膨胀",
+    "status": "pending"
+   }
+  }
+ ],
+ "primarySources": [
+  "CCP Games《EVE Online Monthly Economic Report (MER)》Primary Macro-Economy Telemetry",
+  "GDC 2012 Dr. Eyjólfur Guðmundsson《Economics of Virtual Worlds》"
+ ],
+ "review": "ai-draft",
+ "layerName": "资源与成长经济",
+ "sources": [
+  {
+   "text": "CCP Games《EVE Online Monthly Economic Report (MER)》Primary Macro-Economy Telemetry",
+   "status": "pending",
+   "correction": "",
+   "evidence": ""
+  },
+  {
+   "text": "GDC 2012 Dr. Eyjólfur Guðmundsson《Economics of Virtual Worlds》",
+   "status": "pending",
+   "correction": "",
+   "evidence": ""
+  }
+ ],
+ "codeStub": "export function economyInflationIndex(faucetPerDay: number, sinkPerDay: number): number {\n  return (faucetPerDay - sinkPerDay) / Math.max(1, faucetPerDay); // Healthy range: [-0.05, +0.10]\n}",
+ "markdown": "mechanics/hard-resource-sink.md"
+}
