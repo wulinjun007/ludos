@@ -147,7 +147,7 @@ export function labsPage() {
     </a>
     <a class="lab-card" href="timing/">
       <p class="eyebrow">实验室 02</p>
-      <h2 class="title1">帧律沙盒</h2>
+      <h2 class="title1">时机沙盒</h2>
       <p>亲手弹一次，再让模型算：判定窗开到几帧，普通人才能稳定接住；输入缓冲又值多少。</p>
       ${timingPreview()}
       <span class="link-arrow">进入 ${icon("arrow")}</span>
@@ -198,7 +198,7 @@ export function labTimingPage() {
   const body = html`
   <section class="page-head"><div class="wrap">
     <p class="crumbs"><a href="../">实验室</a><span aria-hidden="true">/</span>02</p>
-    <h1 class="display2">帧律沙盒</h1>
+    <h1 class="display2">时机沙盒</h1>
     <p class="lead">上面是给你亲手试的，下面是模型算的。把两边对着看，就知道判定窗口和输入缓冲各自在解决什么问题。</p>
   </div></section>
   <div class="wrap lab">
@@ -234,7 +234,7 @@ export function labTimingPage() {
   <div class="wrap narrow"><p class="footnote">偏差和标准差是可调的模型假设，不是对你的测量。沙盒记录的才是你自己的误差。</p></div>`;
   return page({
     depth: 2,
-    title: "帧律沙盒",
+    title: "时机沙盒",
     description: "亲手测试判定窗口，并用反应时间模型计算不同窗口大小的命中率。",
     active: "labs",
     body,

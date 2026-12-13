@@ -24,7 +24,7 @@ node scripts/serve.mjs  # 打开 http://127.0.0.1:4317/
 ## 构建与测试
 
 ```sh
-node build.mjs      # 76 个页面 + 143 个文件，约 0.2 秒
+node build.mjs      # 76 个页面 + 145 个文件，约 0.2 秒
 node --test         # 27 项测试
 ```
 

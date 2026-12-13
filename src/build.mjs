@@ -13,6 +13,8 @@ import { resourcesPage, methodPage, apiPage, notFoundPage } from "./pages/info.m
 
 const lib = dirname(fileURLToPath(import.meta.url));
 export const ROOT = join(lib, "..");
+/** Where the site is published. Used only for sitemap.xml and robots.txt. */
+const SITE_ORIGIN = "https://wulinjun007.github.io/ludos";
 const read = (rel) => readFileSync(join(ROOT, rel), "utf8");
 /** Optional input file: missing means "nothing verified yet". */
 const readOptional = (rel) => { try { return readFileSync(join(ROOT, rel), "utf8"); } catch { return ""; } };
@@ -44,6 +46,16 @@ export function buildAll() {
   add("method/index.html", methodPage());
   add("api/index.html", apiPage());
   add("404.html", notFoundPage());
+
+  // Sitemap and robots: only real pages, addressed the way a visitor reaches them.
+  const toPath = (url) => url.replace(/index\.html$/, "");
+  const sitemap = [
+    '<?xml version="1.0" encoding="UTF-8"?>',
+    '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
+    ...pages.filter((p) => p.url !== "404.html").map((p) => `  <url><loc>${SITE_ORIGIN}/${toPath(p.url)}</loc></url>`),
+    "</urlset>",
+    ""
+  ].join("\n");
 
   const rows = verification.rows ?? {};
   const withStatus = (m) => ({ ...m, __verification: { rows } });
@@ -113,6 +125,8 @@ export function buildAll() {
     { url: "api/v1/mechanic.schema.json", content: read("schema/mechanic.schema.json") },
     { url: "llms.txt", content: llmsTxt(list) },
     { url: ".nojekyll", content: "" },
+    { url: "sitemap.xml", content: sitemap },
+    { url: "robots.txt", content: `User-agent: *\nAllow: /\n\nSitemap: ${SITE_ORIGIN}/sitemap.xml\n` },
     { url: "assets/site.css", content: read("src/static/site.css").replace("/*TOKENS*/", tokensCss()) },
     { url: "assets/models.js", content: read("src/lib/models.mjs") },
     { url: "assets/rules.js", content: read("src/lib/rules.mjs") },
@@ -145,14 +159,15 @@ function llmsTxt(list) {
     "> 64 个核心玩法机制的结构化描述。全部内容为 AI 起草，未经人工评审；每条出处和数值都带核验状态。status 不是 confirmed 的内容不要当作事实。",
     "",
     "## 使用约定",
-    "- 先读 /api/v1/mechanics.json 拿到编号列表，再按编号取单个条目。",
+    "- 下面的路径都相对于本文件所在的目录。",
+    "- 先读 api/v1/mechanics.json 拿到编号列表，再按编号取单个条目。",
     "- 单个条目的 JSON 里，每个字段带 status：confirmed / corrected / not-found / unverifiable / pending。",
     "- 引用时带上编号和状态，例如 parry-deflection（未核验）。",
     "",
     "## 可选页面",
     `- [词库](lexicon/)`,
     `- [组合反应堆](reactor/) 与 [规则 JSON](api/v1/rules.json)`,
-    `- [不确定性实验室](labs/uncertainty/)、[帧律沙盒](labs/timing/)`,
+    `- [不确定性实验室](labs/uncertainty/)、[时机沙盒](labs/timing/)`,
     `- [资料库](resources/)（链接均经访问确认）`,
     `- [方法与可信度](method/)`,
     `- [数据状态 JSON](api/v1/status.json)`,

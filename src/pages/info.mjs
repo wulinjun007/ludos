@@ -98,7 +98,7 @@ export function methodPage() {
     <section id="labs" class="m-sec"><h2 class="title1">实验室里的数字</h2>
       <p>实验室没有引用任何一款游戏的真实数值。它做的是：给定一个规则，这种规则在统计上意味着什么。同一个模型在构建站点时和在你的浏览器里用的是同一份代码，首页上的预览也是这么算出来的。</p>
       <p><a class="link-arrow" href="../labs/uncertainty/">不确定性实验室 ${icon("arrow")}</a></p>
-      <p><a class="link-arrow" href="../labs/timing/">帧律沙盒 ${icon("arrow")}</a></p>
+      <p><a class="link-arrow" href="../labs/timing/">时机沙盒 ${icon("arrow")}</a></p>
     </section>
 
     <section id="lenses" class="m-sec"><h2 class="title1">用来检查这个站的 ${mentalModels.length} 个视角</h2>
