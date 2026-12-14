@@ -1,0 +1,7712 @@
+{
+ "kind": "inferred-mechanic-attributions",
+ "review": "ai-draft",
+ "source": {
+  "charts": {
+   "topSellers": "https://store.steampowered.com/charts/topselling",
+   "mostPlayed": "https://store.steampowered.com/charts/mostplayed"
+  },
+  "capturedAt": "2026-12-14T18:56:02.655Z",
+  "note": "Steam 的公开榜单，抓取当天的一次快照。畅销榜按销量，畅玩榜按当前在线人数；两张表各取前 100，合并后按游戏去重。"
+ },
+ "note": "每个游戏的机制是按 Steam 公开的类型标签和商店简介推断的，basis 字段写明依据；strength 取 sourced（按公开资料补充，带 source）/ strong / mid / weak。没有逐款试玩确认，也没有经过人工评审。",
+ "games": [
+  {
+   "appId": 2694490,
+   "name": "Path of Exile 2",
+   "nameZh": "",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/2694490/",
+   "topSellers": {
+    "rank": 1,
+    "change": "Free To Play",
+    "lastWeek": 81
+   },
+   "mostPlayed": {
+    "rank": 3,
+    "playingNow": 576107,
+    "peakToday": 682105
+   },
+   "genres": [
+    "动作",
+    "冒险",
+    "大型多人在线",
+    "角色扮演",
+    "免费开玩"
+   ],
+   "uses": [
+    {
+     "id": "socket-combinatorics",
+     "strength": "sourced",
+     "basis": [
+      "资料补充：技能来自宝石，辅助宝石插在技能上改变它的效果"
+     ],
+     "source": {
+      "label": "Path of Exile 2 Wiki · Gem",
+      "url": "https://www.poe2wiki.net/wiki/Support_gem",
+      "quote": "Gems are a type of item that either grants a skill (skill gem) or modifies a skill (support gem) when placed into a gem socket."
+     }
+    },
+    {
+     "id": "loot-tier-gacha",
+     "strength": "strong",
+     "basis": [
+      "标签「Loot」",
+      "标签「Hack and Slash」"
+     ]
+    },
+    {
+     "id": "parry-deflection",
+     "strength": "mid",
+     "basis": [
+      "标签「Souls-like」"
+     ]
+    },
+    {
+     "id": "iframes-dodge-roll",
+     "strength": "mid",
+     "basis": [
+      "标签「Souls-like」"
+     ]
+    },
+    {
+     "id": "commitment-animation",
+     "strength": "mid",
+     "basis": [
+      "标签「Souls-like」"
+     ]
+    },
+    {
+     "id": "telegraphed-windup",
+     "strength": "mid",
+     "basis": [
+      "标签「Souls-like」"
+     ]
+    },
+    {
+     "id": "stamina-commitment",
+     "strength": "mid",
+     "basis": [
+      "标签「Souls-like」"
+     ]
+    },
+    {
+     "id": "attrition-checkpoint",
+     "strength": "mid",
+     "basis": [
+      "标签「Souls-like」"
+     ]
+    },
+    {
+     "id": "corpse-run-tension",
+     "strength": "mid",
+     "basis": [
+      "标签「Souls-like」"
+     ]
+    },
+    {
+     "id": "posture-gauge",
+     "strength": "weak",
+     "basis": [
+      "标签「Souls-like」"
+     ]
+    },
+    {
+     "id": "hard-resource-sink",
+     "strength": "weak",
+     "basis": [
+      "标签「MMORPG」"
+     ]
+    },
+    {
+     "id": "free-market-auction",
+     "strength": "weak",
+     "basis": [
+      "标签「MMORPG」"
+     ]
+    },
+    {
+     "id": "output-rng-crit",
+     "strength": "weak",
+     "basis": [
+      "标签「RPG」"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 730,
+   "name": "Counter-Strike 2",
+   "nameZh": "",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/730/",
+   "topSellers": {
+    "rank": 3,
+    "change": "Free To Play",
+    "lastWeek": 3
+   },
+   "mostPlayed": {
+    "rank": 1,
+    "playingNow": 1055724,
+    "peakToday": 1166082
+   },
+   "genres": [
+    "动作",
+    "免费开玩"
+   ],
+   "uses": [
+    {
+     "id": "hard-resource-sink",
+     "strength": "sourced",
+     "basis": [
+      "资料补充：钱只在买装备或受罚时花掉，买来的装备随回合清空"
+     ],
+     "source": {
+      "label": "Counter-Strike Wiki · Money",
+      "url": "https://counterstrike.fandom.com/wiki/Money",
+      "quote": "The amount of money the player owns is retained between rounds, and is only lost when the player buys equipment or incurs a penalty"
+     }
+    },
+    {
+     "id": "rubber-banding-comeback",
+     "strength": "sourced",
+     "basis": [
+      "资料补充：连败补偿金，输的回合越多，下一回合拿到的钱越多"
+     ],
+     "source": {
+      "label": "Counter-Strike Wiki · Money",
+      "url": "https://counterstrike.fandom.com/wiki/Money",
+      "quote": "Round loss bonuses are based on the count of a team's round losses."
+     }
+    },
+    {
+     "id": "pvp-zero-sum-duel",
+     "strength": "mid",
+     "basis": [
+      "标签「Competitive」",
+      "简介或类型里的“竞技”：…，Counter-Strike 提供了精湛绝伦的竞技体验。而如今，CS 传奇的下一章即将揭开序幕，那…"
+     ]
+    },
+    {
+     "id": "objective-zone-control",
+     "strength": "weak",
+     "basis": [
+      "标签「PvP」"
+     ]
+    },
+    {
+     "id": "seasonal-ladder-reset",
+     "strength": "weak",
+     "basis": [
+      "标签「Competitive」"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 230410,
+   "name": "Warframe",
+   "nameZh": "Warframe 星际战甲",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/230410/",
+   "topSellers": {
+    "rank": 2,
+    "change": "Free To Play",
+    "lastWeek": 13
+   },
+   "mostPlayed": {
+    "rank": 10,
+    "playingNow": 77535,
+    "peakToday": 94234
+   },
+   "genres": [
+    "动作",
+    "角色扮演",
+    "免费开玩"
+   ],
+   "uses": [
+    {
+     "id": "deterministic-crafting-converter",
+     "strength": "sourced",
+     "basis": [
+      "资料补充：铸造台按蓝图列出的部件合成，攒够材料就能确定做出这件东西"
+     ],
+     "source": {
+      "label": "WARFRAME Wiki · Foundry",
+      "url": "https://wiki.warframe.com/w/Crafting",
+      "quote": "Forging an item involves acquiring the blueprint for that item, gathering the necessary components specified by that blueprint, initializing the build process, and waiting for the item to complete in real-time."
+     }
+    },
+    {
+     "id": "free-market-auction",
+     "strength": "sourced",
+     "basis": [
+      "资料补充：玩家之间可以直接交易物品"
+     ],
+     "source": {
+      "label": "WARFRAME Wiki · Trading",
+      "url": "https://wiki.warframe.com/w/Trading",
+      "quote": "The Trading System allows players to trade any tradables (see below) at the Clan Dojo"
+     }
+    },
+    {
+     "id": "loot-tier-gacha",
+     "strength": "strong",
+     "basis": [
+      "标签「Looter Shooter」"
+     ]
+    },
+    {
+     "id": "socket-combinatorics",
+     "strength": "weak",
+     "basis": [
+      "标签「Character Customization」"
+     ]
+    },
+    {
+     "id": "hard-resource-sink",
+     "strength": "weak",
+     "basis": [
+      "标签「Looter Shooter」"
+     ]
+    },
+    {
+     "id": "output-rng-crit",
+     "strength": "weak",
+     "basis": [
+      "标签「RPG」"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 570,
+   "name": "Dota 2",
+   "nameZh": "",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/570/",
+   "topSellers": {
+    "rank": 43,
+    "change": "Free To Play",
+    "lastWeek": 37
+   },
+   "mostPlayed": {
+    "rank": 2,
+    "playingNow": 767012,
+    "peakToday": 846058
+   },
+   "genres": [
+    "动作",
+    "策略",
+    "免费开玩"
+   ],
+   "uses": [
+    {
+     "id": "bounty-shutdown-sink",
+     "strength": "sourced",
+     "basis": [
+      "资料补充：终结对方连杀的人拿到一笔额外赏金"
+     ],
+     "source": {
+      "label": "Dota 2 Wiki · Gold",
+      "url": "https://dota2.fandom.com/wiki/Gold",
+      "quote": "An additional gold bounty is granted to the player that ends another player's kill streak; this is sometimes called Shutdown Gold."
+     }
+    },
+    {
+     "id": "objective-zone-control",
+     "strength": "strong",
+     "basis": [
+      "标签「MOBA」",
+      "标签「PvP」"
+     ]
+    },
+    {
+     "id": "fog-of-war-vision",
+     "strength": "mid",
+     "basis": [
+      "标签「RTS」"
+     ]
+    },
+    {
+     "id": "pvp-zero-sum-duel",
+     "strength": "mid",
+     "basis": [
+      "标签「MOBA」",
+      "简介或类型里的“多人”：…正地焕发了生命。 动作 策略 免费开玩 多人 合作 Steam 集换式卡牌 Steam 创意…"
+     ]
+    },
+    {
+     "id": "output-rng-crit",
+     "strength": "weak",
+     "basis": [
+      "标签「RPG」"
+     ]
+    },
+    {
+     "id": "seasonal-ladder-reset",
+     "strength": "weak",
+     "basis": [
+      "标签「eSports」"
+     ]
+    },
+    {
+     "id": "kill-snowball-bounty",
+     "strength": "weak",
+     "basis": [
+      "标签「MOBA」"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 2767030,
+   "name": "Marvel Rivals",
+   "nameZh": "漫威争锋",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/2767030/",
+   "topSellers": {
+    "rank": 4,
+    "change": "Free To Play",
+    "lastWeek": 1
+   },
+   "mostPlayed": {
+    "rank": 24,
+    "playingNow": 52423,
+    "peakToday": 79322
+   },
+   "genres": [
+    "动作",
+    "冒险",
+    "休闲",
+    "大型多人在线",
+    "竞速",
+    "角色扮演",
+    "策略",
+    "免费开玩"
+   ],
+   "uses": [
+    {
+     "id": "objective-zone-control",
+     "strength": "strong",
+     "basis": [
+      "标签「Hero Shooter」",
+      "标签「PvP」"
+     ]
+    },
+    {
+     "id": "role-trinity-synergy",
+     "strength": "strong",
+     "basis": [
+      "标签「Hero Shooter」"
+     ]
+    },
+    {
+     "id": "passive-regen",
+     "strength": "mid",
+     "basis": [
+      "标签「Hero Shooter」"
+     ]
+    },
+    {
+     "id": "pvp-zero-sum-duel",
+     "strength": "mid",
+     "basis": [
+      "标签「Hero Shooter」",
+      "简介或类型里的“PVP”：…锋》是一款由漫威IP正版授权、网易自研的超级英雄PVP团队射击游戏。玩家可以从丰富多样的超级英雄阵容中…"
+     ]
+    },
+    {
+     "id": "seasonal-ladder-reset",
+     "strength": "weak",
+     "basis": [
+      "标签「Competitive」"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 4262460,
+   "name": "ROB RUN",
+   "nameZh": "",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/4262460/",
+   "topSellers": {
+    "rank": 6,
+    "change": "Free To Play",
+    "lastWeek": 12
+   },
+   "mostPlayed": {
+    "rank": 4,
+    "playingNow": 398885,
+    "peakToday": 448701
+   },
+   "genres": [
+    "动作",
+    "大型多人在线",
+    "角色扮演",
+    "模拟",
+    "免费开玩",
+    "抢先体验"
+   ],
+   "uses": [
+    {
+     "id": "loot-tier-gacha",
+     "strength": "strong",
+     "basis": [
+      "标签「Looter Shooter」"
+     ]
+    },
+    {
+     "id": "extraction-wipe",
+     "strength": "strong",
+     "basis": [
+      "标签「Extraction Shooter」"
+     ]
+    },
+    {
+     "id": "pvp-zero-sum-duel",
+     "strength": "mid",
+     "basis": [
+      "标签「PvP」",
+      "简介或类型里的“多人”：…or by any means. 动作 大型多人在线 角色扮演 模拟 免费开玩 抢先体验 多…"
+     ]
+    },
+    {
+     "id": "hard-resource-sink",
+     "strength": "weak",
+     "basis": [
+      "标签「Looter Shooter」"
+     ]
+    },
+    {
+     "id": "sandbox-emergent-affordance",
+     "strength": "weak",
+     "basis": [
+      "标签「Sandbox」"
+     ]
+    },
+    {
+     "id": "objective-zone-control",
+     "strength": "weak",
+     "basis": [
+      "标签「PvP」"
+     ]
+    },
+    {
+     "id": "corpse-run-tension",
+     "strength": "weak",
+     "basis": [
+      "标签「Extraction Shooter」"
+     ]
+    },
+    {
+     "id": "meta-insurance-floor",
+     "strength": "weak",
+     "basis": [
+      "标签「Extraction Shooter」"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 2272360,
+   "name": "Warhammer 40,000: Dawn of War IV",
+   "nameZh": "",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/2272360/",
+   "topSellers": {
+    "rank": 5,
+    "change": "$59.99",
+    "lastWeek": 4
+   },
+   "mostPlayed": {
+    "rank": 57,
+    "playingNow": 24388,
+    "peakToday": 37094
+   },
+   "genres": [
+    "动作",
+    "策略"
+   ],
+   "uses": [
+    {
+     "id": "fog-of-war-vision",
+     "strength": "mid",
+     "basis": [
+      "标签「RTS」"
+     ]
+    },
+    {
+     "id": "pvp-zero-sum-duel",
+     "strength": "weak",
+     "basis": [
+      "简介或类型里的“玩家对战”：…式中奋勇杀敌。 动作 策略 单人 多人 玩家对战 线上玩家对战 合作 在线合作 Steam 成就…"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 578080,
+   "name": "PUBG: BATTLEGROUNDS",
+   "nameZh": "",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/578080/",
+   "topSellers": null,
+   "mostPlayed": {
+    "rank": 5,
+    "playingNow": 253063,
+    "peakToday": 857456
+   },
+   "genres": [
+    "动作",
+    "冒险",
+    "大型多人在线",
+    "免费开玩"
+   ],
+   "uses": [
+    {
+     "id": "shrinking-zone",
+     "strength": "strong",
+     "basis": [
+      "标签「Battle Royale」",
+      "简介或类型里的“安全区”：…变的地图中降落，搜寻独特武器和物资，在不断缩小的安全区中求生，每个转角都可能是你的末路。 动作 冒…"
+     ]
+    },
+    {
+     "id": "pvp-zero-sum-duel",
+     "strength": "mid",
+     "basis": [
+      "标签「Battle Royale」",
+      "简介或类型里的“竞技”：…OUNDS 《PUBG》，这款引领战术竞技热潮、紧张刺激的胜者为王射击游戏，现已开放免费游…"
+     ]
+    },
+    {
+     "id": "objective-zone-control",
+     "strength": "weak",
+     "basis": [
+      "标签「PvP」"
+     ]
+    },
+    {
+     "id": "seasonal-ladder-reset",
+     "strength": "weak",
+     "basis": [
+      "标签「Competitive」"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 3419430,
+   "name": "Bongo Cat",
+   "nameZh": "",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/3419430/",
+   "topSellers": null,
+   "mostPlayed": {
+    "rank": 6,
+    "playingNow": 206256,
+    "peakToday": 218263
+   },
+   "genres": [
+    "休闲",
+    "独立",
+    "大型多人在线",
+    "模拟",
+    "免费开玩"
+   ],
+   "uses": [
+    {
+     "id": "exponential-multiplier-scaling",
+     "strength": "mid",
+     "basis": [
+      "标签「Idler」"
+     ]
+    },
+    {
+     "id": "interest-compound-economy",
+     "strength": "mid",
+     "basis": [
+      "标签「Idler」"
+     ]
+    },
+    {
+     "id": "socket-combinatorics",
+     "strength": "weak",
+     "basis": [
+      "标签「Character Customization」"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 5275590,
+   "name": "Dirt Town",
+   "nameZh": "",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/5275590/",
+   "topSellers": {
+    "rank": 7,
+    "change": "-20% $24.99 $19.99",
+    "lastWeek": 0
+   },
+   "mostPlayed": {
+    "rank": 74,
+    "playingNow": 18907,
+    "peakToday": 27079
+   },
+   "genres": [
+    "独立",
+    "模拟",
+    "抢先体验"
+   ],
+   "uses": [
+    {
+     "id": "sandbox-emergent-affordance",
+     "strength": "weak",
+     "basis": [
+      "标签「Sandbox」"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 1422450,
+   "name": "Deadlock",
+   "nameZh": "",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/1422450/",
+   "topSellers": null,
+   "mostPlayed": {
+    "rank": 7,
+    "playingNow": 172568,
+    "peakToday": 219638
+   },
+   "genres": [
+    "动作"
+   ],
+   "uses": [
+    {
+     "id": "objective-zone-control",
+     "strength": "strong",
+     "basis": [
+      "标签「MOBA」",
+      "标签「PvP」"
+     ]
+    },
+    {
+     "id": "role-trinity-synergy",
+     "strength": "strong",
+     "basis": [
+      "标签「Hero Shooter」"
+     ]
+    },
+    {
+     "id": "passive-regen",
+     "strength": "mid",
+     "basis": [
+      "标签「Hero Shooter」"
+     ]
+    },
+    {
+     "id": "pvp-zero-sum-duel",
+     "strength": "mid",
+     "basis": [
+      "标签「MOBA」",
+      "简介或类型里的“多人”：…ck 《异锁》是一款处于开发早期阶段的多人游戏。 动作 多人…"
+     ]
+    },
+    {
+     "id": "seasonal-ladder-reset",
+     "strength": "weak",
+     "basis": [
+      "标签「Competitive」"
+     ]
+    },
+    {
+     "id": "kill-snowball-bounty",
+     "strength": "weak",
+     "basis": [
+      "标签「MOBA」"
+     ]
+    },
+    {
+     "id": "bounty-shutdown-sink",
+     "strength": "weak",
+     "basis": [
+      "标签「MOBA」"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 3156770,
+   "name": "Witchfire",
+   "nameZh": "",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/3156770/",
+   "topSellers": {
+    "rank": 8,
+    "change": "-30% $39.99 $27.99",
+    "lastWeek": 0
+   },
+   "mostPlayed": null,
+   "genres": [
+    "动作",
+    "抢先体验"
+   ],
+   "uses": [
+    {
+     "id": "input-rng-draw",
+     "strength": "strong",
+     "basis": [
+      "标签「Roguelike」"
+     ]
+    },
+    {
+     "id": "loot-tier-gacha",
+     "strength": "strong",
+     "basis": [
+      "标签「Loot」"
+     ]
+    },
+    {
+     "id": "extraction-wipe",
+     "strength": "strong",
+     "basis": [
+      "标签「Extraction Shooter」"
+     ]
+    },
+    {
+     "id": "permadeath-run",
+     "strength": "strong",
+     "basis": [
+      "标签「Roguelike」",
+      "标签「Roguelite」"
+     ]
+    },
+    {
+     "id": "parry-deflection",
+     "strength": "mid",
+     "basis": [
+      "标签「Souls-like」"
+     ]
+    },
+    {
+     "id": "iframes-dodge-roll",
+     "strength": "mid",
+     "basis": [
+      "标签「Souls-like」"
+     ]
+    },
+    {
+     "id": "commitment-animation",
+     "strength": "mid",
+     "basis": [
+      "标签「Souls-like」"
+     ]
+    },
+    {
+     "id": "telegraphed-windup",
+     "strength": "mid",
+     "basis": [
+      "标签「Souls-like」"
+     ]
+    },
+    {
+     "id": "stamina-commitment",
+     "strength": "mid",
+     "basis": [
+      "标签「Souls-like」"
+     ]
+    },
+    {
+     "id": "attrition-checkpoint",
+     "strength": "mid",
+     "basis": [
+      "标签「Souls-like」"
+     ]
+    },
+    {
+     "id": "corpse-run-tension",
+     "strength": "mid",
+     "basis": [
+      "标签「Souls-like」"
+     ]
+    },
+    {
+     "id": "meta-progression-unlock",
+     "strength": "mid",
+     "basis": [
+      "标签「Roguelite」"
+     ]
+    },
+    {
+     "id": "posture-gauge",
+     "strength": "weak",
+     "basis": [
+      "标签「Souls-like」"
+     ]
+    },
+    {
+     "id": "socket-combinatorics",
+     "strength": "weak",
+     "basis": [
+      "标签「Character Customization」"
+     ]
+    },
+    {
+     "id": "output-rng-crit",
+     "strength": "weak",
+     "basis": [
+      "标签「RPG」"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 440,
+   "name": "Team Fortress 2",
+   "nameZh": "",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/440/",
+   "topSellers": {
+    "rank": 67,
+    "change": "Free To Play",
+    "lastWeek": 0
+   },
+   "mostPlayed": {
+    "rank": 8,
+    "playingNow": 117240,
+    "peakToday": 124723
+   },
+   "genres": [
+    "动作",
+    "免费开玩"
+   ],
+   "uses": [
+    {
+     "id": "free-market-auction",
+     "strength": "sourced",
+     "basis": [
+      "资料补充：玩家之间可以直接交换物品"
+     ],
+     "source": {
+      "label": "Official Team Fortress Wiki · Trading",
+      "url": "https://wiki.teamfortress.com/wiki/Trading",
+      "quote": "Trading is a system that lets players exchange items with other players."
+     }
+    },
+    {
+     "id": "deterministic-crafting-converter",
+     "strength": "sourced",
+     "basis": [
+      "资料补充：按蓝图合成，照着配方做出来的就是配方写的那件"
+     ],
+     "source": {
+      "label": "Official Team Fortress Wiki · Crafting",
+      "url": "https://wiki.teamfortress.com/wiki/Crafting",
+      "quote": "After following a valid blueprint recipe, the player gains the item specified by the blueprint."
+     }
+    },
+    {
+     "id": "objective-zone-control",
+     "strength": "strong",
+     "basis": [
+      "标签「Hero Shooter」"
+     ]
+    },
+    {
+     "id": "role-trinity-synergy",
+     "strength": "strong",
+     "basis": [
+      "标签「Hero Shooter」"
+     ]
+    },
+    {
+     "id": "passive-regen",
+     "strength": "mid",
+     "basis": [
+      "标签「Hero Shooter」"
+     ]
+    },
+    {
+     "id": "pvp-zero-sum-duel",
+     "strength": "mid",
+     "basis": [
+      "标签「Hero Shooter」",
+      "简介或类型里的“多人”：…还有最重要的——帽子！ 动作 免费开玩 多人 跨平台多人 Steam 成就 Steam 集换…"
+     ]
+    },
+    {
+     "id": "seasonal-ladder-reset",
+     "strength": "weak",
+     "basis": [
+      "标签「Competitive」"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 359550,
+   "name": "Tom Clancy's Rainbow Six Siege",
+   "nameZh": "彩虹六号：围攻",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/359550/",
+   "topSellers": {
+    "rank": 9,
+    "change": "Free To Play",
+    "lastWeek": 31
+   },
+   "mostPlayed": {
+    "rank": 15,
+    "playingNow": 64020,
+    "peakToday": 95253
+   },
+   "genres": [
+    "动作",
+    "免费开玩"
+   ],
+   "uses": [
+    {
+     "id": "objective-zone-control",
+     "strength": "strong",
+     "basis": [
+      "标签「Hero Shooter」",
+      "标签「PvP」"
+     ]
+    },
+    {
+     "id": "role-trinity-synergy",
+     "strength": "strong",
+     "basis": [
+      "标签「Hero Shooter」"
+     ]
+    },
+    {
+     "id": "passive-regen",
+     "strength": "mid",
+     "basis": [
+      "标签「Hero Shooter」"
+     ]
+    },
+    {
+     "id": "pvp-zero-sum-duel",
+     "strength": "mid",
+     "basis": [
+      "标签「PvP」",
+      "简介或类型里的“多人”：…动力是制胜关键。 动作 免费开玩 单人 多人 玩家对战 线上玩家对战 合作 在线合作 完全支…"
+     ]
+    },
+    {
+     "id": "seasonal-ladder-reset",
+     "strength": "weak",
+     "basis": [
+      "标签「eSports」"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 252490,
+   "name": "Rust",
+   "nameZh": "",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/252490/",
+   "topSellers": {
+    "rank": 30,
+    "change": "-50% $39.99 $19.99",
+    "lastWeek": 38
+   },
+   "mostPlayed": {
+    "rank": 9,
+    "playingNow": 107145,
+    "peakToday": 118763
+   },
+   "genres": [
+    "动作",
+    "冒险",
+    "独立",
+    "大型多人在线",
+    "角色扮演"
+   ],
+   "uses": [
+    {
+     "id": "durability-attrition",
+     "strength": "mid",
+     "basis": [
+      "标签「Open World Survival Craft」"
+     ]
+    },
+    {
+     "id": "pvp-zero-sum-duel",
+     "strength": "mid",
+     "basis": [
+      "标签「PvP」",
+      "简介或类型里的“多人”：…，再熬过一个晚上吧。 动作 冒险 独立 大型多人在线 角色扮演 多人 大型多人在线 玩家对战…"
+     ]
+    },
+    {
+     "id": "deterministic-crafting-converter",
+     "strength": "weak",
+     "basis": [
+      "标签「Crafting」"
+     ]
+    },
+    {
+     "id": "sandbox-emergent-affordance",
+     "strength": "weak",
+     "basis": [
+      "标签「Building」"
+     ]
+    },
+    {
+     "id": "objective-zone-control",
+     "strength": "weak",
+     "basis": [
+      "标签「PvP」"
+     ]
+    },
+    {
+     "id": "corpse-run-tension",
+     "strength": "weak",
+     "basis": [
+      "标签「Open World Survival Craft」"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 4150720,
+   "name": "Drunken Goddess Reflux",
+   "nameZh": "酒鬼女神的酒诡",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/4150720/",
+   "topSellers": {
+    "rank": 10,
+    "change": "$4.99",
+    "lastWeek": 0
+   },
+   "mostPlayed": {
+    "rank": 42,
+    "playingNow": 31212,
+    "peakToday": 63089
+   },
+   "genres": [
+    "冒险",
+    "休闲",
+    "独立"
+   ],
+   "uses": [
+    {
+     "id": "input-rng-draw",
+     "strength": "mid",
+     "basis": [
+      "标签「Roguelite」"
+     ]
+    },
+    {
+     "id": "permadeath-run",
+     "strength": "mid",
+     "basis": [
+      "标签「Roguelite」"
+     ]
+    },
+    {
+     "id": "meta-progression-unlock",
+     "strength": "mid",
+     "basis": [
+      "标签「Roguelite」"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 3797790,
+   "name": "Abyssal Lapidary",
+   "nameZh": "地渊珠宝匠",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/3797790/",
+   "topSellers": {
+    "rank": 11,
+    "change": "-12% $17.99 $15.83",
+    "lastWeek": 0
+   },
+   "mostPlayed": null,
+   "genres": [
+    "独立",
+    "角色扮演",
+    "模拟"
+   ],
+   "uses": [
+    {
+     "id": "chemistry-state-engine",
+     "strength": "weak",
+     "basis": [
+      "标签「Immersive Sim」"
+     ]
+    },
+    {
+     "id": "deterministic-crafting-converter",
+     "strength": "weak",
+     "basis": [
+      "标签「Crafting」"
+     ]
+    },
+    {
+     "id": "output-rng-crit",
+     "strength": "weak",
+     "basis": [
+      "标签「RPG」"
+     ]
+    },
+    {
+     "id": "sandbox-emergent-affordance",
+     "strength": "weak",
+     "basis": [
+      "标签「Immersive Sim」"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 3393110,
+   "name": "AION 2",
+   "nameZh": "",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/3393110/",
+   "topSellers": {
+    "rank": 15,
+    "change": "Free To Play",
+    "lastWeek": 8
+   },
+   "mostPlayed": {
+    "rank": 11,
+    "playingNow": 68102,
+    "peakToday": 77820
+   },
+   "genres": [
+    "动作",
+    "冒险",
+    "大型多人在线",
+    "角色扮演",
+    "免费开玩"
+   ],
+   "uses": [
+    {
+     "id": "role-trinity-synergy",
+     "strength": "strong",
+     "basis": [
+      "标签「Class-Based」"
+     ]
+    },
+    {
+     "id": "pvp-zero-sum-duel",
+     "strength": "mid",
+     "basis": [
+      "标签「PvP」",
+      "简介或类型里的“多人”：…C平台才能享受的游戏体验！ 动作 冒险 大型多人在线 角色扮演 免费开玩 多人 大型多人在线…"
+     ]
+    },
+    {
+     "id": "socket-combinatorics",
+     "strength": "weak",
+     "basis": [
+      "标签「Character Customization」"
+     ]
+    },
+    {
+     "id": "hard-resource-sink",
+     "strength": "weak",
+     "basis": [
+      "标签「MMORPG」"
+     ]
+    },
+    {
+     "id": "free-market-auction",
+     "strength": "weak",
+     "basis": [
+      "标签「MMORPG」"
+     ]
+    },
+    {
+     "id": "output-rng-crit",
+     "strength": "weak",
+     "basis": [
+      "标签「RPG」"
+     ]
+    },
+    {
+     "id": "loot-tier-gacha",
+     "strength": "weak",
+     "basis": [
+      "标签「MMORPG」"
+     ]
+    },
+    {
+     "id": "objective-zone-control",
+     "strength": "weak",
+     "basis": [
+      "标签「PvP」"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 1476970,
+   "name": "IdleOn - The Incremental MMO",
+   "nameZh": "IdleOn - 放置类MMO",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/1476970/",
+   "topSellers": {
+    "rank": 12,
+    "change": "Free To Play",
+    "lastWeek": 0
+   },
+   "mostPlayed": null,
+   "genres": [
+    "冒险",
+    "休闲",
+    "独立",
+    "大型多人在线",
+    "角色扮演",
+    "模拟",
+    "策略",
+    "免费开玩"
+   ],
+   "uses": [
+    {
+     "id": "loot-tier-gacha",
+     "strength": "strong",
+     "basis": [
+      "简介或类型里的“战利品”：…戏！用独有的职业和技能树搭配来打造你的角色，花费战利品来获取更强大的力量！击败世界Boss还可解锁新特…",
+      "标签「MMORPG」"
+     ]
+    },
+    {
+     "id": "exponential-multiplier-scaling",
+     "strength": "mid",
+     "basis": [
+      "标签「Idler」"
+     ]
+    },
+    {
+     "id": "interest-compound-economy",
+     "strength": "mid",
+     "basis": [
+      "标签「Idler」"
+     ]
+    },
+    {
+     "id": "role-trinity-synergy",
+     "strength": "mid",
+     "basis": [
+      "标签「MMORPG」",
+      "简介或类型里的“职业”：…之后，你的人物还在继续练级的RPG游戏！用独有的职业和技能树搭配来打造你的角色，花费战利品来获取更强…"
+     ]
+    },
+    {
+     "id": "hard-resource-sink",
+     "strength": "weak",
+     "basis": [
+      "标签「MMORPG」"
+     ]
+    },
+    {
+     "id": "deterministic-crafting-converter",
+     "strength": "weak",
+     "basis": [
+      "标签「Crafting」"
+     ]
+    },
+    {
+     "id": "free-market-auction",
+     "strength": "weak",
+     "basis": [
+      "标签「MMORPG」"
+     ]
+    },
+    {
+     "id": "output-rng-crit",
+     "strength": "weak",
+     "basis": [
+      "标签「RPG」"
+     ]
+    },
+    {
+     "id": "sandbox-emergent-affordance",
+     "strength": "weak",
+     "basis": [
+      "标签「Sandbox」"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 1938090,
+   "name": "Call of Duty®",
+   "nameZh": "使命召唤®",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/1938090/",
+   "topSellers": null,
+   "mostPlayed": {
+    "rank": 12,
+    "playingNow": 65646,
+    "peakToday": 87094
+   },
+   "genres": [
+    "动作"
+   ],
+   "uses": [
+    {
+     "id": "shrinking-zone",
+     "strength": "strong",
+     "basis": [
+      "标签「Battle Royale」"
+     ]
+    },
+    {
+     "id": "pvp-zero-sum-duel",
+     "strength": "weak",
+     "basis": [
+      "简介或类型里的“玩家对战”：…唤®：战争地带™》。 动作 单人 多人 玩家对战 线上玩家对战 合作 在线合作 跨平台多人 St…"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 1888160,
+   "name": "ARMORED CORE™ VI FIRES OF RUBICON™",
+   "nameZh": "机战佣兵™VI 境界天火™",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/1888160/",
+   "topSellers": {
+    "rank": 13,
+    "change": "-50% $59.99 $29.99",
+    "lastWeek": 0
+   },
+   "mostPlayed": null,
+   "genres": [
+    "动作"
+   ],
+   "uses": [
+    {
+     "id": "parry-deflection",
+     "strength": "mid",
+     "basis": [
+      "标签「Souls-like」"
+     ]
+    },
+    {
+     "id": "iframes-dodge-roll",
+     "strength": "mid",
+     "basis": [
+      "标签「Souls-like」"
+     ]
+    },
+    {
+     "id": "commitment-animation",
+     "strength": "mid",
+     "basis": [
+      "标签「Souls-like」"
+     ]
+    },
+    {
+     "id": "telegraphed-windup",
+     "strength": "mid",
+     "basis": [
+      "标签「Souls-like」"
+     ]
+    },
+    {
+     "id": "stamina-commitment",
+     "strength": "mid",
+     "basis": [
+      "标签「Souls-like」"
+     ]
+    },
+    {
+     "id": "attrition-checkpoint",
+     "strength": "mid",
+     "basis": [
+      "标签「Souls-like」"
+     ]
+    },
+    {
+     "id": "corpse-run-tension",
+     "strength": "mid",
+     "basis": [
+      "标签「Souls-like」"
+     ]
+    },
+    {
+     "id": "posture-gauge",
+     "strength": "weak",
+     "basis": [
+      "标签「Souls-like」"
+     ]
+    },
+    {
+     "id": "socket-combinatorics",
+     "strength": "weak",
+     "basis": [
+      "标签「Character Customization」"
+     ]
+    },
+    {
+     "id": "pvp-zero-sum-duel",
+     "strength": "weak",
+     "basis": [
+      "简介或类型里的“玩家对战”：…诞生的全新动作游戏。 动作 单人 多人 玩家对战 线上玩家对战 Steam 成就 Steam 集…"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 1030300,
+   "name": "Hollow Knight: Silksong",
+   "nameZh": "",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/1030300/",
+   "topSellers": {
+    "rank": 46,
+    "change": "$19.99",
+    "lastWeek": 0
+   },
+   "mostPlayed": {
+    "rank": 13,
+    "playingNow": 65304,
+    "peakToday": 95969
+   },
+   "genres": [
+    "动作",
+    "冒险",
+    "独立"
+   ],
+   "uses": [
+    {
+     "id": "ability-gate-metroidvania",
+     "strength": "strong",
+     "basis": [
+      "标签「Metroidvania」"
+     ]
+    },
+    {
+     "id": "parry-deflection",
+     "strength": "mid",
+     "basis": [
+      "标签「Souls-like」"
+     ]
+    },
+    {
+     "id": "iframes-dodge-roll",
+     "strength": "mid",
+     "basis": [
+      "标签「Souls-like」"
+     ]
+    },
+    {
+     "id": "commitment-animation",
+     "strength": "mid",
+     "basis": [
+      "标签「Souls-like」"
+     ]
+    },
+    {
+     "id": "telegraphed-windup",
+     "strength": "mid",
+     "basis": [
+      "标签「Souls-like」"
+     ]
+    },
+    {
+     "id": "stamina-commitment",
+     "strength": "mid",
+     "basis": [
+      "标签「Souls-like」"
+     ]
+    },
+    {
+     "id": "attrition-checkpoint",
+     "strength": "mid",
+     "basis": [
+      "标签「Souls-like」"
+     ]
+    },
+    {
+     "id": "corpse-run-tension",
+     "strength": "mid",
+     "basis": [
+      "标签「Souls-like」"
+     ]
+    },
+    {
+     "id": "posture-gauge",
+     "strength": "weak",
+     "basis": [
+      "标签「Souls-like」"
+     ]
+    },
+    {
+     "id": "kishotenketsu-level-arc",
+     "strength": "weak",
+     "basis": [
+      "标签「Platformer」"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 3065800,
+   "name": "Marathon",
+   "nameZh": "失落星船：马拉松",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/3065800/",
+   "topSellers": {
+    "rank": 14,
+    "change": "-50% $39.99 $19.99",
+    "lastWeek": 0
+   },
+   "mostPlayed": {
+    "rank": 81,
+    "playingNow": 16945,
+    "peakToday": 28618
+   },
+   "genres": [
+    "动作"
+   ],
+   "uses": [
+    {
+     "id": "objective-zone-control",
+     "strength": "strong",
+     "basis": [
+      "标签「Hero Shooter」",
+      "标签「PvP」"
+     ]
+    },
+    {
+     "id": "extraction-wipe",
+     "strength": "strong",
+     "basis": [
+      "标签「Extraction Shooter」"
+     ]
+    },
+    {
+     "id": "role-trinity-synergy",
+     "strength": "strong",
+     "basis": [
+      "标签「Class-Based」"
+     ]
+    },
+    {
+     "id": "pvp-zero-sum-duel",
+     "strength": "mid",
+     "basis": [
+      "标签「PvP」",
+      "简介或类型里的“多人”：…一个超越生命与自我的世界。在Bungie的多人科幻射击游戏中，将你的意识下载至生物神经控制外壳…"
+     ]
+    },
+    {
+     "id": "corpse-run-tension",
+     "strength": "weak",
+     "basis": [
+      "标签「Extraction Shooter」"
+     ]
+    },
+    {
+     "id": "meta-insurance-floor",
+     "strength": "weak",
+     "basis": [
+      "标签「Extraction Shooter」"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 1172470,
+   "name": "Apex Legends™",
+   "nameZh": "",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/1172470/",
+   "topSellers": {
+    "rank": 26,
+    "change": "Free To Play",
+    "lastWeek": 22
+   },
+   "mostPlayed": {
+    "rank": 14,
+    "playingNow": 64522,
+    "peakToday": 195170
+   },
+   "genres": [
+    "动作",
+    "冒险",
+    "免费开玩"
+   ],
+   "uses": [
+    {
+     "id": "loot-tier-gacha",
+     "strength": "strong",
+     "basis": [
+      "标签「Loot」"
+     ]
+    },
+    {
+     "id": "shrinking-zone",
+     "strength": "strong",
+     "basis": [
+      "标签「Battle Royale」",
+      "简介或类型里的“大逃杀”：…获殊荣的《Apex Legends》，是一款免费大逃杀英雄射击游戏。在这款革命性的新一代大逃杀英雄射击…"
+     ]
+    },
+    {
+     "id": "objective-zone-control",
+     "strength": "strong",
+     "basis": [
+      "标签「Hero Shooter」",
+      "标签「PvP」"
+     ]
+    },
+    {
+     "id": "role-trinity-synergy",
+     "strength": "strong",
+     "basis": [
+      "标签「Hero Shooter」"
+     ]
+    },
+    {
+     "id": "passive-regen",
+     "strength": "mid",
+     "basis": [
+      "标签「Hero Shooter」"
+     ]
+    },
+    {
+     "id": "pvp-zero-sum-duel",
+     "strength": "mid",
+     "basis": [
+      "标签「Battle Royale」",
+      "简介或类型里的“多人”：…及创新游戏元素。 动作 冒险 免费开玩 多人 玩家对战 线上玩家对战 合作 在线合作 Ste…"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 2288340,
+   "name": "ACE COMBAT 8: WINGS OF THEVE",
+   "nameZh": "空战奇兵8 希孚之翼 (ACE COMBAT 8: WINGS OF THEVE)",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/2288340/",
+   "topSellers": {
+    "rank": 16,
+    "change": "-30% $69.99 $48.99",
+    "lastWeek": 0
+   },
+   "mostPlayed": null,
+   "genres": [
+    "动作"
+   ],
+   "uses": [
+    {
+     "id": "pvp-zero-sum-duel",
+     "strength": "weak",
+     "basis": [
+      "简介或类型里的“玩家对战”：…正的王牌驾驶员故事。 动作 单人 多人 玩家对战 线上玩家对战 合作 在线合作 跨平台多人 St…"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 271590,
+   "name": "Grand Theft Auto V Legacy",
+   "nameZh": "Grand Theft Auto V 传承版",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/271590/",
+   "topSellers": null,
+   "mostPlayed": {
+    "rank": 16,
+    "playingNow": 62780,
+    "peakToday": 70108
+   },
+   "genres": [
+    "动作",
+    "冒险"
+   ],
+   "uses": [
+    {
+     "id": "sandbox-emergent-affordance",
+     "strength": "weak",
+     "basis": [
+      "标签「Sandbox」"
+     ]
+    },
+    {
+     "id": "pvp-zero-sum-duel",
+     "strength": "weak",
+     "basis": [
+      "简介或类型里的“玩家对战”：…市和布雷恩郡。 动作 冒险 单人 多人 玩家对战 线上玩家对战 合作 在线合作 Steam 成就…"
+     ]
+    },
+    {
+     "id": "rubber-banding-comeback",
+     "strength": "weak",
+     "basis": [
+      "标签「Racing」"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 381210,
+   "name": "Dead by Daylight",
+   "nameZh": "黎明杀机",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/381210/",
+   "topSellers": {
+    "rank": 17,
+    "change": "-60% $19.99 $7.99",
+    "lastWeek": 7
+   },
+   "mostPlayed": {
+    "rank": 26,
+    "playingNow": 49932,
+    "peakToday": 60644
+   },
+   "genres": [
+    "动作"
+   ],
+   "uses": [
+    {
+     "id": "asymmetric-social-deduction",
+     "strength": "strong",
+     "basis": [
+      "简介或类型里的“非对称”：…生者在残忍对局中面对嗜血杀手。选择一方，进入多人非对称竞技游戏世界，获得最佳恐怖游戏体验。 动作…"
+     ]
+    },
+    {
+     "id": "pvp-zero-sum-duel",
+     "strength": "weak",
+     "basis": [
+      "简介或类型里的“玩家对战”：…界，获得最佳恐怖游戏体验。 动作 多人 玩家对战 线上玩家对战 合作 在线合作 跨平台多人 St…"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 236390,
+   "name": "War Thunder",
+   "nameZh": "战争雷霆",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/236390/",
+   "topSellers": {
+    "rank": 23,
+    "change": "Free To Play",
+    "lastWeek": 15
+   },
+   "mostPlayed": {
+    "rank": 17,
+    "playingNow": 62063,
+    "peakToday": 71673
+   },
+   "genres": [
+    "动作",
+    "大型多人在线",
+    "模拟",
+    "免费开玩"
+   ],
+   "uses": [
+    {
+     "id": "pvp-zero-sum-duel",
+     "strength": "weak",
+     "basis": [
+      "简介或类型里的“玩家对战”：…模拟 免费开玩 单人 多人 大型多人在线 玩家对战 线上玩家对战 合作 在线合作 跨平台多人 St…"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 2399830,
+   "name": "ARK: Survival Ascended",
+   "nameZh": "方舟: 生存飞升",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/2399830/",
+   "topSellers": {
+    "rank": 18,
+    "change": "-75% $44.99 $11.24",
+    "lastWeek": 0
+   },
+   "mostPlayed": {
+    "rank": 44,
+    "playingNow": 30488,
+    "peakToday": 35470
+   },
+   "genres": [
+    "动作",
+    "冒险",
+    "独立",
+    "大型多人在线",
+    "角色扮演",
+    "抢先体验"
+   ],
+   "uses": [
+    {
+     "id": "durability-attrition",
+     "strength": "mid",
+     "basis": [
+      "标签「Survival」",
+      "简介或类型里的“建造”：…驯养和繁殖数百种恐龙和其他原始生物，探索、制作、建造，并一路进发至食物链的顶端. 快来加入这场新的冒…"
+     ]
+    },
+    {
+     "id": "pvp-zero-sum-duel",
+     "strength": "mid",
+     "basis": [
+      "标签「PvP」",
+      "简介或类型里的“多人”：…加入这场新的冒险吧! 动作 冒险 独立 大型多人在线 角色扮演 抢先体验 单人 多人 大型多…"
+     ]
+    },
+    {
+     "id": "socket-combinatorics",
+     "strength": "weak",
+     "basis": [
+      "标签「Character Customization」"
+     ]
+    },
+    {
+     "id": "deterministic-crafting-converter",
+     "strength": "weak",
+     "basis": [
+      "标签「Crafting」"
+     ]
+    },
+    {
+     "id": "sandbox-emergent-affordance",
+     "strength": "weak",
+     "basis": [
+      "标签「Building」"
+     ]
+    },
+    {
+     "id": "objective-zone-control",
+     "strength": "weak",
+     "basis": [
+      "标签「PvP」"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 4435490,
+   "name": "Call of Duty®: Modern Warfare® 4",
+   "nameZh": "",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/4435490/",
+   "topSellers": {
+    "rank": 19,
+    "change": "$69.99",
+    "lastWeek": 10
+   },
+   "mostPlayed": null,
+   "genres": [
+    "动作"
+   ],
+   "uses": [
+    {
+     "id": "pvp-zero-sum-duel",
+     "strength": "mid",
+     "basis": [
+      "标签「PvP」",
+      "简介或类型里的“多人”：…岛爆发战争，世界岌岌可危。 动作 单人 多人 玩家对战 线上玩家对战 合作 在线合作 跨平台…"
+     ]
+    },
+    {
+     "id": "objective-zone-control",
+     "strength": "weak",
+     "basis": [
+      "标签「PvP」"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 4530370,
+   "name": "Football Manager 27",
+   "nameZh": "足球经理27",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/4530370/",
+   "topSellers": null,
+   "mostPlayed": {
+    "rank": 19,
+    "playingNow": 54969,
+    "peakToday": 62984
+   },
+   "genres": [
+    "模拟",
+    "体育",
+    "策略"
+   ],
+   "uses": [
+    {
+     "id": "pvp-zero-sum-duel",
+     "strength": "mid",
+     "basis": [
+      "标签「eSports」",
+      "简介或类型里的“多人”：…响球队的未来。 模拟 体育 策略 单人 多人 玩家对战 线上玩家对战 跨平台多人 Steam…"
+     ]
+    },
+    {
+     "id": "socket-combinatorics",
+     "strength": "weak",
+     "basis": [
+      "标签「Character Customization」"
+     ]
+    },
+    {
+     "id": "free-market-auction",
+     "strength": "weak",
+     "basis": [
+      "标签「Economy」"
+     ]
+    },
+    {
+     "id": "sandbox-emergent-affordance",
+     "strength": "weak",
+     "basis": [
+      "标签「Sandbox」"
+     ]
+    },
+    {
+     "id": "seasonal-ladder-reset",
+     "strength": "weak",
+     "basis": [
+      "标签「eSports」"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 3764200,
+   "name": "Resident Evil Requiem",
+   "nameZh": "",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/3764200/",
+   "topSellers": {
+    "rank": 20,
+    "change": "-43% $69.99 $39.89",
+    "lastWeek": 0
+   },
+   "mostPlayed": null,
+   "genres": [
+    "动作",
+    "冒险"
+   ],
+   "uses": []
+  },
+  {
+   "appId": 1091500,
+   "name": "Cyberpunk 2077",
+   "nameZh": "赛博朋克 2077",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/1091500/",
+   "topSellers": null,
+   "mostPlayed": {
+    "rank": 20,
+    "playingNow": 54494,
+    "peakToday": 73204
+   },
+   "genres": [
+    "角色扮演"
+   ],
+   "uses": [
+    {
+     "id": "tactical-time-dilation",
+     "strength": "sourced",
+     "basis": [
+      "资料补充：义体「时滞」把时间放慢一段，玩家自己不受影响"
+     ],
+     "source": {
+      "label": "Cyberpunk Wiki · Sandevistan",
+      "url": "https://cyberpunk.fandom.com/wiki/Sandevistan",
+      "quote": "By default, Sandevistan will slow down time to a certain percentage for a set duration."
+     }
+    },
+    {
+     "id": "output-rng-crit",
+     "strength": "weak",
+     "basis": [
+      "标签「RPG」"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 8870,
+   "name": "BioShock Infinite: Legacy Edition",
+   "nameZh": "《生化奇兵：无限 传承版》",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/8870/",
+   "topSellers": {
+    "rank": 21,
+    "change": "-65% $19.99 $7.00",
+    "lastWeek": 0
+   },
+   "mostPlayed": null,
+   "genres": [
+    "动作"
+   ],
+   "uses": [
+    {
+     "id": "output-rng-crit",
+     "strength": "weak",
+     "basis": [
+      "标签「RPG」"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 3240220,
+   "name": "Grand Theft Auto V Enhanced",
+   "nameZh": "Grand Theft Auto V 增强版",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/3240220/",
+   "topSellers": {
+    "rank": 31,
+    "change": "-50% $29.99 $14.99",
+    "lastWeek": 17
+   },
+   "mostPlayed": {
+    "rank": 21,
+    "playingNow": 54291,
+    "peakToday": 96240
+   },
+   "genres": [
+    "动作",
+    "冒险",
+    "竞速"
+   ],
+   "uses": [
+    {
+     "id": "sandbox-emergent-affordance",
+     "strength": "weak",
+     "basis": [
+      "标签「Sandbox」"
+     ]
+    },
+    {
+     "id": "pvp-zero-sum-duel",
+     "strength": "weak",
+     "basis": [
+      "简介或类型里的“玩家对战”：…家内容。 动作 冒险 竞速 单人 多人 玩家对战 线上玩家对战 合作 在线合作 Steam 成就…"
+     ]
+    },
+    {
+     "id": "rubber-banding-comeback",
+     "strength": "weak",
+     "basis": [
+      "标签「Racing」"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 2357570,
+   "name": "Overwatch®",
+   "nameZh": "《守望先锋®》",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/2357570/",
+   "topSellers": {
+    "rank": 22,
+    "change": "Free To Play",
+    "lastWeek": 75
+   },
+   "mostPlayed": {
+    "rank": 27,
+    "playingNow": 47967,
+    "peakToday": 62858
+   },
+   "genres": [
+    "动作",
+    "免费开玩"
+   ],
+   "uses": [
+    {
+     "id": "objective-zone-control",
+     "strength": "strong",
+     "basis": [
+      "标签「Hero Shooter」",
+      "标签「PvP」"
+     ]
+    },
+    {
+     "id": "role-trinity-synergy",
+     "strength": "strong",
+     "basis": [
+      "标签「Hero Shooter」"
+     ]
+    },
+    {
+     "id": "passive-regen",
+     "strength": "mid",
+     "basis": [
+      "标签「Hero Shooter」"
+     ]
+    },
+    {
+     "id": "pvp-zero-sum-duel",
+     "strength": "mid",
+     "basis": [
+      "标签「Hero Shooter」",
+      "简介或类型里的“对战”：…化的免费团队动作游戏，战场设定在光明的未来，每场对战都是一次5v5或6v6的终极乱斗。 动作 免…"
+     ]
+    },
+    {
+     "id": "seasonal-ladder-reset",
+     "strength": "weak",
+     "basis": [
+      "标签「Competitive」"
+     ]
+    },
+    {
+     "id": "kill-snowball-bounty",
+     "strength": "weak",
+     "basis": [
+      "标签「MOBA」"
+     ]
+    },
+    {
+     "id": "bounty-shutdown-sink",
+     "strength": "weak",
+     "basis": [
+      "标签「MOBA」"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 4080220,
+   "name": "EA SPORTS FC™ 27",
+   "nameZh": "",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/4080220/",
+   "topSellers": null,
+   "mostPlayed": {
+    "rank": 22,
+    "playingNow": 53151,
+    "peakToday": 60353
+   },
+   "genres": [
+    "模拟",
+    "体育"
+   ],
+   "uses": [
+    {
+     "id": "pvp-zero-sum-duel",
+     "strength": "mid",
+     "basis": [
+      "标签「PvP」",
+      "简介或类型里的“多人”：…中感受更强的掌控力。 模拟 体育 单人 多人 玩家对战 线上玩家对战 同屏/分屏玩家对战 合…"
+     ]
+    },
+    {
+     "id": "objective-zone-control",
+     "strength": "weak",
+     "basis": [
+      "标签「PvP」"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 1174180,
+   "name": "Red Dead Redemption 2",
+   "nameZh": "",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/1174180/",
+   "topSellers": {
+    "rank": 57,
+    "change": "-56% -68% $109.98 $35.20",
+    "lastWeek": 49
+   },
+   "mostPlayed": {
+    "rank": 23,
+    "playingNow": 52693,
+    "peakToday": 69476
+   },
+   "genres": [
+    "动作",
+    "冒险"
+   ],
+   "uses": [
+    {
+     "id": "tactical-time-dilation",
+     "strength": "sourced",
+     "basis": [
+      "资料补充：死亡之眼放慢时间并标记多个目标"
+     ],
+     "source": {
+      "label": "Wikipedia · Red Dead Redemption 2（Gameplay 一节）",
+      "url": "https://en.wikipedia.org/wiki/Red_Dead_Redemption_2",
+      "quote": "The player can use Dead Eye to slow down time and mark targets."
+     }
+    },
+    {
+     "id": "pvp-zero-sum-duel",
+     "strength": "weak",
+     "basis": [
+      "简介或类型里的“玩家对战”：…掠、挣扎求生。 动作 冒险 单人 多人 玩家对战 线上玩家对战 合作 在线合作 Steam 成就…"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 2406770,
+   "name": "Bodycam",
+   "nameZh": "",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/2406770/",
+   "topSellers": {
+    "rank": 24,
+    "change": "$33.32",
+    "lastWeek": 1
+   },
+   "mostPlayed": null,
+   "genres": [
+    "动作",
+    "独立",
+    "大型多人在线",
+    "模拟",
+    "策略",
+    "抢先体验"
+   ],
+   "uses": [
+    {
+     "id": "pvp-zero-sum-duel",
+     "strength": "mid",
+     "basis": [
+      "标签「PvP」",
+      "简介或类型里的“多人”：…幻引擎 5 中第一款具有真实随身摄像机视图的战术多人 FPS。近距离战斗感觉原始而响亮。每个角度、标…"
+     ]
+    },
+    {
+     "id": "objective-zone-control",
+     "strength": "weak",
+     "basis": [
+      "标签「PvP」"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 1151340,
+   "name": "Fallout 76",
+   "nameZh": "",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/1151340/",
+   "topSellers": {
+    "rank": 25,
+    "change": "-80% $39.99 $7.99",
+    "lastWeek": 21
+   },
+   "mostPlayed": null,
+   "genres": [
+    "角色扮演"
+   ],
+   "uses": [
+    {
+     "id": "hard-resource-sink",
+     "strength": "weak",
+     "basis": [
+      "标签「MMORPG」"
+     ]
+    },
+    {
+     "id": "free-market-auction",
+     "strength": "weak",
+     "basis": [
+      "标签「MMORPG」"
+     ]
+    },
+    {
+     "id": "output-rng-crit",
+     "strength": "weak",
+     "basis": [
+      "标签「RPG」"
+     ]
+    },
+    {
+     "id": "loot-tier-gacha",
+     "strength": "weak",
+     "basis": [
+      "标签「MMORPG」"
+     ]
+    },
+    {
+     "id": "pvp-zero-sum-duel",
+     "strength": "weak",
+     "basis": [
+      "简介或类型里的“玩家对战”：…胜强敌。 角色扮演 多人 大型多人在线 玩家对战 线上玩家对战 合作 在线合作 Steam 成就…"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 2868840,
+   "name": "Slay the Spire 2",
+   "nameZh": "",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/2868840/",
+   "topSellers": {
+    "rank": 72,
+    "change": "$24.99",
+    "lastWeek": 17
+   },
+   "mostPlayed": {
+    "rank": 25,
+    "playingNow": 51450,
+    "peakToday": 110632
+   },
+   "genres": [
+    "独立",
+    "策略",
+    "抢先体验"
+   ],
+   "uses": [
+    {
+     "id": "turn-based-phase-split",
+     "strength": "strong",
+     "basis": [
+      "标签「Turn-Based Combat」"
+     ]
+    },
+    {
+     "id": "deckbuilding-cycle",
+     "strength": "strong",
+     "basis": [
+      "标签「Deckbuilding」",
+      "简介或类型里的“卡牌构筑”：…ire 2 标志性Rogue-like卡牌构筑游戏回归啦！在《杀戮尖塔2》中创建独特的卡组，遭…"
+     ]
+    },
+    {
+     "id": "input-rng-draw",
+     "strength": "strong",
+     "basis": [
+      "标签「Roguelike」"
+     ]
+    },
+    {
+     "id": "permadeath-run",
+     "strength": "strong",
+     "basis": [
+      "标签「Roguelike」",
+      "标签「Roguelite」"
+     ]
+    },
+    {
+     "id": "meta-progression-unlock",
+     "strength": "mid",
+     "basis": [
+      "标签「Roguelite」",
+      "标签「Roguelike Deckbuilder」"
+     ]
+    },
+    {
+     "id": "shared-pool-draft",
+     "strength": "weak",
+     "basis": [
+      "标签「Card Battler」"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 1361210,
+   "name": "Warhammer 40,000: Darktide",
+   "nameZh": "战锤40K：暗潮",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/1361210/",
+   "topSellers": {
+    "rank": 27,
+    "change": "$39.99",
+    "lastWeek": 47
+   },
+   "mostPlayed": {
+    "rank": 97,
+    "playingNow": 14006,
+    "peakToday": 20945
+   },
+   "genres": [
+    "动作",
+    "冒险",
+    "角色扮演"
+   ],
+   "uses": [
+    {
+     "id": "role-trinity-synergy",
+     "strength": "strong",
+     "basis": [
+      "标签「Class-Based」"
+     ]
+    },
+    {
+     "id": "socket-combinatorics",
+     "strength": "weak",
+     "basis": [
+      "标签「Character Customization」"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 996580,
+   "name": "Spyro™ Reignited Trilogy",
+   "nameZh": "",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/996580/",
+   "topSellers": {
+    "rank": 28,
+    "change": "-90% $39.99 $3.99",
+    "lastWeek": 0
+   },
+   "mostPlayed": null,
+   "genres": [
+    "动作",
+    "冒险"
+   ],
+   "uses": [
+    {
+     "id": "kishotenketsu-level-arc",
+     "strength": "mid",
+     "basis": [
+      "标签「3D Platformer」",
+      "标签「Platformer」"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 322170,
+   "name": "Geometry Dash",
+   "nameZh": "",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/322170/",
+   "topSellers": null,
+   "mostPlayed": {
+    "rank": 28,
+    "playingNow": 47236,
+    "peakToday": 59051
+   },
+   "genres": [
+    "动作",
+    "独立"
+   ],
+   "uses": [
+    {
+     "id": "coyote-input-buffer",
+     "strength": "weak",
+     "basis": [
+      "标签「Precision Platformer」"
+     ]
+    },
+    {
+     "id": "socket-combinatorics",
+     "strength": "weak",
+     "basis": [
+      "标签「Character Customization」"
+     ]
+    },
+    {
+     "id": "kishotenketsu-level-arc",
+     "strength": "weak",
+     "basis": [
+      "标签「Platformer」"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 553850,
+   "name": "HELLDIVERS™ 2",
+   "nameZh": "HELLDIVERS™ 绝地潜兵2",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/553850/",
+   "topSellers": {
+    "rank": 29,
+    "change": "$39.99",
+    "lastWeek": 27
+   },
+   "mostPlayed": {
+    "rank": 51,
+    "playingNow": 27126,
+    "peakToday": 37570
+   },
+   "genres": [
+    "动作"
+   ],
+   "uses": [
+    {
+     "id": "corpse-run-tension",
+     "strength": "weak",
+     "basis": [
+      "标签「Extraction Shooter」"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 221100,
+   "name": "DayZ",
+   "nameZh": "",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/221100/",
+   "topSellers": null,
+   "mostPlayed": {
+    "rank": 29,
+    "playingNow": 45833,
+    "peakToday": 53834
+   },
+   "genres": [
+    "动作",
+    "冒险",
+    "大型多人在线"
+   ],
+   "uses": [
+    {
+     "id": "pvp-zero-sum-duel",
+     "strength": "mid",
+     "basis": [
+      "标签「PvP」",
+      "简介或类型里的“多人”：…yZ》，这是属于你的故事。 动作 冒险 大型多人在线 多人 大型多人在线 玩家对战 线上玩家…"
+     ]
+    },
+    {
+     "id": "sandbox-emergent-affordance",
+     "strength": "weak",
+     "basis": [
+      "标签「Sandbox」"
+     ]
+    },
+    {
+     "id": "objective-zone-control",
+     "strength": "weak",
+     "basis": [
+      "标签「PvP」"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 3678970,
+   "name": "TBH: Task Bar Hero",
+   "nameZh": "TBH: 塔斯克巴·英雄",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/3678970/",
+   "topSellers": null,
+   "mostPlayed": {
+    "rank": 30,
+    "playingNow": 44109,
+    "peakToday": 55592
+   },
+   "genres": [
+    "休闲",
+    "独立",
+    "角色扮演",
+    "免费开玩"
+   ],
+   "uses": [
+    {
+     "id": "loot-tier-gacha",
+     "strength": "strong",
+     "basis": [
+      "标签「Loot」",
+      "标签「Hack and Slash」"
+     ]
+    },
+    {
+     "id": "shared-pool-draft",
+     "strength": "strong",
+     "basis": [
+      "标签「Auto Battler」"
+     ]
+    },
+    {
+     "id": "exponential-multiplier-scaling",
+     "strength": "mid",
+     "basis": [
+      "标签「Idler」"
+     ]
+    },
+    {
+     "id": "interest-compound-economy",
+     "strength": "mid",
+     "basis": [
+      "标签「Idler」"
+     ]
+    },
+    {
+     "id": "free-market-auction",
+     "strength": "weak",
+     "basis": [
+      "标签「Trading」"
+     ]
+    },
+    {
+     "id": "output-rng-crit",
+     "strength": "weak",
+     "basis": [
+      "标签「RPG」"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 438100,
+   "name": "VRChat",
+   "nameZh": "",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/438100/",
+   "topSellers": {
+    "rank": 34,
+    "change": "Free To Play",
+    "lastWeek": 1
+   },
+   "mostPlayed": {
+    "rank": 31,
+    "playingNow": 42731,
+    "peakToday": 54587
+   },
+   "genres": [
+    "冒险",
+    "休闲",
+    "大型多人在线",
+    "模拟",
+    "体育",
+    "免费开玩",
+    "抢先体验"
+   ],
+   "uses": [
+    {
+     "id": "sandbox-emergent-affordance",
+     "strength": "weak",
+     "basis": [
+      "标签「Sandbox」"
+     ]
+    },
+    {
+     "id": "pvp-zero-sum-duel",
+     "strength": "weak",
+     "basis": [
+      "简介或类型里的“玩家对战”：…育 免费开玩 抢先体验 多人 大型多人在线 玩家对战 线上玩家对战 合作 在线合作 跨平台多人 完全…"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 4126040,
+   "name": "Aniimo",
+   "nameZh": "伊莫",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/4126040/",
+   "topSellers": {
+    "rank": 32,
+    "change": "Free To Play",
+    "lastWeek": 10
+   },
+   "mostPlayed": {
+    "rank": 64,
+    "playingNow": 22741,
+    "peakToday": 27638
+   },
+   "genres": [
+    "动作",
+    "冒险",
+    "大型多人在线",
+    "角色扮演",
+    "模拟",
+    "策略",
+    "免费开玩"
+   ],
+   "uses": [
+    {
+     "id": "pvp-zero-sum-duel",
+     "strength": "mid",
+     "basis": [
+      "标签「PvP」",
+      "简介或类型里的“多人”：…Aniimo 伊莫 《伊莫》是一款多人在线大世界捉宠RPG。你将在广袤的艾德尔大陆上邂…"
+     ]
+    },
+    {
+     "id": "output-rng-crit",
+     "strength": "weak",
+     "basis": [
+      "标签「RPG」"
+     ]
+    },
+    {
+     "id": "objective-zone-control",
+     "strength": "weak",
+     "basis": [
+      "标签「PvP」"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 1808500,
+   "name": "ARC Raiders",
+   "nameZh": "",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/1808500/",
+   "topSellers": {
+    "rank": 86,
+    "change": "$39.99",
+    "lastWeek": 24
+   },
+   "mostPlayed": {
+    "rank": 32,
+    "playingNow": 41745,
+    "peakToday": 54305
+   },
+   "genres": [
+    "动作"
+   ],
+   "uses": [
+    {
+     "id": "extraction-wipe",
+     "strength": "strong",
+     "basis": [
+      "标签「Extraction Shooter」",
+      "简介或类型里的“撤离”：…《ARC Raiders》是一款多人合作撤离冒险游戏，背景设定在饱受名为 ARC 的神秘机械…"
+     ]
+    },
+    {
+     "id": "pvp-zero-sum-duel",
+     "strength": "mid",
+     "basis": [
+      "标签「PvP」",
+      "简介或类型里的“多人”：…rs 《ARC Raiders》是一款多人合作撤离冒险游戏，背景设定在饱受名为 ARC 的…"
+     ]
+    },
+    {
+     "id": "deterministic-crafting-converter",
+     "strength": "weak",
+     "basis": [
+      "标签「Crafting」"
+     ]
+    },
+    {
+     "id": "objective-zone-control",
+     "strength": "weak",
+     "basis": [
+      "标签「PvP」"
+     ]
+    },
+    {
+     "id": "corpse-run-tension",
+     "strength": "weak",
+     "basis": [
+      "标签「Extraction Shooter」"
+     ]
+    },
+    {
+     "id": "meta-insurance-floor",
+     "strength": "weak",
+     "basis": [
+      "标签「Extraction Shooter」"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 3751950,
+   "name": "Assassin's Creed Black Flag Resynced",
+   "nameZh": "刺客信条：黑旗 记忆重置",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/3751950/",
+   "topSellers": {
+    "rank": 33,
+    "change": "-25% $59.99 $44.99",
+    "lastWeek": 0
+   },
+   "mostPlayed": null,
+   "genres": [
+    "动作",
+    "冒险"
+   ],
+   "uses": [
+    {
+     "id": "momentum-portal-conservation",
+     "strength": "weak",
+     "basis": [
+      "标签「Parkour」"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 227300,
+   "name": "Euro Truck Simulator 2",
+   "nameZh": "",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/227300/",
+   "topSellers": null,
+   "mostPlayed": {
+    "rank": 34,
+    "playingNow": 40130,
+    "peakToday": 47310
+   },
+   "genres": [
+    "独立",
+    "模拟"
+   ],
+   "uses": [
+    {
+     "id": "chemistry-state-engine",
+     "strength": "weak",
+     "basis": [
+      "标签「Immersive Sim」"
+     ]
+    },
+    {
+     "id": "free-market-auction",
+     "strength": "weak",
+     "basis": [
+      "标签「Economy」"
+     ]
+    },
+    {
+     "id": "sandbox-emergent-affordance",
+     "strength": "weak",
+     "basis": [
+      "标签「Immersive Sim」"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 361420,
+   "name": "ASTRONEER",
+   "nameZh": "",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/361420/",
+   "topSellers": {
+    "rank": 35,
+    "change": "-90% $29.99 $2.99",
+    "lastWeek": 0
+   },
+   "mostPlayed": null,
+   "genres": [
+    "冒险",
+    "独立"
+   ],
+   "uses": [
+    {
+     "id": "automation-belt-throughput",
+     "strength": "strong",
+     "basis": [
+      "标签「Automation」"
+     ]
+    },
+    {
+     "id": "durability-attrition",
+     "strength": "mid",
+     "basis": [
+      "标签「Open World Survival Craft」",
+      "标签「Survival」"
+     ]
+    },
+    {
+     "id": "deterministic-crafting-converter",
+     "strength": "weak",
+     "basis": [
+      "标签「Crafting」"
+     ]
+    },
+    {
+     "id": "sandbox-emergent-affordance",
+     "strength": "weak",
+     "basis": [
+      "标签「Sandbox」"
+     ]
+    },
+    {
+     "id": "corpse-run-tension",
+     "strength": "weak",
+     "basis": [
+      "标签「Open World Survival Craft」"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 1867240,
+   "name": "WARDOGS",
+   "nameZh": "",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/1867240/",
+   "topSellers": {
+    "rank": 45,
+    "change": "-20% $39.99 $31.99",
+    "lastWeek": 2
+   },
+   "mostPlayed": {
+    "rank": 35,
+    "playingNow": 38901,
+    "peakToday": 53236
+   },
+   "genres": [
+    "动作",
+    "独立",
+    "大型多人在线",
+    "模拟",
+    "抢先体验"
+   ],
+   "uses": [
+    {
+     "id": "role-trinity-synergy",
+     "strength": "strong",
+     "basis": [
+      "标签「Class-Based」"
+     ]
+    },
+    {
+     "id": "pvp-zero-sum-duel",
+     "strength": "mid",
+     "basis": [
+      "标签「PvP」",
+      "简介或类型里的“多人”：…以及建造与破坏机制等元素。 动作 独立 大型多人在线 模拟 抢先体验 多人 玩家对战 线上玩…"
+     ]
+    },
+    {
+     "id": "objective-zone-control",
+     "strength": "weak",
+     "basis": [
+      "标签「PvP」"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 4115450,
+   "name": "Phantom Blade Zero",
+   "nameZh": "影之刃零",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/4115450/",
+   "topSellers": {
+    "rank": 36,
+    "change": "$59.99",
+    "lastWeek": 12
+   },
+   "mostPlayed": {
+    "rank": 88,
+    "playingNow": 15556,
+    "peakToday": 61411
+   },
+   "genres": [
+    "动作",
+    "角色扮演"
+   ],
+   "uses": [
+    {
+     "id": "parry-deflection",
+     "strength": "mid",
+     "basis": [
+      "标签「Souls-like」"
+     ]
+    },
+    {
+     "id": "iframes-dodge-roll",
+     "strength": "mid",
+     "basis": [
+      "标签「Souls-like」"
+     ]
+    },
+    {
+     "id": "commitment-animation",
+     "strength": "mid",
+     "basis": [
+      "标签「Souls-like」"
+     ]
+    },
+    {
+     "id": "telegraphed-windup",
+     "strength": "mid",
+     "basis": [
+      "标签「Souls-like」"
+     ]
+    },
+    {
+     "id": "stamina-commitment",
+     "strength": "mid",
+     "basis": [
+      "标签「Souls-like」"
+     ]
+    },
+    {
+     "id": "attrition-checkpoint",
+     "strength": "mid",
+     "basis": [
+      "标签「Souls-like」"
+     ]
+    },
+    {
+     "id": "corpse-run-tension",
+     "strength": "mid",
+     "basis": [
+      "标签「Souls-like」"
+     ]
+    },
+    {
+     "id": "posture-gauge",
+     "strength": "weak",
+     "basis": [
+      "标签「Souls-like」"
+     ]
+    },
+    {
+     "id": "output-rng-crit",
+     "strength": "weak",
+     "basis": [
+      "标签「RPG」"
+     ]
+    },
+    {
+     "id": "loot-tier-gacha",
+     "strength": "weak",
+     "basis": [
+      "标签「Hack and Slash」"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 108600,
+   "name": "Project Zomboid",
+   "nameZh": "",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/108600/",
+   "topSellers": {
+    "rank": 54,
+    "change": "$24.99",
+    "lastWeek": 0
+   },
+   "mostPlayed": {
+    "rank": 36,
+    "playingNow": 37131,
+    "peakToday": 51626
+   },
+   "genres": [
+    "独立",
+    "角色扮演",
+    "模拟",
+    "抢先体验"
+   ],
+   "uses": [
+    {
+     "id": "durability-attrition",
+     "strength": "mid",
+     "basis": [
+      "标签「Open World Survival Craft」",
+      "标签「Survival」"
+     ]
+    },
+    {
+     "id": "deterministic-crafting-converter",
+     "strength": "weak",
+     "basis": [
+      "标签「Crafting」"
+     ]
+    },
+    {
+     "id": "output-rng-crit",
+     "strength": "weak",
+     "basis": [
+      "标签「RPG」"
+     ]
+    },
+    {
+     "id": "sandbox-emergent-affordance",
+     "strength": "weak",
+     "basis": [
+      "标签「Sandbox」"
+     ]
+    },
+    {
+     "id": "corpse-run-tension",
+     "strength": "weak",
+     "basis": [
+      "标签「Open World Survival Craft」"
+     ]
+    },
+    {
+     "id": "pvp-zero-sum-duel",
+     "strength": "weak",
+     "basis": [
+      "简介或类型里的“玩家对战”：…独立 角色扮演 模拟 抢先体验 单人 多人 玩家对战 线上玩家对战 合作 在线合作 同屏/分屏合作…"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 1752080,
+   "name": "HUNGER",
+   "nameZh": "",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/1752080/",
+   "topSellers": {
+    "rank": 37,
+    "change": "-10% $39.95 $35.95",
+    "lastWeek": 0
+   },
+   "mostPlayed": null,
+   "genres": [
+    "动作",
+    "角色扮演",
+    "抢先体验"
+   ],
+   "uses": [
+    {
+     "id": "loot-tier-gacha",
+     "strength": "strong",
+     "basis": [
+      "标签「Looter Shooter」"
+     ]
+    },
+    {
+     "id": "objective-zone-control",
+     "strength": "strong",
+     "basis": [
+      "标签「Hero Shooter」",
+      "标签「PvP」"
+     ]
+    },
+    {
+     "id": "role-trinity-synergy",
+     "strength": "strong",
+     "basis": [
+      "标签「Hero Shooter」"
+     ]
+    },
+    {
+     "id": "passive-regen",
+     "strength": "mid",
+     "basis": [
+      "标签「Hero Shooter」"
+     ]
+    },
+    {
+     "id": "pvp-zero-sum-duel",
+     "strength": "mid",
+     "basis": [
+      "标签「PvP」",
+      "简介或类型里的“多人”：…并取得胜利。 动作 角色扮演 抢先体验 多人 玩家对战 线上玩家对战 合作 在线合作…"
+     ]
+    },
+    {
+     "id": "hard-resource-sink",
+     "strength": "weak",
+     "basis": [
+      "标签「Looter Shooter」"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 2300320,
+   "name": "Farming Simulator 25",
+   "nameZh": "",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/2300320/",
+   "topSellers": null,
+   "mostPlayed": {
+    "rank": 37,
+    "playingNow": 36268,
+    "peakToday": 44136
+   },
+   "genres": [
+    "模拟"
+   ],
+   "uses": [
+    {
+     "id": "interest-compound-economy",
+     "strength": "mid",
+     "basis": [
+      "标签「Farming Sim」"
+     ]
+    },
+    {
+     "id": "chemistry-state-engine",
+     "strength": "weak",
+     "basis": [
+      "标签「Immersive Sim」"
+     ]
+    },
+    {
+     "id": "free-market-auction",
+     "strength": "weak",
+     "basis": [
+      "标签「Economy」"
+     ]
+    },
+    {
+     "id": "sandbox-emergent-affordance",
+     "strength": "weak",
+     "basis": [
+      "标签「Building」"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 2246340,
+   "name": "Monster Hunter Wilds",
+   "nameZh": "",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/2246340/",
+   "topSellers": {
+    "rank": 38,
+    "change": "-25% $39.99 $29.99",
+    "lastWeek": 0
+   },
+   "mostPlayed": {
+    "rank": 87,
+    "playingNow": 15557,
+    "peakToday": 35466
+   },
+   "genres": [
+    "动作",
+    "冒险",
+    "角色扮演"
+   ],
+   "uses": [
+    {
+     "id": "part-break-stagger",
+     "strength": "strong",
+     "basis": [
+      "标签「Hunting」",
+      "简介或类型里的“Monster”：…Monster Hunter Wilds 狂野凶猛的…"
+     ]
+    },
+    {
+     "id": "socket-combinatorics",
+     "strength": "weak",
+     "basis": [
+      "标签「Character Customization」"
+     ]
+    },
+    {
+     "id": "output-rng-crit",
+     "strength": "weak",
+     "basis": [
+      "标签「RPG」"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 413150,
+   "name": "Stardew Valley",
+   "nameZh": "",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/413150/",
+   "topSellers": null,
+   "mostPlayed": {
+    "rank": 38,
+    "playingNow": 35236,
+    "peakToday": 64803
+   },
+   "genres": [
+    "独立",
+    "角色扮演",
+    "模拟"
+   ],
+   "uses": [
+    {
+     "id": "interest-compound-economy",
+     "strength": "mid",
+     "basis": [
+      "标签「Farming Sim」"
+     ]
+    },
+    {
+     "id": "deterministic-crafting-converter",
+     "strength": "weak",
+     "basis": [
+      "标签「Crafting」"
+     ]
+    },
+    {
+     "id": "output-rng-crit",
+     "strength": "weak",
+     "basis": [
+      "标签「RPG」"
+     ]
+    },
+    {
+     "id": "sandbox-emergent-affordance",
+     "strength": "weak",
+     "basis": [
+      "标签「Sandbox」"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 1374490,
+   "name": "RuneScape: Dragonwilds",
+   "nameZh": "RuneScape: Dragonwilds 符文世界：龙之荒野",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/1374490/",
+   "topSellers": {
+    "rank": 39,
+    "change": "-30% $29.99 $20.99",
+    "lastWeek": 0
+   },
+   "mostPlayed": null,
+   "genres": [
+    "动作",
+    "冒险",
+    "角色扮演"
+   ],
+   "uses": [
+    {
+     "id": "durability-attrition",
+     "strength": "mid",
+     "basis": [
+      "标签「Open World Survival Craft」",
+      "标签「Survival」"
+     ]
+    },
+    {
+     "id": "deterministic-crafting-converter",
+     "strength": "weak",
+     "basis": [
+      "标签「Crafting」"
+     ]
+    },
+    {
+     "id": "output-rng-crit",
+     "strength": "weak",
+     "basis": [
+      "标签「RPG」"
+     ]
+    },
+    {
+     "id": "sandbox-emergent-affordance",
+     "strength": "weak",
+     "basis": [
+      "标签「Building」"
+     ]
+    },
+    {
+     "id": "corpse-run-tension",
+     "strength": "weak",
+     "basis": [
+      "标签「Open World Survival Craft」"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 1086940,
+   "name": "Baldur's Gate 3",
+   "nameZh": "博德之门3",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/1086940/",
+   "topSellers": {
+    "rank": 82,
+    "change": "$59.99",
+    "lastWeek": 66
+   },
+   "mostPlayed": {
+    "rank": 39,
+    "playingNow": 35224,
+    "peakToday": 52167
+   },
+   "genres": [
+    "冒险",
+    "角色扮演",
+    "策略"
+   ],
+   "uses": [
+    {
+     "id": "turn-based-phase-split",
+     "strength": "strong",
+     "basis": [
+      "标签「Turn-Based Combat」"
+     ]
+    },
+    {
+     "id": "role-trinity-synergy",
+     "strength": "strong",
+     "basis": [
+      "标签「Class-Based」"
+     ]
+    },
+    {
+     "id": "socket-combinatorics",
+     "strength": "weak",
+     "basis": [
+      "标签「Character Customization」"
+     ]
+    },
+    {
+     "id": "output-rng-crit",
+     "strength": "weak",
+     "basis": [
+      "标签「RPG」"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 7670,
+   "name": "BioShock™ (2007)",
+   "nameZh": "",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/7670/",
+   "topSellers": {
+    "rank": 40,
+    "change": "-80% $19.99 $4.00",
+    "lastWeek": 0
+   },
+   "mostPlayed": null,
+   "genres": [
+    "动作",
+    "角色扮演"
+   ],
+   "uses": [
+    {
+     "id": "output-rng-crit",
+     "strength": "weak",
+     "basis": [
+      "标签「RPG」"
+     ]
+    },
+    {
+     "id": "oxygen-depth-tether",
+     "strength": "weak",
+     "basis": [
+      "标签「Underwater」"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 394360,
+   "name": "Hearts of Iron IV",
+   "nameZh": "",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/394360/",
+   "topSellers": null,
+   "mostPlayed": {
+    "rank": 40,
+    "playingNow": 32666,
+    "peakToday": 38164
+   },
+   "genres": [
+    "模拟",
+    "策略"
+   ],
+   "uses": [
+    {
+     "id": "fog-of-war-vision",
+     "strength": "mid",
+     "basis": [
+      "标签「RTS」"
+     ]
+    },
+    {
+     "id": "sandbox-emergent-affordance",
+     "strength": "weak",
+     "basis": [
+      "标签「Sandbox」"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 39210,
+   "name": "FINAL FANTASY XIV Online",
+   "nameZh": "",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/39210/",
+   "topSellers": {
+    "rank": 41,
+    "change": "$19.99",
+    "lastWeek": 2
+   },
+   "mostPlayed": {
+    "rank": 83,
+    "playingNow": 16578,
+    "peakToday": 21670
+   },
+   "genres": [
+    "大型多人在线",
+    "角色扮演"
+   ],
+   "uses": [
+    {
+     "id": "role-trinity-synergy",
+     "strength": "sourced",
+     "basis": [
+      "资料补充：职业指南把战斗职业分成坦克、治疗和输出三类"
+     ],
+     "source": {
+      "label": "FINAL FANTASY XIV 官方职业指南",
+      "url": "https://na.finalfantasyxiv.com/jobguide/battle/",
+      "quote": "\"High in HP and trained in defense\" … \"to mend wounded companions\" … \"Melee DPS\", \"Physical Ranged DPS\", and \"Magical Ranged DPS\""
+     }
+    },
+    {
+     "id": "socket-combinatorics",
+     "strength": "weak",
+     "basis": [
+      "标签「Character Customization」"
+     ]
+    },
+    {
+     "id": "hard-resource-sink",
+     "strength": "weak",
+     "basis": [
+      "标签「MMORPG」"
+     ]
+    },
+    {
+     "id": "deterministic-crafting-converter",
+     "strength": "weak",
+     "basis": [
+      "标签「Crafting」"
+     ]
+    },
+    {
+     "id": "free-market-auction",
+     "strength": "weak",
+     "basis": [
+      "标签「MMORPG」"
+     ]
+    },
+    {
+     "id": "output-rng-crit",
+     "strength": "weak",
+     "basis": [
+      "标签「RPG」"
+     ]
+    },
+    {
+     "id": "loot-tier-gacha",
+     "strength": "weak",
+     "basis": [
+      "标签「MMORPG」"
+     ]
+    },
+    {
+     "id": "pvp-zero-sum-duel",
+     "strength": "weak",
+     "basis": [
+      "简介或类型里的“玩家对战”：…人在线 角色扮演 单人 多人 大型多人在线 玩家对战 线上玩家对战 合作 在线合作 跨平台多人 可调…"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 1818450,
+   "name": "STALZONE",
+   "nameZh": "",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/1818450/",
+   "topSellers": null,
+   "mostPlayed": {
+    "rank": 41,
+    "playingNow": 31647,
+    "peakToday": 36082
+   },
+   "genres": [
+    "动作",
+    "大型多人在线",
+    "角色扮演",
+    "免费开玩"
+   ],
+   "uses": [
+    {
+     "id": "extraction-wipe",
+     "strength": "strong",
+     "basis": [
+      "标签「Extraction Shooter」",
+      "简介或类型里的“撤离”：…《STALZONE》是一款让你「不必重头来过」的撤离类射击游戏——也是唯一一款，诚挚邀请你前来探索这…"
+     ]
+    },
+    {
+     "id": "pvp-zero-sum-duel",
+     "strength": "mid",
+     "basis": [
+      "标签「PvP」",
+      "简介或类型里的“多人”：…范围将直接决定你周遭的危险程度。 动作 大型多人在线 角色扮演 免费开玩 多人 大型多人在线…"
+     ]
+    },
+    {
+     "id": "hard-resource-sink",
+     "strength": "weak",
+     "basis": [
+      "标签「MMORPG」"
+     ]
+    },
+    {
+     "id": "free-market-auction",
+     "strength": "weak",
+     "basis": [
+      "标签「MMORPG」"
+     ]
+    },
+    {
+     "id": "loot-tier-gacha",
+     "strength": "weak",
+     "basis": [
+      "标签「MMORPG」"
+     ]
+    },
+    {
+     "id": "objective-zone-control",
+     "strength": "weak",
+     "basis": [
+      "标签「PvP」"
+     ]
+    },
+    {
+     "id": "corpse-run-tension",
+     "strength": "weak",
+     "basis": [
+      "标签「Extraction Shooter」"
+     ]
+    },
+    {
+     "id": "meta-insurance-floor",
+     "strength": "weak",
+     "basis": [
+      "标签「Extraction Shooter」"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 2870790,
+   "name": "Dumpster Gang",
+   "nameZh": "浣熊模拟器 / Dumpster Gang",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/2870790/",
+   "topSellers": {
+    "rank": 42,
+    "change": "-15% $9.99 $8.49",
+    "lastWeek": 0
+   },
+   "mostPlayed": null,
+   "genres": [
+    "动作",
+    "休闲",
+    "独立",
+    "模拟"
+   ],
+   "uses": [
+    {
+     "id": "loot-tier-gacha",
+     "strength": "strong",
+     "basis": [
+      "标签「Loot」"
+     ]
+    },
+    {
+     "id": "socket-combinatorics",
+     "strength": "weak",
+     "basis": [
+      "标签「Character Customization」"
+     ]
+    },
+    {
+     "id": "sandbox-emergent-affordance",
+     "strength": "weak",
+     "basis": [
+      "标签「Sandbox」"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 2507950,
+   "name": "Delta Force",
+   "nameZh": "三角洲行动 ",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/2507950/",
+   "topSellers": null,
+   "mostPlayed": {
+    "rank": 43,
+    "playingNow": 30610,
+    "peakToday": 85140
+   },
+   "genres": [
+    "动作",
+    "冒险",
+    "大型多人在线",
+    "免费开玩"
+   ],
+   "uses": [
+    {
+     "id": "objective-zone-control",
+     "strength": "strong",
+     "basis": [
+      "标签「Hero Shooter」",
+      "标签「PvP」"
+     ]
+    },
+    {
+     "id": "extraction-wipe",
+     "strength": "strong",
+     "basis": [
+      "标签「Extraction Shooter」"
+     ]
+    },
+    {
+     "id": "role-trinity-synergy",
+     "strength": "strong",
+     "basis": [
+      "标签「Hero Shooter」"
+     ]
+    },
+    {
+     "id": "pvp-zero-sum-duel",
+     "strength": "mid",
+     "basis": [
+      "标签「PvP」",
+      "简介或类型里的“多人”：…一代战术射击品质标杆游戏。 动作 冒险 大型多人在线 免费开玩 单人 多人 大型多人在线 玩…"
+     ]
+    },
+    {
+     "id": "corpse-run-tension",
+     "strength": "weak",
+     "basis": [
+      "标签「Extraction Shooter」"
+     ]
+    },
+    {
+     "id": "meta-insurance-floor",
+     "strength": "weak",
+     "basis": [
+      "标签「Extraction Shooter」"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 3768760,
+   "name": "007 First Light",
+   "nameZh": "007 初露锋芒",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/3768760/",
+   "topSellers": {
+    "rank": 44,
+    "change": "-50% $79.99 $39.99",
+    "lastWeek": 31
+   },
+   "mostPlayed": null,
+   "genres": [
+    "动作",
+    "冒险"
+   ],
+   "uses": []
+  },
+  {
+   "appId": 892970,
+   "name": "Valheim",
+   "nameZh": "Valheim: 英灵神殿",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/892970/",
+   "topSellers": null,
+   "mostPlayed": {
+    "rank": 45,
+    "playingNow": 29969,
+    "peakToday": 44589
+   },
+   "genres": [
+    "动作",
+    "冒险",
+    "独立",
+    "角色扮演"
+   ],
+   "uses": [
+    {
+     "id": "corpse-run-tension",
+     "strength": "sourced",
+     "basis": [
+      "资料补充：死后装备留在墓碑里，要跑回去取"
+     ],
+     "source": {
+      "label": "Valheim Wiki · Death",
+      "url": "https://valheim.fandom.com/wiki/Death",
+      "quote": "The tombstone contains all of the player equipment and is accessible by anyone who finds it."
+     }
+    },
+    {
+     "id": "input-rng-draw",
+     "strength": "strong",
+     "basis": [
+      "简介或类型里的“程序生成”：…作的探索生存游戏，背景设定在一个受维京文化启发、程序生成的神话世界中。战斗、建造并征服你的旅程，谱写一段…"
+     ]
+    },
+    {
+     "id": "durability-attrition",
+     "strength": "mid",
+     "basis": [
+      "标签「Open World Survival Craft」",
+      "标签「Survival」"
+     ]
+    },
+    {
+     "id": "deterministic-crafting-converter",
+     "strength": "weak",
+     "basis": [
+      "标签「Crafting」"
+     ]
+    },
+    {
+     "id": "sandbox-emergent-affordance",
+     "strength": "weak",
+     "basis": [
+      "标签「Building」"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 252950,
+   "name": "Rocket League®",
+   "nameZh": "",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/252950/",
+   "topSellers": null,
+   "mostPlayed": {
+    "rank": 46,
+    "playingNow": 28777,
+    "peakToday": 29743
+   },
+   "genres": [
+    "动作",
+    "独立",
+    "竞速",
+    "体育"
+   ],
+   "uses": [
+    {
+     "id": "pvp-zero-sum-duel",
+     "strength": "mid",
+     "basis": [
+      "标签「Competitive」",
+      "简介或类型里的“多人”：…a f 动作 独立 竞速 体育 单人 多人 玩家对战 线上玩家对战 同屏/分屏玩家对战 合…"
+     ]
+    },
+    {
+     "id": "seasonal-ladder-reset",
+     "strength": "weak",
+     "basis": [
+      "标签「Competitive」"
+     ]
+    },
+    {
+     "id": "rubber-banding-comeback",
+     "strength": "weak",
+     "basis": [
+      "标签「Racing」"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 1962663,
+   "name": "Call of Duty®: Warzone™",
+   "nameZh": "使命召唤®：战争地带™",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/1962663/",
+   "topSellers": {
+    "rank": 47,
+    "change": "Free To Play",
+    "lastWeek": 0
+   },
+   "mostPlayed": null,
+   "genres": [
+    "动作",
+    "免费开玩"
+   ],
+   "uses": [
+    {
+     "id": "shrinking-zone",
+     "strength": "strong",
+     "basis": [
+      "标签「Battle Royale」"
+     ]
+    },
+    {
+     "id": "pvp-zero-sum-duel",
+     "strength": "mid",
+     "basis": [
+      "标签「Battle Royale」",
+      "简介或类型里的“竞技”：…唤®：战争地带™》，这是一个免费畅玩、规模庞大的竞技场。 动作 免费开玩 单人 多人 玩家对…"
+     ]
+    },
+    {
+     "id": "objective-zone-control",
+     "strength": "weak",
+     "basis": [
+      "标签「PvP」"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 292030,
+   "name": "The Witcher 3: Wild Hunt — Remastered",
+   "nameZh": "巫师3：狂猎 — 重制版",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/292030/",
+   "topSellers": null,
+   "mostPlayed": {
+    "rank": 47,
+    "playingNow": 28537,
+    "peakToday": 36536
+   },
+   "genres": [
+    "角色扮演"
+   ],
+   "uses": [
+    {
+     "id": "output-rng-crit",
+     "strength": "weak",
+     "basis": [
+      "标签「RPG」"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 1478500,
+   "name": "Big Walk",
+   "nameZh": "",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/1478500/",
+   "topSellers": {
+    "rank": 48,
+    "change": "-25% $19.99 $14.99",
+    "lastWeek": 0
+   },
+   "mostPlayed": null,
+   "genres": [
+    "冒险"
+   ],
+   "uses": [
+    {
+     "id": "chemistry-state-engine",
+     "strength": "weak",
+     "basis": [
+      "标签「Immersive Sim」"
+     ]
+    },
+    {
+     "id": "knowledge-gate-metroidbrainia",
+     "strength": "weak",
+     "basis": [
+      "标签「Puzzle」"
+     ]
+    },
+    {
+     "id": "sandbox-emergent-affordance",
+     "strength": "weak",
+     "basis": [
+      "标签「Sandbox」"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 250900,
+   "name": "The Binding of Isaac: Rebirth",
+   "nameZh": "",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/250900/",
+   "topSellers": null,
+   "mostPlayed": {
+    "rank": 48,
+    "playingNow": 28433,
+    "peakToday": 33299
+   },
+   "genres": [
+    "动作"
+   ],
+   "uses": [
+    {
+     "id": "input-rng-draw",
+     "strength": "strong",
+     "basis": [
+      "标签「Roguelike」",
+      "简介或类型里的“randomly generated”：…of Isaac: Rebirth is a randomly generated action RPG shooter with…"
+     ]
+    },
+    {
+     "id": "permadeath-run",
+     "strength": "strong",
+     "basis": [
+      "标签「Roguelike」",
+      "标签「Roguelite」"
+     ]
+    },
+    {
+     "id": "meta-progression-unlock",
+     "strength": "mid",
+     "basis": [
+      "标签「Roguelite」"
+     ]
+    },
+    {
+     "id": "loot-tier-gacha",
+     "strength": "weak",
+     "basis": [
+      "标签「Dungeon Crawler」"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 5279840,
+   "name": "SCRAPSCRAP",
+   "nameZh": "哐哐拆 （SCRAPSCRAP）",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/5279840/",
+   "topSellers": {
+    "rank": 49,
+    "change": "-20% $7.99 $6.39",
+    "lastWeek": 0
+   },
+   "mostPlayed": null,
+   "genres": [
+    "模拟"
+   ],
+   "uses": [
+    {
+     "id": "automation-belt-throughput",
+     "strength": "strong",
+     "basis": [
+      "标签「Automation」"
+     ]
+    },
+    {
+     "id": "exponential-multiplier-scaling",
+     "strength": "mid",
+     "basis": [
+      "标签「Incremental」"
+     ]
+    },
+    {
+     "id": "interest-compound-economy",
+     "strength": "mid",
+     "basis": [
+      "标签「Incremental」"
+     ]
+    },
+    {
+     "id": "hard-resource-sink",
+     "strength": "mid",
+     "basis": [
+      "简介或类型里的“回收”：…来清理人类全部垃圾的孤独机器人。将垃圾逐件拆解，回收再造为工具、升级和一整支机器人助手队伍。在这款基…"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 1623730,
+   "name": "Palworld",
+   "nameZh": "Palworld / 幻兽帕鲁",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/1623730/",
+   "topSellers": {
+    "rank": 51,
+    "change": "-30% $29.99 $20.99",
+    "lastWeek": 0
+   },
+   "mostPlayed": {
+    "rank": 49,
+    "playingNow": 28178,
+    "peakToday": 49738
+   },
+   "genres": [
+    "动作",
+    "冒险",
+    "独立",
+    "角色扮演"
+   ],
+   "uses": [
+    {
+     "id": "automation-belt-throughput",
+     "strength": "strong",
+     "basis": [
+      "标签「Automation」"
+     ]
+    },
+    {
+     "id": "durability-attrition",
+     "strength": "mid",
+     "basis": [
+      "标签「Open World Survival Craft」",
+      "标签「Survival」"
+     ]
+    },
+    {
+     "id": "deterministic-crafting-converter",
+     "strength": "weak",
+     "basis": [
+      "标签「Crafting」"
+     ]
+    },
+    {
+     "id": "output-rng-crit",
+     "strength": "weak",
+     "basis": [
+      "标签「RPG」"
+     ]
+    },
+    {
+     "id": "sandbox-emergent-affordance",
+     "strength": "weak",
+     "basis": [
+      "标签「Sandbox」"
+     ]
+    },
+    {
+     "id": "corpse-run-tension",
+     "strength": "weak",
+     "basis": [
+      "标签「Open World Survival Craft」"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 216150,
+   "name": "MapleStory",
+   "nameZh": "",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/216150/",
+   "topSellers": {
+    "rank": 50,
+    "change": "Free To Play",
+    "lastWeek": 39
+   },
+   "mostPlayed": null,
+   "genres": [
+    "动作",
+    "冒险",
+    "休闲",
+    "大型多人在线",
+    "角色扮演",
+    "免费开玩"
+   ],
+   "uses": [
+    {
+     "id": "loot-tier-gacha",
+     "strength": "strong",
+     "basis": [
+      "标签「Loot」",
+      "标签「MMORPG」"
+     ]
+    },
+    {
+     "id": "pvp-zero-sum-duel",
+     "strength": "mid",
+     "basis": [
+      "标签「PvP」",
+      "简介或类型里的“多人”：…for free. 动作 冒险 休闲 大型多人在线 角色扮演 免费开玩 单人 多人 大型多…"
+     ]
+    },
+    {
+     "id": "socket-combinatorics",
+     "strength": "weak",
+     "basis": [
+      "标签「Character Customization」"
+     ]
+    },
+    {
+     "id": "hard-resource-sink",
+     "strength": "weak",
+     "basis": [
+      "标签「MMORPG」"
+     ]
+    },
+    {
+     "id": "free-market-auction",
+     "strength": "weak",
+     "basis": [
+      "标签「MMORPG」"
+     ]
+    },
+    {
+     "id": "kishotenketsu-level-arc",
+     "strength": "weak",
+     "basis": [
+      "标签「Platformer」"
+     ]
+    },
+    {
+     "id": "objective-zone-control",
+     "strength": "weak",
+     "basis": [
+      "标签「PvP」"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 4000,
+   "name": "Garry's Mod",
+   "nameZh": "",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/4000/",
+   "topSellers": null,
+   "mostPlayed": {
+    "rank": 50,
+    "playingNow": 27455,
+    "peakToday": 34564
+   },
+   "genres": [
+    "休闲",
+    "独立",
+    "模拟"
+   ],
+   "uses": [
+    {
+     "id": "sandbox-emergent-affordance",
+     "strength": "strong",
+     "basis": [
+      "简介或类型里的“physics sandbox”：…d Garry's Mod is a physics sandbox. There aren't any prede…",
+      "标签「Sandbox」"
+     ]
+    },
+    {
+     "id": "pvp-zero-sum-duel",
+     "strength": "weak",
+     "basis": [
+      "简介或类型里的“玩家对战”：…lay. 休闲 独立 模拟 单人 多人 玩家对战 线上玩家对战 局域网玩家对战 合作 在线合作…"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 552990,
+   "name": "World of Warships",
+   "nameZh": "",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/552990/",
+   "topSellers": {
+    "rank": 52,
+    "change": "Free To Play",
+    "lastWeek": 0
+   },
+   "mostPlayed": null,
+   "genres": [
+    "动作",
+    "休闲",
+    "大型多人在线",
+    "角色扮演",
+    "模拟",
+    "体育",
+    "策略",
+    "免费开玩"
+   ],
+   "uses": [
+    {
+     "id": "pvp-zero-sum-duel",
+     "strength": "mid",
+     "basis": [
+      "标签「PvP」",
+      "简介或类型里的“多人”：…其他玩家在战斗中并肩作战！ 动作 休闲 大型多人在线 角色扮演 模拟 体育 策略 免费开玩…"
+     ]
+    },
+    {
+     "id": "objective-zone-control",
+     "strength": "weak",
+     "basis": [
+      "标签「PvP」"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 489830,
+   "name": "The Elder Scrolls V: Skyrim Special Edition",
+   "nameZh": "",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/489830/",
+   "topSellers": null,
+   "mostPlayed": {
+    "rank": 52,
+    "playingNow": 27014,
+    "peakToday": 36319
+   },
+   "genres": [
+    "角色扮演"
+   ],
+   "uses": [
+    {
+     "id": "socket-combinatorics",
+     "strength": "weak",
+     "basis": [
+      "标签「Character Customization」"
+     ]
+    },
+    {
+     "id": "output-rng-crit",
+     "strength": "weak",
+     "basis": [
+      "标签「RPG」"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 2186680,
+   "name": "Warhammer 40,000: Rogue Trader",
+   "nameZh": "Warhammer 40,000: 行商浪人",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/2186680/",
+   "topSellers": {
+    "rank": 53,
+    "change": "-75% $49.99 $12.49",
+    "lastWeek": 0
+   },
+   "mostPlayed": {
+    "rank": 96,
+    "playingNow": 14298,
+    "peakToday": 17661
+   },
+   "genres": [
+    "动作",
+    "冒险",
+    "独立",
+    "角色扮演",
+    "策略"
+   ],
+   "uses": [
+    {
+     "id": "turn-based-phase-split",
+     "strength": "strong",
+     "basis": [
+      "标签「Turn-Based Strategy」"
+     ]
+    },
+    {
+     "id": "socket-combinatorics",
+     "strength": "weak",
+     "basis": [
+      "标签「Character Customization」"
+     ]
+    },
+    {
+     "id": "output-rng-crit",
+     "strength": "weak",
+     "basis": [
+      "标签「RPG」"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 1222670,
+   "name": "The Sims™ 4",
+   "nameZh": "",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/1222670/",
+   "topSellers": null,
+   "mostPlayed": {
+    "rank": 53,
+    "playingNow": 26800,
+    "peakToday": 33264
+   },
+   "genres": [
+    "冒险",
+    "休闲",
+    "模拟",
+    "免费开玩"
+   ],
+   "uses": [
+    {
+     "id": "socket-combinatorics",
+     "strength": "weak",
+     "basis": [
+      "标签「Character Customization」"
+     ]
+    },
+    {
+     "id": "sandbox-emergent-affordance",
+     "strength": "weak",
+     "basis": [
+      "标签「Building」"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 261550,
+   "name": "Mount Blade II: Bannerlord",
+   "nameZh": "Mount & Blade II: Bannerlord",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/261550/",
+   "topSellers": {
+    "rank": 85,
+    "change": "-60% $49.99 $19.99",
+    "lastWeek": 0
+   },
+   "mostPlayed": {
+    "rank": 54,
+    "playingNow": 25753,
+    "peakToday": 40323
+   },
+   "genres": [
+    "动作",
+    "独立",
+    "角色扮演",
+    "模拟",
+    "策略"
+   ],
+   "uses": [
+    {
+     "id": "socket-combinatorics",
+     "strength": "weak",
+     "basis": [
+      "标签「Character Customization」"
+     ]
+    },
+    {
+     "id": "output-rng-crit",
+     "strength": "weak",
+     "basis": [
+      "标签「RPG」"
+     ]
+    },
+    {
+     "id": "sandbox-emergent-affordance",
+     "strength": "weak",
+     "basis": [
+      "标签「Sandbox」"
+     ]
+    },
+    {
+     "id": "pvp-zero-sum-duel",
+     "strength": "weak",
+     "basis": [
+      "简介或类型里的“玩家对战”：…作 独立 角色扮演 模拟 策略 单人 多人 玩家对战 线上玩家对战 Steam 成就 Steam 集…"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 4078430,
+   "name": "STAR WARS: Galactic Racer™",
+   "nameZh": "星球大战：银河赛车手™",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/4078430/",
+   "topSellers": {
+    "rank": 55,
+    "change": "-30% $79.99 $55.99",
+    "lastWeek": 38
+   },
+   "mostPlayed": null,
+   "genres": [
+    "动作",
+    "冒险",
+    "竞速",
+    "模拟",
+    "体育"
+   ],
+   "uses": [
+    {
+     "id": "input-rng-draw",
+     "strength": "strong",
+     "basis": [
+      "标签「Roguelike」"
+     ]
+    },
+    {
+     "id": "permadeath-run",
+     "strength": "strong",
+     "basis": [
+      "标签「Roguelike」"
+     ]
+    },
+    {
+     "id": "pvp-zero-sum-duel",
+     "strength": "mid",
+     "basis": [
+      "标签「Competitive」",
+      "简介或类型里的“多人”：…。 动作 冒险 竞速 模拟 体育 单人 多人 玩家对战 线上玩家对战 跨平台多人 Steam…"
+     ]
+    },
+    {
+     "id": "objective-zone-control",
+     "strength": "weak",
+     "basis": [
+      "标签「PvP」"
+     ]
+    },
+    {
+     "id": "seasonal-ladder-reset",
+     "strength": "weak",
+     "basis": [
+      "标签「Competitive」"
+     ]
+    },
+    {
+     "id": "rubber-banding-comeback",
+     "strength": "weak",
+     "basis": [
+      "标签「Racing」"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 294100,
+   "name": "RimWorld",
+   "nameZh": "边缘世界 RimWorld",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/294100/",
+   "topSellers": null,
+   "mostPlayed": {
+    "rank": 55,
+    "playingNow": 25334,
+    "peakToday": 30728
+   },
+   "genres": [
+    "独立",
+    "模拟",
+    "策略"
+   ],
+   "uses": [
+    {
+     "id": "input-rng-draw",
+     "strength": "strong",
+     "basis": [
+      "标签「Procedural Generation」"
+     ]
+    },
+    {
+     "id": "ai-director-pacing",
+     "strength": "strong",
+     "basis": [
+      "简介或类型里的“故事讲述者”：…边缘世界 RimWorld 由聪明的人工智能故事讲述者驱动的科幻殖民地模拟电脑游戏。通过模拟心理学、生…"
+     ]
+    },
+    {
+     "id": "sandbox-emergent-affordance",
+     "strength": "weak",
+     "basis": [
+      "标签「Sandbox」"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 1799840,
+   "name": "Queen's Domain",
+   "nameZh": "Queen’s Domain | 女王魔域",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/1799840/",
+   "topSellers": {
+    "rank": 56,
+    "change": "-20% $19.99 $15.99",
+    "lastWeek": 11
+   },
+   "mostPlayed": null,
+   "genres": [
+    "动作",
+    "冒险",
+    "独立",
+    "角色扮演"
+   ],
+   "uses": [
+    {
+     "id": "loot-tier-gacha",
+     "strength": "strong",
+     "basis": [
+      "标签「Loot」",
+      "标签「Dungeon Crawler」"
+     ]
+    },
+    {
+     "id": "ability-gate-metroidvania",
+     "strength": "strong",
+     "basis": [
+      "标签「Metroidvania」"
+     ]
+    },
+    {
+     "id": "parry-deflection",
+     "strength": "mid",
+     "basis": [
+      "标签「Souls-like」"
+     ]
+    },
+    {
+     "id": "iframes-dodge-roll",
+     "strength": "mid",
+     "basis": [
+      "标签「Souls-like」"
+     ]
+    },
+    {
+     "id": "commitment-animation",
+     "strength": "mid",
+     "basis": [
+      "标签「Souls-like」"
+     ]
+    },
+    {
+     "id": "telegraphed-windup",
+     "strength": "mid",
+     "basis": [
+      "标签「Souls-like」"
+     ]
+    },
+    {
+     "id": "stamina-commitment",
+     "strength": "mid",
+     "basis": [
+      "标签「Souls-like」"
+     ]
+    },
+    {
+     "id": "attrition-checkpoint",
+     "strength": "mid",
+     "basis": [
+      "标签「Souls-like」"
+     ]
+    },
+    {
+     "id": "corpse-run-tension",
+     "strength": "mid",
+     "basis": [
+      "标签「Souls-like」"
+     ]
+    },
+    {
+     "id": "posture-gauge",
+     "strength": "weak",
+     "basis": [
+      "标签「Souls-like」"
+     ]
+    },
+    {
+     "id": "output-rng-crit",
+     "strength": "weak",
+     "basis": [
+      "标签「RPG」"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 289070,
+   "name": "Sid Meier’s Civilization® VI",
+   "nameZh": "",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/289070/",
+   "topSellers": null,
+   "mostPlayed": {
+    "rank": 56,
+    "playingNow": 24482,
+    "peakToday": 31639
+   },
+   "genres": [
+    "策略"
+   ],
+   "uses": [
+    {
+     "id": "turn-based-phase-split",
+     "strength": "strong",
+     "basis": [
+      "标签「Turn-Based Strategy」"
+     ]
+    },
+    {
+     "id": "sandbox-emergent-affordance",
+     "strength": "weak",
+     "basis": [
+      "标签「Building」"
+     ]
+    },
+    {
+     "id": "pvp-zero-sum-duel",
+     "strength": "weak",
+     "basis": [
+      "简介或类型里的“玩家对战”：…能经得起时间的考验？ 策略 单人 多人 玩家对战 线上玩家对战 局域网玩家对战 同屏/分屏玩家对…"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 3940610,
+   "name": "EA SPORTS™ Madden NFL 27",
+   "nameZh": "EA SPORTS™《Madden NFL 27》",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/3940610/",
+   "topSellers": {
+    "rank": 58,
+    "change": "-50% $99.99 $49.99",
+    "lastWeek": 25
+   },
+   "mostPlayed": null,
+   "genres": [
+    "模拟",
+    "体育",
+    "策略"
+   ],
+   "uses": [
+    {
+     "id": "pvp-zero-sum-duel",
+     "strength": "mid",
+     "basis": [
+      "标签「Competitive」",
+      "简介或类型里的“多人”：…就假日季传奇。 模拟 体育 策略 单人 多人 玩家对战 线上玩家对战 同屏/分屏玩家对战 合…"
+     ]
+    },
+    {
+     "id": "objective-zone-control",
+     "strength": "weak",
+     "basis": [
+      "标签「PvP」"
+     ]
+    },
+    {
+     "id": "seasonal-ladder-reset",
+     "strength": "weak",
+     "basis": [
+      "标签「Competitive」"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 1144200,
+   "name": "Ready or Not",
+   "nameZh": "",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/1144200/",
+   "topSellers": {
+    "rank": 59,
+    "change": "$49.99",
+    "lastWeek": 9
+   },
+   "mostPlayed": null,
+   "genres": [
+    "动作",
+    "冒险",
+    "独立"
+   ],
+   "uses": []
+  },
+  {
+   "appId": 1973530,
+   "name": "Limbus Company",
+   "nameZh": "",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/1973530/",
+   "topSellers": null,
+   "mostPlayed": {
+    "rank": 59,
+    "playingNow": 23741,
+    "peakToday": 47986
+   },
+   "genres": [
+    "免费开玩"
+   ],
+   "uses": [
+    {
+     "id": "turn-based-phase-split",
+     "strength": "strong",
+     "basis": [
+      "标签「Turn-Based Combat」"
+     ]
+    },
+    {
+     "id": "output-rng-crit",
+     "strength": "weak",
+     "basis": [
+      "标签「Turn-Based Tactics」"
+     ]
+    },
+    {
+     "id": "visible-enemy-intent",
+     "strength": "weak",
+     "basis": [
+      "标签「Turn-Based Tactics」"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 1304930,
+   "name": "The Outlast Trials",
+   "nameZh": "",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/1304930/",
+   "topSellers": {
+    "rank": 60,
+    "change": "-70% $39.99 $11.99",
+    "lastWeek": 0
+   },
+   "mostPlayed": null,
+   "genres": [
+    "动作",
+    "冒险",
+    "独立"
+   ],
+   "uses": [
+    {
+     "id": "socket-combinatorics",
+     "strength": "weak",
+     "basis": [
+      "标签「Character Customization」"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 3218350,
+   "name": "Melvor Idle 2: A RuneScape Adventure",
+   "nameZh": "",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/3218350/",
+   "topSellers": null,
+   "mostPlayed": {
+    "rank": 60,
+    "playingNow": 23721,
+    "peakToday": 24842
+   },
+   "genres": [
+    "休闲",
+    "独立",
+    "角色扮演",
+    "抢先体验"
+   ],
+   "uses": [
+    {
+     "id": "exponential-multiplier-scaling",
+     "strength": "mid",
+     "basis": [
+      "标签「Idler」"
+     ]
+    },
+    {
+     "id": "interest-compound-economy",
+     "strength": "mid",
+     "basis": [
+      "标签「Idler」"
+     ]
+    },
+    {
+     "id": "deterministic-crafting-converter",
+     "strength": "weak",
+     "basis": [
+      "标签「Crafting」"
+     ]
+    },
+    {
+     "id": "output-rng-crit",
+     "strength": "weak",
+     "basis": [
+      "标签「RPG」"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 4558490,
+   "name": "ARK: Dragontopia",
+   "nameZh": "",
+   "type": "dlc",
+   "url": "https://store.steampowered.com/app/4558490/",
+   "topSellers": {
+    "rank": 61,
+    "change": "$29.99",
+    "lastWeek": 0
+   },
+   "mostPlayed": null,
+   "genres": [
+    "动作",
+    "冒险",
+    "独立",
+    "大型多人在线",
+    "角色扮演"
+   ],
+   "uses": [
+    {
+     "id": "pvp-zero-sum-duel",
+     "strength": "mid",
+     "basis": [
+      "标签「PvP」",
+      "简介或类型里的“多人”：…驯服传奇，称霸苍穹！ 动作 冒险 独立 大型多人在线 角色扮演 单人 多人 大型多人在线 玩…"
+     ]
+    },
+    {
+     "id": "socket-combinatorics",
+     "strength": "weak",
+     "basis": [
+      "标签「Character Customization」"
+     ]
+    },
+    {
+     "id": "deterministic-crafting-converter",
+     "strength": "weak",
+     "basis": [
+      "标签「Crafting」"
+     ]
+    },
+    {
+     "id": "sandbox-emergent-affordance",
+     "strength": "weak",
+     "basis": [
+      "标签「Building」"
+     ]
+    },
+    {
+     "id": "objective-zone-control",
+     "strength": "weak",
+     "basis": [
+      "标签「PvP」"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 4348910,
+   "name": "Probably Stolen - Cyberpunk Shopkeeper Sim",
+   "nameZh": "深空当铺：可能是偷的",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/4348910/",
+   "topSellers": {
+    "rank": 96,
+    "change": "-10% $19.99 $17.99",
+    "lastWeek": 0
+   },
+   "mostPlayed": {
+    "rank": 61,
+    "playingNow": 23314,
+    "peakToday": 53771
+   },
+   "genres": [
+    "独立",
+    "角色扮演",
+    "模拟",
+    "策略"
+   ],
+   "uses": [
+    {
+     "id": "deterministic-crafting-converter",
+     "strength": "weak",
+     "basis": [
+      "标签「Crafting」"
+     ]
+    },
+    {
+     "id": "free-market-auction",
+     "strength": "weak",
+     "basis": [
+      "标签「Trading」"
+     ]
+    },
+    {
+     "id": "output-rng-crit",
+     "strength": "weak",
+     "basis": [
+      "标签「RPG」"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 306130,
+   "name": "The Elder Scrolls® Online",
+   "nameZh": "《上古卷轴OL》",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/306130/",
+   "topSellers": {
+    "rank": 62,
+    "change": "$19.99",
+    "lastWeek": 3
+   },
+   "mostPlayed": null,
+   "genres": [
+    "动作",
+    "冒险",
+    "大型多人在线",
+    "角色扮演"
+   ],
+   "uses": [
+    {
+     "id": "role-trinity-synergy",
+     "strength": "strong",
+     "basis": [
+      "标签「Class-Based」"
+     ]
+    },
+    {
+     "id": "pvp-zero-sum-duel",
+     "strength": "mid",
+     "basis": [
+      "标签「PvP」",
+      "简介或类型里的“多人”：…这款在线奇幻角色扮演游戏。 动作 冒险 大型多人在线 角色扮演 多人 大型多人在线 玩家对战…"
+     ]
+    },
+    {
+     "id": "socket-combinatorics",
+     "strength": "weak",
+     "basis": [
+      "标签「Character Customization」"
+     ]
+    },
+    {
+     "id": "hard-resource-sink",
+     "strength": "weak",
+     "basis": [
+      "标签「MMORPG」"
+     ]
+    },
+    {
+     "id": "free-market-auction",
+     "strength": "weak",
+     "basis": [
+      "标签「MMORPG」"
+     ]
+    },
+    {
+     "id": "output-rng-crit",
+     "strength": "weak",
+     "basis": [
+      "标签「RPG」"
+     ]
+    },
+    {
+     "id": "loot-tier-gacha",
+     "strength": "weak",
+     "basis": [
+      "标签「MMORPG」"
+     ]
+    },
+    {
+     "id": "objective-zone-control",
+     "strength": "weak",
+     "basis": [
+      "标签「PvP」"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 284160,
+   "name": "BeamNG.drive",
+   "nameZh": "",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/284160/",
+   "topSellers": null,
+   "mostPlayed": {
+    "rank": 62,
+    "playingNow": 23290,
+    "peakToday": 28347
+   },
+   "genres": [
+    "竞速",
+    "模拟",
+    "抢先体验"
+   ],
+   "uses": [
+    {
+     "id": "sandbox-emergent-affordance",
+     "strength": "weak",
+     "basis": [
+      "标签「Sandbox」"
+     ]
+    },
+    {
+     "id": "rubber-banding-comeback",
+     "strength": "weak",
+     "basis": [
+      "标签「Racing」"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 3357650,
+   "name": "PRAGMATA",
+   "nameZh": "",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/3357650/",
+   "topSellers": {
+    "rank": 63,
+    "change": "-34% $59.99 $39.59",
+    "lastWeek": 0
+   },
+   "mostPlayed": null,
+   "genres": [
+    "动作",
+    "冒险"
+   ],
+   "uses": []
+  },
+  {
+   "appId": 2807960,
+   "name": "Battlefield™ 6",
+   "nameZh": "战地风云™ 6",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/2807960/",
+   "topSellers": null,
+   "mostPlayed": {
+    "rank": 63,
+    "playingNow": 23229,
+    "peakToday": 33890
+   },
+   "genres": [
+    "动作"
+   ],
+   "uses": [
+    {
+     "id": "shrinking-zone",
+     "strength": "strong",
+     "basis": [
+      "标签「Battle Royale」"
+     ]
+    },
+    {
+     "id": "pvp-zero-sum-duel",
+     "strength": "mid",
+     "basis": [
+      "标签「Battle Royale」",
+      "简介或类型里的“多人”：…最致命的武器就是你的小队。 动作 单人 多人 玩家对战 线上玩家对战 跨平台多人 Steam…"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 2668510,
+   "name": "Red Dead Redemption",
+   "nameZh": "",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/2668510/",
+   "topSellers": {
+    "rank": 64,
+    "change": "-60% $49.99 $19.99",
+    "lastWeek": 13
+   },
+   "mostPlayed": null,
+   "genres": [
+    "动作"
+   ],
+   "uses": []
+  },
+  {
+   "appId": 518790,
+   "name": "theHunter: Call of the Wild™",
+   "nameZh": "《猎人：荒野的召唤™》",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/518790/",
+   "topSellers": {
+    "rank": 65,
+    "change": "$19.99",
+    "lastWeek": 29
+   },
+   "mostPlayed": null,
+   "genres": [
+    "冒险",
+    "模拟",
+    "体育"
+   ],
+   "uses": [
+    {
+     "id": "sandbox-emergent-affordance",
+     "strength": "weak",
+     "basis": [
+      "标签「Sandbox」"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 2073620,
+   "name": "Arena Breakout: Infinite",
+   "nameZh": "暗区突围：无限",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/2073620/",
+   "topSellers": null,
+   "mostPlayed": {
+    "rank": 65,
+    "playingNow": 22642,
+    "peakToday": 26203
+   },
+   "genres": [
+    "动作",
+    "冒险",
+    "大型多人在线",
+    "角色扮演",
+    "策略",
+    "免费开玩"
+   ],
+   "uses": [
+    {
+     "id": "objective-zone-control",
+     "strength": "strong",
+     "basis": [
+      "标签「MOBA」"
+     ]
+    },
+    {
+     "id": "extraction-wipe",
+     "strength": "strong",
+     "basis": [
+      "标签「Extraction Shooter」",
+      "简介或类型里的“撤离”：…：无限 《暗区突围：无限》是一款高风险的战术撤离射击游戏，每一次决策都至关重要。​​ 在激烈交火…"
+     ]
+    },
+    {
+     "id": "pvp-zero-sum-duel",
+     "strength": "mid",
+     "basis": [
+      "标签「MOBA」",
+      "简介或类型里的“多人”：…一场关乎荣耀或毁灭的豪赌。 动作 冒险 大型多人在线 角色扮演 策略 免费开玩 多人 大型多…"
+     ]
+    },
+    {
+     "id": "corpse-run-tension",
+     "strength": "weak",
+     "basis": [
+      "标签「Extraction Shooter」"
+     ]
+    },
+    {
+     "id": "meta-insurance-floor",
+     "strength": "weak",
+     "basis": [
+      "标签「Extraction Shooter」"
+     ]
+    },
+    {
+     "id": "kill-snowball-bounty",
+     "strength": "weak",
+     "basis": [
+      "标签「MOBA」"
+     ]
+    },
+    {
+     "id": "bounty-shutdown-sink",
+     "strength": "weak",
+     "basis": [
+      "标签「MOBA」"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 2958130,
+   "name": "Jurassic World Evolution 3",
+   "nameZh": "侏罗纪世界：进化 3",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/2958130/",
+   "topSellers": {
+    "rank": 66,
+    "change": "-50% $59.99 $29.99",
+    "lastWeek": 0
+   },
+   "mostPlayed": null,
+   "genres": [
+    "模拟",
+    "策略"
+   ],
+   "uses": [
+    {
+     "id": "free-market-auction",
+     "strength": "weak",
+     "basis": [
+      "标签「Economy」"
+     ]
+    },
+    {
+     "id": "sandbox-emergent-affordance",
+     "strength": "weak",
+     "basis": [
+      "标签「Sandbox」"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 1142710,
+   "name": "Total War: WARHAMMER III",
+   "nameZh": "全面战争：战锤3",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/1142710/",
+   "topSellers": null,
+   "mostPlayed": {
+    "rank": 66,
+    "playingNow": 21974,
+    "peakToday": 27248
+   },
+   "genres": [
+    "动作",
+    "策略"
+   ],
+   "uses": [
+    {
+     "id": "turn-based-phase-split",
+     "strength": "strong",
+     "basis": [
+      "标签「Turn-Based Strategy」"
+     ]
+    },
+    {
+     "id": "fog-of-war-vision",
+     "strength": "mid",
+     "basis": [
+      "标签「RTS」"
+     ]
+    },
+    {
+     "id": "pvp-zero-sum-duel",
+     "strength": "weak",
+     "basis": [
+      "简介或类型里的“玩家对战”：…而驾驭他们呢？ 动作 策略 单人 多人 玩家对战 线上玩家对战 局域网玩家对战 合作 在线合作…"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 105600,
+   "name": "Terraria",
+   "nameZh": "",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/105600/",
+   "topSellers": null,
+   "mostPlayed": {
+    "rank": 67,
+    "playingNow": 21805,
+    "peakToday": 31552
+   },
+   "genres": [
+    "动作",
+    "冒险",
+    "独立",
+    "角色扮演"
+   ],
+   "uses": [
+    {
+     "id": "durability-attrition",
+     "strength": "mid",
+     "basis": [
+      "标签「Open World Survival Craft」",
+      "标签「Survival」"
+     ]
+    },
+    {
+     "id": "deterministic-crafting-converter",
+     "strength": "weak",
+     "basis": [
+      "标签「Crafting」"
+     ]
+    },
+    {
+     "id": "sandbox-emergent-affordance",
+     "strength": "weak",
+     "basis": [
+      "标签「Sandbox」"
+     ]
+    },
+    {
+     "id": "corpse-run-tension",
+     "strength": "weak",
+     "basis": [
+      "标签「Open World Survival Craft」"
+     ]
+    },
+    {
+     "id": "pvp-zero-sum-duel",
+     "strength": "weak",
+     "basis": [
+      "简介或类型里的“玩家对战”：…动作 冒险 独立 角色扮演 单人 多人 玩家对战 线上玩家对战 合作 在线合作 Steam 成就…"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 4356430,
+   "name": "NBA 2K27",
+   "nameZh": "《NBA 2K27》",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/4356430/",
+   "topSellers": {
+    "rank": 68,
+    "change": "-60% $99.99 $39.99",
+    "lastWeek": 44
+   },
+   "mostPlayed": null,
+   "genres": [
+    "体育"
+   ],
+   "uses": [
+    {
+     "id": "pvp-zero-sum-duel",
+     "strength": "mid",
+     "basis": [
+      "标签「PvP」",
+      "简介或类型里的“多人”：…，让你的篮球梦想照进现实。 体育 单人 多人 玩家对战 线上玩家对战 同屏/分屏玩家对战 合…"
+     ]
+    },
+    {
+     "id": "socket-combinatorics",
+     "strength": "weak",
+     "basis": [
+      "标签「Character Customization」"
+     ]
+    },
+    {
+     "id": "objective-zone-control",
+     "strength": "weak",
+     "basis": [
+      "标签「PvP」"
+     ]
+    },
+    {
+     "id": "seasonal-ladder-reset",
+     "strength": "weak",
+     "basis": [
+      "标签「eSports」"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 3241660,
+   "name": "R.E.P.O.",
+   "nameZh": "",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/3241660/",
+   "topSellers": null,
+   "mostPlayed": {
+    "rank": 68,
+    "playingNow": 21703,
+    "peakToday": 30046
+   },
+   "genres": [
+    "动作",
+    "抢先体验"
+   ],
+   "uses": [
+    {
+     "id": "input-rng-draw",
+     "strength": "strong",
+     "basis": [
+      "标签「Procedural Generation」"
+     ]
+    },
+    {
+     "id": "permadeath-run",
+     "strength": "strong",
+     "basis": [
+      "标签「Perma Death」"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 2828020,
+   "name": "Citystate Metropolis",
+   "nameZh": "",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/2828020/",
+   "topSellers": {
+    "rank": 69,
+    "change": "$24.99",
+    "lastWeek": 0
+   },
+   "mostPlayed": null,
+   "genres": [
+    "休闲",
+    "独立",
+    "模拟",
+    "策略",
+    "免费开玩",
+    "抢先体验"
+   ],
+   "uses": [
+    {
+     "id": "input-rng-draw",
+     "strength": "strong",
+     "basis": [
+      "标签「Procedural Generation」"
+     ]
+    },
+    {
+     "id": "free-market-auction",
+     "strength": "weak",
+     "basis": [
+      "标签「Economy」"
+     ]
+    },
+    {
+     "id": "sandbox-emergent-affordance",
+     "strength": "weak",
+     "basis": [
+      "标签「Building」"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 1203620,
+   "name": "Enshrouded",
+   "nameZh": "雾锁王国 (Enshrouded)",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/1203620/",
+   "topSellers": {
+    "rank": 94,
+    "change": "$39.99",
+    "lastWeek": 11
+   },
+   "mostPlayed": {
+    "rank": 69,
+    "playingNow": 21206,
+    "peakToday": 31933
+   },
+   "genres": [
+    "动作",
+    "冒险",
+    "独立",
+    "角色扮演"
+   ],
+   "uses": [
+    {
+     "id": "durability-attrition",
+     "strength": "mid",
+     "basis": [
+      "标签「Survival」",
+      "简介或类型里的“建造”：…披荆斩棘开辟道路，在完全支持地形改造的世界中尽情建造。 动作 冒险 独立 角色扮演 单人 多…"
+     ]
+    },
+    {
+     "id": "socket-combinatorics",
+     "strength": "weak",
+     "basis": [
+      "标签「Character Customization」"
+     ]
+    },
+    {
+     "id": "deterministic-crafting-converter",
+     "strength": "weak",
+     "basis": [
+      "标签「Crafting」"
+     ]
+    },
+    {
+     "id": "output-rng-crit",
+     "strength": "weak",
+     "basis": [
+      "标签「RPG」"
+     ]
+    },
+    {
+     "id": "sandbox-emergent-affordance",
+     "strength": "weak",
+     "basis": [
+      "标签「Building」"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 1245620,
+   "name": "ELDEN RING",
+   "nameZh": "艾尔登法环",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/1245620/",
+   "topSellers": {
+    "rank": 70,
+    "change": "$59.99",
+    "lastWeek": 6
+   },
+   "mostPlayed": {
+    "rank": 71,
+    "playingNow": 19838,
+    "peakToday": 25612
+   },
+   "genres": [
+    "动作",
+    "角色扮演"
+   ],
+   "uses": [
+    {
+     "id": "parry-deflection",
+     "strength": "mid",
+     "basis": [
+      "标签「Souls-like」"
+     ]
+    },
+    {
+     "id": "iframes-dodge-roll",
+     "strength": "mid",
+     "basis": [
+      "标签「Souls-like」"
+     ]
+    },
+    {
+     "id": "commitment-animation",
+     "strength": "mid",
+     "basis": [
+      "标签「Souls-like」"
+     ]
+    },
+    {
+     "id": "telegraphed-windup",
+     "strength": "mid",
+     "basis": [
+      "标签「Souls-like」"
+     ]
+    },
+    {
+     "id": "stamina-commitment",
+     "strength": "mid",
+     "basis": [
+      "标签「Souls-like」"
+     ]
+    },
+    {
+     "id": "attrition-checkpoint",
+     "strength": "mid",
+     "basis": [
+      "标签「Souls-like」"
+     ]
+    },
+    {
+     "id": "corpse-run-tension",
+     "strength": "mid",
+     "basis": [
+      "标签「Souls-like」"
+     ]
+    },
+    {
+     "id": "posture-gauge",
+     "strength": "weak",
+     "basis": [
+      "标签「Souls-like」"
+     ]
+    },
+    {
+     "id": "output-rng-crit",
+     "strength": "weak",
+     "basis": [
+      "标签「RPG」"
+     ]
+    },
+    {
+     "id": "pvp-zero-sum-duel",
+     "strength": "weak",
+     "basis": [
+      "简介或类型里的“玩家对战”：…不容错过。 动作 角色扮演 单人 多人 玩家对战 线上玩家对战 合作 在线合作 Steam 成就…"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 251570,
+   "name": "7 Days to Die",
+   "nameZh": "",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/251570/",
+   "topSellers": null,
+   "mostPlayed": {
+    "rank": 70,
+    "playingNow": 19842,
+    "peakToday": 26117
+   },
+   "genres": [
+    "动作",
+    "冒险",
+    "独立",
+    "角色扮演",
+    "模拟",
+    "策略"
+   ],
+   "uses": [
+    {
+     "id": "input-rng-draw",
+     "strength": "strong",
+     "basis": [
+      "标签「Procedural Generation」"
+     ]
+    },
+    {
+     "id": "durability-attrition",
+     "strength": "mid",
+     "basis": [
+      "标签「Open World Survival Craft」"
+     ]
+    },
+    {
+     "id": "sandbox-emergent-affordance",
+     "strength": "weak",
+     "basis": [
+      "标签「Building」"
+     ]
+    },
+    {
+     "id": "corpse-run-tension",
+     "strength": "weak",
+     "basis": [
+      "标签「Open World Survival Craft」"
+     ]
+    },
+    {
+     "id": "pvp-zero-sum-duel",
+     "strength": "weak",
+     "basis": [
+      "简介或类型里的“玩家对战”：…险 独立 角色扮演 模拟 策略 单人 多人 玩家对战 线上玩家对战 局域网玩家对战 合作 在线合作…"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 2916700,
+   "name": "Attack on Titan 3 / A.O.T. 3",
+   "nameZh": "进击的巨人３",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/2916700/",
+   "topSellers": {
+    "rank": 71,
+    "change": "$69.99",
+    "lastWeek": 0
+   },
+   "mostPlayed": null,
+   "genres": [
+    "动作"
+   ],
+   "uses": [
+    {
+     "id": "socket-combinatorics",
+     "strength": "weak",
+     "basis": [
+      "标签「Character Customization」"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 526870,
+   "name": "Satisfactory",
+   "nameZh": "幸福工厂",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/526870/",
+   "topSellers": null,
+   "mostPlayed": {
+    "rank": 72,
+    "playingNow": 19775,
+    "peakToday": 25558
+   },
+   "genres": [
+    "冒险",
+    "独立",
+    "模拟",
+    "策略"
+   ],
+   "uses": [
+    {
+     "id": "automation-belt-throughput",
+     "strength": "strong",
+     "basis": [
+      "标签「Automation」",
+      "标签「Resource Management」"
+     ]
+    },
+    {
+     "id": "durability-attrition",
+     "strength": "mid",
+     "basis": [
+      "标签「Open World Survival Craft」",
+      "标签「Survival」"
+     ]
+    },
+    {
+     "id": "deterministic-crafting-converter",
+     "strength": "weak",
+     "basis": [
+      "标签「Crafting」"
+     ]
+    },
+    {
+     "id": "sandbox-emergent-affordance",
+     "strength": "weak",
+     "basis": [
+      "标签「Building」"
+     ]
+    },
+    {
+     "id": "corpse-run-tension",
+     "strength": "weak",
+     "basis": [
+      "标签「Open World Survival Craft」"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 3751260,
+   "name": "The Blood of Dawnwalker",
+   "nameZh": "The Blood of Dawnwalker 黎明行者之血",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/3751260/",
+   "topSellers": {
+    "rank": 73,
+    "change": "-20% $79.99 $63.99",
+    "lastWeek": 46
+   },
+   "mostPlayed": null,
+   "genres": [
+    "动作",
+    "冒险",
+    "角色扮演"
+   ],
+   "uses": [
+    {
+     "id": "output-rng-crit",
+     "strength": "weak",
+     "basis": [
+      "标签「RPG」"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 813780,
+   "name": "Age of Empires II: Definitive Edition",
+   "nameZh": "",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/813780/",
+   "topSellers": null,
+   "mostPlayed": {
+    "rank": 73,
+    "playingNow": 18926,
+    "peakToday": 25430
+   },
+   "genres": [
+    "策略"
+   ],
+   "uses": [
+    {
+     "id": "fog-of-war-vision",
+     "strength": "mid",
+     "basis": [
+      "标签「RTS」"
+     ]
+    },
+    {
+     "id": "pvp-zero-sum-duel",
+     "strength": "weak",
+     "basis": [
+      "简介或类型里的“玩家对战”：…式所带来的增强功能！ 策略 单人 多人 玩家对战 线上玩家对战 局域网玩家对战 合作 在线合作…"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 2208920,
+   "name": "Assassin's Creed Valhalla",
+   "nameZh": "刺客信条：英灵殿",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/2208920/",
+   "topSellers": {
+    "rank": 74,
+    "change": "-90% $59.99 $5.99",
+    "lastWeek": 0
+   },
+   "mostPlayed": null,
+   "genres": [
+    "动作",
+    "冒险",
+    "角色扮演"
+   ],
+   "uses": [
+    {
+     "id": "output-rng-crit",
+     "strength": "weak",
+     "basis": [
+      "标签「RPG」"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 4139890,
+   "name": "TROLLHEIM: GNOMES",
+   "nameZh": "",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/4139890/",
+   "topSellers": {
+    "rank": 75,
+    "change": "-20% $24.99 $19.99",
+    "lastWeek": 0
+   },
+   "mostPlayed": null,
+   "genres": [
+    "动作",
+    "冒险",
+    "独立",
+    "抢先体验"
+   ],
+   "uses": [
+    {
+     "id": "durability-attrition",
+     "strength": "mid",
+     "basis": [
+      "标签「Open World Survival Craft」",
+      "标签「Survival」"
+     ]
+    },
+    {
+     "id": "deterministic-crafting-converter",
+     "strength": "weak",
+     "basis": [
+      "标签「Crafting」"
+     ]
+    },
+    {
+     "id": "sandbox-emergent-affordance",
+     "strength": "weak",
+     "basis": [
+      "标签「Building」"
+     ]
+    },
+    {
+     "id": "corpse-run-tension",
+     "strength": "weak",
+     "basis": [
+      "标签「Open World Survival Craft」"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 550,
+   "name": "Left 4 Dead 2",
+   "nameZh": "",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/550/",
+   "topSellers": null,
+   "mostPlayed": {
+    "rank": 75,
+    "playingNow": 18659,
+    "peakToday": 29628
+   },
+   "genres": [
+    "动作"
+   ],
+   "uses": [
+    {
+     "id": "ai-director-pacing",
+     "strength": "sourced",
+     "basis": [
+      "资料补充：导演系统按每名玩家当下的处境决定敌人的数量和位置"
+     ],
+     "source": {
+      "label": "Left 4 Dead Wiki · The Director",
+      "url": "https://left4dead.fandom.com/wiki/The_Director",
+      "quote": "Instead of set spawn points for enemies, the Director places enemies in varying positions and numbers based upon each player's current situation"
+     }
+    },
+    {
+     "id": "pvp-zero-sum-duel",
+     "strength": "weak",
+     "basis": [
+      "简介或类型里的“玩家对战”：…xpansive c 动作 单人 多人 玩家对战 线上玩家对战 合作 在线合作 Steam 成就…"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 3159330,
+   "name": "Assassin’s Creed Shadows",
+   "nameZh": "刺客信条：影",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/3159330/",
+   "topSellers": {
+    "rank": 76,
+    "change": "-60% $69.99 $27.99",
+    "lastWeek": 0
+   },
+   "mostPlayed": null,
+   "genres": [
+    "动作",
+    "冒险",
+    "角色扮演"
+   ],
+   "uses": [
+    {
+     "id": "output-rng-crit",
+     "strength": "weak",
+     "basis": [
+      "标签「RPG」"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 376210,
+   "name": "The Isle",
+   "nameZh": "",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/376210/",
+   "topSellers": null,
+   "mostPlayed": {
+    "rank": 76,
+    "playingNow": 18400,
+    "peakToday": 21689
+   },
+   "genres": [
+    "动作",
+    "冒险",
+    "独立",
+    "大型多人在线",
+    "模拟",
+    "抢先体验"
+   ],
+   "uses": [
+    {
+     "id": "sandbox-emergent-affordance",
+     "strength": "weak",
+     "basis": [
+      "标签「Sandbox」"
+     ]
+    },
+    {
+     "id": "pvp-zero-sum-duel",
+     "strength": "weak",
+     "basis": [
+      "简介或类型里的“玩家对战”：…人在线 模拟 抢先体验 多人 大型多人在线 玩家对战 线上玩家对战 部分支持控制器 已启用 Valv…"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 1384160,
+   "name": "GUILTY GEAR -STRIVE-",
+   "nameZh": "",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/1384160/",
+   "topSellers": {
+    "rank": 77,
+    "change": "-50% $39.99 $19.99",
+    "lastWeek": 0
+   },
+   "mostPlayed": null,
+   "genres": [
+    "动作"
+   ],
+   "uses": [
+    {
+     "id": "telegraphed-windup",
+     "strength": "strong",
+     "basis": [
+      "标签「Fighting」"
+     ]
+    },
+    {
+     "id": "pvp-zero-sum-duel",
+     "strength": "strong",
+     "basis": [
+      "标签「Fighting」",
+      "标签「PvP」"
+     ]
+    },
+    {
+     "id": "parry-deflection",
+     "strength": "mid",
+     "basis": [
+      "标签「Fighting」"
+     ]
+    },
+    {
+     "id": "commitment-animation",
+     "strength": "mid",
+     "basis": [
+      "标签「Fighting」"
+     ]
+    },
+    {
+     "id": "objective-zone-control",
+     "strength": "weak",
+     "basis": [
+      "标签「PvP」"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 3405690,
+   "name": "EA SPORTS FC™ 26",
+   "nameZh": "",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/3405690/",
+   "topSellers": null,
+   "mostPlayed": {
+    "rank": 77,
+    "playingNow": 18372,
+    "peakToday": 22249
+   },
+   "genres": [
+    "模拟",
+    "体育"
+   ],
+   "uses": [
+    {
+     "id": "pvp-zero-sum-duel",
+     "strength": "mid",
+     "basis": [
+      "标签「Competitive」",
+      "简介或类型里的“多人”：…国际超级巨星和英雄。 模拟 体育 单人 多人 玩家对战 线上玩家对战 同屏/分屏玩家对战 合…"
+     ]
+    },
+    {
+     "id": "objective-zone-control",
+     "strength": "weak",
+     "basis": [
+      "标签「PvP」"
+     ]
+    },
+    {
+     "id": "seasonal-ladder-reset",
+     "strength": "weak",
+     "basis": [
+      "标签「Competitive」"
+     ]
+    },
+    {
+     "id": "role-trinity-synergy",
+     "strength": "weak",
+     "basis": [
+      "标签「Local Co-Op」",
+      "简介或类型里的“职业”：…赛模式中竞逐荣耀，迎接主题经理实时挑战，并在球员职业生涯模式中扮演全新的国际超级巨星和英雄。 模…"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 582660,
+   "name": "Black Desert",
+   "nameZh": "",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/582660/",
+   "topSellers": {
+    "rank": 78,
+    "change": "$9.99",
+    "lastWeek": 0
+   },
+   "mostPlayed": {
+    "rank": 85,
+    "playingNow": 15880,
+    "peakToday": 17758
+   },
+   "genres": [
+    "动作",
+    "冒险",
+    "大型多人在线",
+    "角色扮演",
+    "策略"
+   ],
+   "uses": [
+    {
+     "id": "pvp-zero-sum-duel",
+     "strength": "mid",
+     "basis": [
+      "标签「PvP」",
+      "简介或类型里的“多人”：…r castles, an 动作 冒险 大型多人在线 角色扮演 策略 多人 大型多人在线 玩…"
+     ]
+    },
+    {
+     "id": "socket-combinatorics",
+     "strength": "weak",
+     "basis": [
+      "标签「Character Customization」"
+     ]
+    },
+    {
+     "id": "hard-resource-sink",
+     "strength": "weak",
+     "basis": [
+      "标签「MMORPG」"
+     ]
+    },
+    {
+     "id": "deterministic-crafting-converter",
+     "strength": "weak",
+     "basis": [
+      "标签「Crafting」"
+     ]
+    },
+    {
+     "id": "free-market-auction",
+     "strength": "weak",
+     "basis": [
+      "标签「MMORPG」"
+     ]
+    },
+    {
+     "id": "output-rng-crit",
+     "strength": "weak",
+     "basis": [
+      "标签「RPG」"
+     ]
+    },
+    {
+     "id": "loot-tier-gacha",
+     "strength": "weak",
+     "basis": [
+      "标签「MMORPG」"
+     ]
+    },
+    {
+     "id": "sandbox-emergent-affordance",
+     "strength": "weak",
+     "basis": [
+      "标签「Sandbox」"
+     ]
+    },
+    {
+     "id": "objective-zone-control",
+     "strength": "weak",
+     "basis": [
+      "标签「PvP」"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 1665460,
+   "name": "eFootball™",
+   "nameZh": "",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/1665460/",
+   "topSellers": null,
+   "mostPlayed": {
+    "rank": 78,
+    "playingNow": 17755,
+    "peakToday": 21277
+   },
+   "genres": [
+    "模拟",
+    "体育",
+    "免费开玩"
+   ],
+   "uses": [
+    {
+     "id": "pvp-zero-sum-duel",
+     "strength": "mid",
+     "basis": [
+      "标签「eSports」",
+      "简介或类型里的“多人”：…all™！ 模拟 体育 免费开玩 单人 多人 玩家对战 线上玩家对战 同屏/分屏玩家对战 合…"
+     ]
+    },
+    {
+     "id": "objective-zone-control",
+     "strength": "weak",
+     "basis": [
+      "标签「PvP」"
+     ]
+    },
+    {
+     "id": "seasonal-ladder-reset",
+     "strength": "weak",
+     "basis": [
+      "标签「eSports」"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 4162040,
+   "name": "Zenless Zone Zero",
+   "nameZh": "绝区零",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/4162040/",
+   "topSellers": {
+    "rank": 79,
+    "change": "Free To Play",
+    "lastWeek": 0
+   },
+   "mostPlayed": null,
+   "genres": [
+    "动作",
+    "冒险",
+    "角色扮演",
+    "免费开玩"
+   ],
+   "uses": [
+    {
+     "id": "output-rng-crit",
+     "strength": "weak",
+     "basis": [
+      "标签「RPG」"
+     ]
+    },
+    {
+     "id": "loot-tier-gacha",
+     "strength": "weak",
+     "basis": [
+      "标签「Hack and Slash」"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 2141910,
+   "name": "Magic: The Gathering Arena",
+   "nameZh": "",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/2141910/",
+   "topSellers": {
+    "rank": 80,
+    "change": "Free To Play",
+    "lastWeek": 13
+   },
+   "mostPlayed": null,
+   "genres": [
+    "策略",
+    "免费开玩"
+   ],
+   "uses": [
+    {
+     "id": "turn-based-phase-split",
+     "strength": "strong",
+     "basis": [
+      "标签「Turn-Based Strategy」"
+     ]
+    },
+    {
+     "id": "deckbuilding-cycle",
+     "strength": "strong",
+     "basis": [
+      "标签「Deckbuilding」",
+      "标签「Card Game」"
+     ]
+    },
+    {
+     "id": "pvp-zero-sum-duel",
+     "strength": "mid",
+     "basis": [
+      "标签「PvP」",
+      "简介或类型里的“多人”：…rds, and fe 策略 免费开玩 多人 玩家对战 线上玩家对战 跨平台多人 应用内购买…"
+     ]
+    },
+    {
+     "id": "shared-pool-draft",
+     "strength": "weak",
+     "basis": [
+      "标签「Card Battler」"
+     ]
+    },
+    {
+     "id": "objective-zone-control",
+     "strength": "weak",
+     "basis": [
+      "标签「PvP」"
+     ]
+    },
+    {
+     "id": "seasonal-ladder-reset",
+     "strength": "weak",
+     "basis": [
+      "标签「eSports」"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 1407200,
+   "name": "World of Tanks",
+   "nameZh": "",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/1407200/",
+   "topSellers": null,
+   "mostPlayed": {
+    "rank": 80,
+    "playingNow": 16959,
+    "peakToday": 18143
+   },
+   "genres": [
+    "动作",
+    "大型多人在线",
+    "模拟",
+    "免费开玩"
+   ],
+   "uses": [
+    {
+     "id": "pvp-zero-sum-duel",
+     "strength": "mid",
+     "basis": [
+      "标签「PvP」",
+      "简介或类型里的“PvP”：…每辆战车依类型与角色不同而有独特玩法。除了常规的PvP战斗，另有竞赛与军团模式，甚至是特殊的PvE与P…"
+     ]
+    },
+    {
+     "id": "objective-zone-control",
+     "strength": "weak",
+     "basis": [
+      "标签「PvP」"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 3585490,
+   "name": "Standard Procedures",
+   "nameZh": "",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/3585490/",
+   "topSellers": {
+    "rank": 81,
+    "change": "-10% $9.99 $8.99",
+    "lastWeek": 0
+   },
+   "mostPlayed": null,
+   "genres": [
+    "动作",
+    "休闲",
+    "独立"
+   ],
+   "uses": [
+    {
+     "id": "pvp-zero-sum-duel",
+     "strength": "mid",
+     "basis": [
+      "标签「PvP」",
+      "简介或类型里的“多人”：…namically. 动作 休闲 独立 多人 玩家对战 线上玩家对战 Steam 成就 家庭…"
+     ]
+    },
+    {
+     "id": "socket-combinatorics",
+     "strength": "weak",
+     "basis": [
+      "标签「Character Customization」"
+     ]
+    },
+    {
+     "id": "objective-zone-control",
+     "strength": "weak",
+     "basis": [
+      "标签「PvP」"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 1158310,
+   "name": "Crusader Kings III",
+   "nameZh": "",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/1158310/",
+   "topSellers": null,
+   "mostPlayed": {
+    "rank": 82,
+    "playingNow": 16602,
+    "peakToday": 20429
+   },
+   "genres": [
+    "角色扮演",
+    "模拟",
+    "策略"
+   ],
+   "uses": [
+    {
+     "id": "fog-of-war-vision",
+     "strength": "mid",
+     "basis": [
+      "标签「RTS」"
+     ]
+    },
+    {
+     "id": "socket-combinatorics",
+     "strength": "weak",
+     "basis": [
+      "标签「Character Customization」"
+     ]
+    },
+    {
+     "id": "free-market-auction",
+     "strength": "weak",
+     "basis": [
+      "标签「Economy」"
+     ]
+    },
+    {
+     "id": "output-rng-crit",
+     "strength": "weak",
+     "basis": [
+      "标签「RPG」"
+     ]
+    },
+    {
+     "id": "sandbox-emergent-affordance",
+     "strength": "weak",
+     "basis": [
+      "标签「Sandbox」"
+     ]
+    },
+    {
+     "id": "pvp-zero-sum-duel",
+     "strength": "weak",
+     "basis": [
+      "简介或类型里的“玩家对战”：…诗。 角色扮演 模拟 策略 单人 多人 玩家对战 线上玩家对战 Steam 成就 Steam 集…"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 5335510,
+   "name": "Moon Sweepers",
+   "nameZh": "",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/5335510/",
+   "topSellers": {
+    "rank": 83,
+    "change": "$8.99",
+    "lastWeek": 31
+   },
+   "mostPlayed": null,
+   "genres": [
+    "动作",
+    "休闲",
+    "独立",
+    "模拟",
+    "策略"
+   ],
+   "uses": [
+    {
+     "id": "automation-belt-throughput",
+     "strength": "strong",
+     "basis": [
+      "标签「Automation」"
+     ]
+    },
+    {
+     "id": "exponential-multiplier-scaling",
+     "strength": "mid",
+     "basis": [
+      "标签「Incremental」"
+     ]
+    },
+    {
+     "id": "interest-compound-economy",
+     "strength": "mid",
+     "basis": [
+      "标签「Incremental」"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 3321460,
+   "name": "Crimson Desert Enhanced",
+   "nameZh": "红色沙漠：增强版",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/3321460/",
+   "topSellers": {
+    "rank": 84,
+    "change": "$69.99",
+    "lastWeek": 65
+   },
+   "mostPlayed": null,
+   "genres": [
+    "动作",
+    "冒险"
+   ],
+   "uses": [
+    {
+     "id": "output-rng-crit",
+     "strength": "weak",
+     "basis": [
+      "标签「RPG」"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 594650,
+   "name": "Hunt: Showdown 1896",
+   "nameZh": "猎杀：对决 1896",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/594650/",
+   "topSellers": null,
+   "mostPlayed": {
+    "rank": 84,
+    "playingNow": 15964,
+    "peakToday": 26783
+   },
+   "genres": [
+    "动作"
+   ],
+   "uses": [
+    {
+     "id": "shrinking-zone",
+     "strength": "strong",
+     "basis": [
+      "标签「Battle Royale」"
+     ]
+    },
+    {
+     "id": "extraction-wipe",
+     "strength": "strong",
+     "basis": [
+      "标签「Extraction Shooter」",
+      "简介或类型里的“撤离”：…《猎杀：对决 1896》是一款硬核高回报的撤离式射击游戏。追踪畸变怪物，在残酷的PvP对抗中生…"
+     ]
+    },
+    {
+     "id": "permadeath-run",
+     "strength": "strong",
+     "basis": [
+      "标签「Perma Death」"
+     ]
+    },
+    {
+     "id": "bounty-shutdown-sink",
+     "strength": "strong",
+     "basis": [
+      "简介或类型里的“悬赏”：…PvP对抗中生还。深入被历史遗忘的腐化荒泽，夺取悬赏赏金。组队协作，才能求得生存。一无所有葬身荒野，…"
+     ]
+    },
+    {
+     "id": "pvp-zero-sum-duel",
+     "strength": "mid",
+     "basis": [
+      "标签「PvP」",
+      "简介或类型里的“PvP”：…核高回报的撤离式射击游戏。追踪畸变怪物，在残酷的PvP对抗中生还。深入被历史遗忘的腐化荒泽，夺取悬赏赏…"
+     ]
+    },
+    {
+     "id": "objective-zone-control",
+     "strength": "weak",
+     "basis": [
+      "标签「PvP」"
+     ]
+    },
+    {
+     "id": "corpse-run-tension",
+     "strength": "weak",
+     "basis": [
+      "标签「Extraction Shooter」"
+     ]
+    },
+    {
+     "id": "meta-insurance-floor",
+     "strength": "weak",
+     "basis": [
+      "标签「Extraction Shooter」"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 2923300,
+   "name": "Banana",
+   "nameZh": "",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/2923300/",
+   "topSellers": null,
+   "mostPlayed": {
+    "rank": 86,
+    "playingNow": 15864,
+    "peakToday": 16684
+   },
+   "genres": [
+    "冒险",
+    "休闲",
+    "独立",
+    "模拟",
+    "策略",
+    "免费开玩"
+   ],
+   "uses": [
+    {
+     "id": "exponential-multiplier-scaling",
+     "strength": "mid",
+     "basis": [
+      "标签「Incremental」"
+     ]
+    },
+    {
+     "id": "interest-compound-economy",
+     "strength": "mid",
+     "basis": [
+      "标签「Incremental」"
+     ]
+    },
+    {
+     "id": "deterministic-crafting-converter",
+     "strength": "weak",
+     "basis": [
+      "标签「Crafting」"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 1401590,
+   "name": "Disney Dreamlight Valley",
+   "nameZh": "迪士尼梦幻星谷",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/1401590/",
+   "topSellers": {
+    "rank": 87,
+    "change": "$39.99",
+    "lastWeek": 43
+   },
+   "mostPlayed": null,
+   "genres": [
+    "动作",
+    "冒险",
+    "休闲",
+    "角色扮演",
+    "模拟"
+   ],
+   "uses": [
+    {
+     "id": "interest-compound-economy",
+     "strength": "mid",
+     "basis": [
+      "标签「Farming Sim」"
+     ]
+    },
+    {
+     "id": "socket-combinatorics",
+     "strength": "weak",
+     "basis": [
+      "标签「Character Customization」"
+     ]
+    },
+    {
+     "id": "deterministic-crafting-converter",
+     "strength": "weak",
+     "basis": [
+      "标签「Crafting」"
+     ]
+    },
+    {
+     "id": "sandbox-emergent-affordance",
+     "strength": "weak",
+     "basis": [
+      "标签「Sandbox」"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 5533400,
+   "name": "Dropnauts",
+   "nameZh": "",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/5533400/",
+   "topSellers": {
+    "rank": 88,
+    "change": "-20% $24.99 $19.99",
+    "lastWeek": 0
+   },
+   "mostPlayed": null,
+   "genres": [
+    "策略"
+   ],
+   "uses": [
+    {
+     "id": "input-rng-draw",
+     "strength": "strong",
+     "basis": [
+      "标签「Roguelike」"
+     ]
+    },
+    {
+     "id": "permadeath-run",
+     "strength": "strong",
+     "basis": [
+      "标签「Roguelike」"
+     ]
+    },
+    {
+     "id": "fog-of-war-vision",
+     "strength": "mid",
+     "basis": [
+      "标签「RTS」"
+     ]
+    },
+    {
+     "id": "sandbox-emergent-affordance",
+     "strength": "weak",
+     "basis": [
+      "标签「Building」"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 1085660,
+   "name": "Destiny 2",
+   "nameZh": "命运2",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/1085660/",
+   "topSellers": {
+    "rank": 89,
+    "change": "Free To Play",
+    "lastWeek": 46
+   },
+   "mostPlayed": {
+    "rank": 93,
+    "playingNow": 14603,
+    "peakToday": 21702
+   },
+   "genres": [
+    "动作",
+    "冒险",
+    "免费开玩"
+   ],
+   "uses": [
+    {
+     "id": "loot-tier-gacha",
+     "strength": "strong",
+     "basis": [
+      "标签「Looter Shooter」",
+      "标签「MMORPG」"
+     ]
+    },
+    {
+     "id": "pvp-zero-sum-duel",
+     "strength": "mid",
+     "basis": [
+      "标签「PvP」",
+      "简介或类型里的“PvP”：…验精彩刺激的第一人称射击战斗。在剧情任务、合作和PvP模式中解锁强大能力并收集独特装备。 动作 冒…"
+     ]
+    },
+    {
+     "id": "hard-resource-sink",
+     "strength": "weak",
+     "basis": [
+      "标签「Looter Shooter」"
+     ]
+    },
+    {
+     "id": "free-market-auction",
+     "strength": "weak",
+     "basis": [
+      "标签「MMORPG」"
+     ]
+    },
+    {
+     "id": "objective-zone-control",
+     "strength": "weak",
+     "basis": [
+      "标签「PvP」"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 427520,
+   "name": "Factorio",
+   "nameZh": "",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/427520/",
+   "topSellers": null,
+   "mostPlayed": {
+    "rank": 89,
+    "playingNow": 15436,
+    "peakToday": 19889
+   },
+   "genres": [
+    "休闲",
+    "独立",
+    "模拟",
+    "策略"
+   ],
+   "uses": [
+    {
+     "id": "automation-belt-throughput",
+     "strength": "strong",
+     "basis": [
+      "标签「Automation」",
+      "简介或类型里的“流水线”：…模拟游戏，在这里你需要设计并建设出不同的自动生产流水线，不断生产出愈加复杂的工业品。尽情开动你的想象力…"
+     ]
+    },
+    {
+     "id": "deterministic-crafting-converter",
+     "strength": "weak",
+     "basis": [
+      "标签「Crafting」"
+     ]
+    },
+    {
+     "id": "sandbox-emergent-affordance",
+     "strength": "weak",
+     "basis": [
+      "标签「Sandbox」"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 4984400,
+   "name": "Towers of Babble",
+   "nameZh": "",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/4984400/",
+   "topSellers": {
+    "rank": 90,
+    "change": "$8.99",
+    "lastWeek": 0
+   },
+   "mostPlayed": null,
+   "genres": [
+    "策略"
+   ],
+   "uses": [
+    {
+     "id": "combo-decay-meter",
+     "strength": "strong",
+     "basis": [
+      "标签「Score Attack」"
+     ]
+    },
+    {
+     "id": "input-rng-draw",
+     "strength": "strong",
+     "basis": [
+      "标签「Procedural Generation」",
+      "简介或类型里的“procedural”：…lso a unique level with procedural challenges. 12 策略 单…"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 322330,
+   "name": "Don't Starve Together",
+   "nameZh": "饥荒联机版",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/322330/",
+   "topSellers": null,
+   "mostPlayed": {
+    "rank": 90,
+    "playingNow": 15351,
+    "peakToday": 45374
+   },
+   "genres": [
+    "动作",
+    "冒险",
+    "独立",
+    "角色扮演",
+    "模拟",
+    "策略"
+   ],
+   "uses": [
+    {
+     "id": "input-rng-draw",
+     "strength": "strong",
+     "basis": [
+      "标签「Roguelike」"
+     ]
+    },
+    {
+     "id": "permadeath-run",
+     "strength": "strong",
+     "basis": [
+      "标签「Roguelike」"
+     ]
+    },
+    {
+     "id": "durability-attrition",
+     "strength": "mid",
+     "basis": [
+      "标签「Open World Survival Craft」"
+     ]
+    },
+    {
+     "id": "deterministic-crafting-converter",
+     "strength": "weak",
+     "basis": [
+      "标签「Crafting」"
+     ]
+    },
+    {
+     "id": "sandbox-emergent-affordance",
+     "strength": "weak",
+     "basis": [
+      "标签「Sandbox」"
+     ]
+    },
+    {
+     "id": "corpse-run-tension",
+     "strength": "weak",
+     "basis": [
+      "标签「Open World Survival Craft」"
+     ]
+    },
+    {
+     "id": "pvp-zero-sum-duel",
+     "strength": "weak",
+     "basis": [
+      "简介或类型里的“玩家对战”：…险 独立 角色扮演 模拟 策略 单人 多人 玩家对战 线上玩家对战 局域网玩家对战 合作 在线合作…"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 1284190,
+   "name": "The Planet Crafter",
+   "nameZh": "星球工匠",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/1284190/",
+   "topSellers": {
+    "rank": 91,
+    "change": "-50% $23.99 $11.99",
+    "lastWeek": 0
+   },
+   "mostPlayed": null,
+   "genres": [
+    "冒险"
+   ],
+   "uses": [
+    {
+     "id": "automation-belt-throughput",
+     "strength": "strong",
+     "basis": [
+      "标签「Automation」"
+     ]
+    },
+    {
+     "id": "oxygen-depth-tether",
+     "strength": "strong",
+     "basis": [
+      "简介或类型里的“氧气”：…的基地、生存并改变荒芜星球的生态系统，让其能供给氧气、提升热量和大气压，打造全新的生物圈，变得适合人…"
+     ]
+    },
+    {
+     "id": "durability-attrition",
+     "strength": "mid",
+     "basis": [
+      "标签「Open World Survival Craft」",
+      "标签「Survival」"
+     ]
+    },
+    {
+     "id": "deterministic-crafting-converter",
+     "strength": "weak",
+     "basis": [
+      "标签「Crafting」"
+     ]
+    },
+    {
+     "id": "sandbox-emergent-affordance",
+     "strength": "weak",
+     "basis": [
+      "标签「Building」"
+     ]
+    },
+    {
+     "id": "corpse-run-tension",
+     "strength": "weak",
+     "basis": [
+      "标签「Open World Survival Craft」"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 739630,
+   "name": "Phasmophobia",
+   "nameZh": "Phasmophobia 恐鬼症",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/739630/",
+   "topSellers": null,
+   "mostPlayed": {
+    "rank": 91,
+    "playingNow": 15307,
+    "peakToday": 21726
+   },
+   "genres": [
+    "动作",
+    "独立",
+    "抢先体验"
+   ],
+   "uses": []
+  },
+  {
+   "appId": 3564740,
+   "name": "Where Winds Meet",
+   "nameZh": "燕云十六声",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/3564740/",
+   "topSellers": {
+    "rank": 92,
+    "change": "Free To Play",
+    "lastWeek": 50
+   },
+   "mostPlayed": null,
+   "genres": [
+    "动作",
+    "冒险",
+    "休闲",
+    "独立",
+    "大型多人在线",
+    "竞速",
+    "角色扮演",
+    "模拟",
+    "策略",
+    "免费开玩"
+   ],
+   "uses": [
+    {
+     "id": "parry-deflection",
+     "strength": "mid",
+     "basis": [
+      "标签「Souls-like」"
+     ]
+    },
+    {
+     "id": "iframes-dodge-roll",
+     "strength": "mid",
+     "basis": [
+      "标签「Souls-like」"
+     ]
+    },
+    {
+     "id": "commitment-animation",
+     "strength": "mid",
+     "basis": [
+      "标签「Souls-like」"
+     ]
+    },
+    {
+     "id": "telegraphed-windup",
+     "strength": "mid",
+     "basis": [
+      "标签「Souls-like」"
+     ]
+    },
+    {
+     "id": "stamina-commitment",
+     "strength": "mid",
+     "basis": [
+      "标签「Souls-like」"
+     ]
+    },
+    {
+     "id": "attrition-checkpoint",
+     "strength": "mid",
+     "basis": [
+      "标签「Souls-like」"
+     ]
+    },
+    {
+     "id": "corpse-run-tension",
+     "strength": "mid",
+     "basis": [
+      "标签「Souls-like」"
+     ]
+    },
+    {
+     "id": "posture-gauge",
+     "strength": "weak",
+     "basis": [
+      "标签「Souls-like」"
+     ]
+    },
+    {
+     "id": "socket-combinatorics",
+     "strength": "weak",
+     "basis": [
+      "标签「Character Customization」"
+     ]
+    },
+    {
+     "id": "hard-resource-sink",
+     "strength": "weak",
+     "basis": [
+      "标签「MMORPG」"
+     ]
+    },
+    {
+     "id": "free-market-auction",
+     "strength": "weak",
+     "basis": [
+      "标签「MMORPG」"
+     ]
+    },
+    {
+     "id": "loot-tier-gacha",
+     "strength": "weak",
+     "basis": [
+      "标签「MMORPG」"
+     ]
+    },
+    {
+     "id": "pvp-zero-sum-duel",
+     "strength": "weak",
+     "basis": [
+      "简介或类型里的“玩家对战”：…角色扮演 模拟 策略 免费开玩 单人 多人 玩家对战 线上玩家对战 合作 在线合作 跨平台多人 St…"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 8930,
+   "name": "Sid Meier's Civilization® V",
+   "nameZh": "",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/8930/",
+   "topSellers": null,
+   "mostPlayed": {
+    "rank": 92,
+    "playingNow": 14690,
+    "peakToday": 17983
+   },
+   "genres": [
+    "策略"
+   ],
+   "uses": [
+    {
+     "id": "turn-based-phase-split",
+     "strength": "strong",
+     "basis": [
+      "标签「Turn-Based Strategy」"
+     ]
+    },
+    {
+     "id": "free-market-auction",
+     "strength": "weak",
+     "basis": [
+      "标签「Economy」"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 3008130,
+   "name": "Dying Light: The Beast",
+   "nameZh": "《消逝的光芒：困兽》",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/3008130/",
+   "topSellers": {
+    "rank": 93,
+    "change": "-55% $59.99 $26.99",
+    "lastWeek": 0
+   },
+   "mostPlayed": null,
+   "genres": [
+    "动作",
+    "冒险",
+    "角色扮演"
+   ],
+   "uses": [
+    {
+     "id": "momentum-portal-conservation",
+     "strength": "weak",
+     "basis": [
+      "标签「Parkour」"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 1771300,
+   "name": "Kingdom Come: Deliverance II",
+   "nameZh": "天国：拯救2",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/1771300/",
+   "topSellers": null,
+   "mostPlayed": {
+    "rank": 94,
+    "playingNow": 14458,
+    "peakToday": 17750
+   },
+   "genres": [
+    "动作",
+    "冒险",
+    "角色扮演"
+   ],
+   "uses": [
+    {
+     "id": "output-rng-crit",
+     "strength": "weak",
+     "basis": [
+      "标签「RPG」"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 266410,
+   "name": "iRacing",
+   "nameZh": "",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/266410/",
+   "topSellers": {
+    "rank": 95,
+    "change": "$11.59",
+    "lastWeek": 0
+   },
+   "mostPlayed": null,
+   "genres": [
+    "大型多人在线",
+    "竞速",
+    "模拟",
+    "体育"
+   ],
+   "uses": [
+    {
+     "id": "pvp-zero-sum-duel",
+     "strength": "mid",
+     "basis": [
+      "标签「eSports」",
+      "简介或类型里的“多人”：…e fan and gamers al 大型多人在线 竞速 模拟 体育 单人 多人 大型多人…"
+     ]
+    },
+    {
+     "id": "seasonal-ladder-reset",
+     "strength": "weak",
+     "basis": [
+      "标签「eSports」"
+     ]
+    },
+    {
+     "id": "rubber-banding-comeback",
+     "strength": "weak",
+     "basis": [
+      "标签「Racing」"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 1643320,
+   "name": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
+   "nameZh": "潜行者2：切尔诺贝利之心",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/1643320/",
+   "topSellers": {
+    "rank": 97,
+    "change": "-40% $59.99 $35.99",
+    "lastWeek": 0
+   },
+   "mostPlayed": null,
+   "genres": [
+    "动作",
+    "冒险",
+    "角色扮演"
+   ],
+   "uses": [
+    {
+     "id": "extraction-wipe",
+     "strength": "strong",
+     "basis": [
+      "简介或类型里的“搜刮”：…界，特异点、变异体和对手都将成为你的阻碍。探索、搜刮，尽量在残酷而危险的土地上活下去。每次更新它都会…"
+     ]
+    },
+    {
+     "id": "durability-attrition",
+     "strength": "mid",
+     "basis": [
+      "标签「Survival」",
+      "简介或类型里的“搜刮”：…界，特异点、变异体和对手都将成为你的阻碍。探索、搜刮，尽量在残酷而危险的土地上活下去。每次更新它都会…"
+     ]
+    },
+    {
+     "id": "output-rng-crit",
+     "strength": "weak",
+     "basis": [
+      "标签「RPG」"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 8850,
+   "name": "BioShock® 2",
+   "nameZh": "",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/8850/",
+   "topSellers": {
+    "rank": 98,
+    "change": "-90% $19.99 $2.00",
+    "lastWeek": 0
+   },
+   "mostPlayed": null,
+   "genres": [
+    "动作"
+   ],
+   "uses": [
+    {
+     "id": "oxygen-depth-tether",
+     "strength": "weak",
+     "basis": [
+      "标签「Underwater」"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 304930,
+   "name": "Unturned",
+   "nameZh": "",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/304930/",
+   "topSellers": null,
+   "mostPlayed": {
+    "rank": 98,
+    "playingNow": 13899,
+    "peakToday": 20390
+   },
+   "genres": [
+    "动作",
+    "冒险",
+    "休闲",
+    "独立",
+    "免费开玩"
+   ],
+   "uses": [
+    {
+     "id": "loot-tier-gacha",
+     "strength": "strong",
+     "basis": [
+      "标签「Looter Shooter」"
+     ]
+    },
+    {
+     "id": "hard-resource-sink",
+     "strength": "weak",
+     "basis": [
+      "标签「Looter Shooter」"
+     ]
+    },
+    {
+     "id": "deterministic-crafting-converter",
+     "strength": "weak",
+     "basis": [
+      "标签「Crafting」"
+     ]
+    },
+    {
+     "id": "sandbox-emergent-affordance",
+     "strength": "weak",
+     "basis": [
+      "标签「Sandbox」"
+     ]
+    },
+    {
+     "id": "pvp-zero-sum-duel",
+     "strength": "weak",
+     "basis": [
+      "简介或类型里的“玩家对战”：…作 冒险 休闲 独立 免费开玩 单人 多人 玩家对战 线上玩家对战 局域网玩家对战 合作 在线合作…"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 1962700,
+   "name": "Subnautica 2",
+   "nameZh": "Subnautica 2：异星水域",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/1962700/",
+   "topSellers": {
+    "rank": 99,
+    "change": "$29.99",
+    "lastWeek": 0
+   },
+   "mostPlayed": null,
+   "genres": [
+    "动作",
+    "冒险",
+    "抢先体验"
+   ],
+   "uses": [
+    {
+     "id": "durability-attrition",
+     "strength": "mid",
+     "basis": [
+      "标签「Survival」",
+      "简介或类型里的“建造”：…可以单人游玩，也可以与好友组队开启四人合作模式。建造专属基地，制作不同工具，适应环境，水下求生。探索…"
+     ]
+    },
+    {
+     "id": "oxygen-depth-tether",
+     "strength": "weak",
+     "basis": [
+      "标签「Underwater」"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 1281930,
+   "name": "tModLoader",
+   "nameZh": "",
+   "type": "mod",
+   "url": "https://store.steampowered.com/app/1281930/",
+   "topSellers": null,
+   "mostPlayed": {
+    "rank": 99,
+    "playingNow": 13897,
+    "peakToday": 23044
+   },
+   "genres": [
+    "动作",
+    "冒险",
+    "独立",
+    "角色扮演",
+    "免费开玩"
+   ],
+   "uses": [
+    {
+     "id": "durability-attrition",
+     "strength": "mid",
+     "basis": [
+      "标签「Survival」",
+      "简介或类型里的“建造”：…tModLoader 挖掘、战斗、建造，用 tModLoader 在玩家制作的模组世界…"
+     ]
+    },
+    {
+     "id": "output-rng-crit",
+     "strength": "weak",
+     "basis": [
+      "标签「RPG」"
+     ]
+    },
+    {
+     "id": "sandbox-emergent-affordance",
+     "strength": "weak",
+     "basis": [
+      "标签「Sandbox」"
+     ]
+    },
+    {
+     "id": "pvp-zero-sum-duel",
+     "strength": "weak",
+     "basis": [
+      "简介或类型里的“玩家对战”：…冒险 独立 角色扮演 免费开玩 单人 多人 玩家对战 线上玩家对战 合作 在线合作 Steam 创意…"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 3669870,
+   "name": "CONTROL Resonant",
+   "nameZh": "控制: 共振",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/3669870/",
+   "topSellers": {
+    "rank": 100,
+    "change": "-20% $59.99 $47.99",
+    "lastWeek": 4
+   },
+   "mostPlayed": null,
+   "genres": [
+    "动作",
+    "冒险",
+    "角色扮演"
+   ],
+   "uses": [
+    {
+     "id": "kishotenketsu-level-arc",
+     "strength": "mid",
+     "basis": [
+      "标签「3D Platformer」"
+     ]
+    },
+    {
+     "id": "loot-tier-gacha",
+     "strength": "weak",
+     "basis": [
+      "标签「Hack and Slash」"
+     ]
+    }
+   ]
+  },
+  {
+   "appId": 2073850,
+   "name": "THE FINALS",
+   "nameZh": "",
+   "type": "game",
+   "url": "https://store.steampowered.com/app/2073850/",
+   "topSellers": null,
+   "mostPlayed": {
+    "rank": 100,
+    "playingNow": 13671,
+    "peakToday": 17673
+   },
+   "genres": [
+    "动作",
+    "免费开玩"
+   ],
+   "uses": [
+    {
+     "id": "shrinking-zone",
+     "strength": "strong",
+     "basis": [
+      "标签「Battle Royale」"
+     ]
+    },
+    {
+     "id": "role-trinity-synergy",
+     "strength": "strong",
+     "basis": [
+      "标签「Class-Based」"
+     ]
+    },
+    {
+     "id": "passive-regen",
+     "strength": "mid",
+     "basis": [
+      "标签「Arena Shooter」"
+     ]
+    },
+    {
+     "id": "pvp-zero-sum-duel",
+     "strength": "mid",
+     "basis": [
+      "标签「PvP」",
+      "简介或类型里的“竞技”：…立即加入在以全世界著名城市为背景的虚拟竞技场，展开激烈战斗的竞技秀《THE FINALS》…"
+     ]
+    },
+    {
+     "id": "push-forward-sustain",
+     "strength": "weak",
+     "basis": [
+      "标签「Arena Shooter」"
+     ]
+    },
+    {
+     "id": "socket-combinatorics",
+     "strength": "weak",
+     "basis": [
+      "标签「Character Customization」"
+     ]
+    },
+    {
+     "id": "objective-zone-control",
+     "strength": "weak",
+     "basis": [
+      "标签「PvP」"
+     ]
+    },
+    {
+     "id": "seasonal-ladder-reset",
+     "strength": "weak",
+     "basis": [
+      "标签「Competitive」"
+     ]
+    }
+   ]
+  }
+ ]
+}

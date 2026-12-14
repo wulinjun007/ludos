@@ -3,13 +3,15 @@ import { readFileSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { performance } from "node:perf_hooks";
-import { mechanics, layers, stats, rules, resources, byId } from "./lib/data.mjs";
+import { mechanics, layers, stats, rules, resources, byId, charts } from "./lib/data.mjs";
 import { setBuildLabel } from "./lib/layout.mjs";
 import { toMarkdown } from "./lib/markdown.mjs";
 import { tokensCss } from "./lib/tokens.mjs";
 import { homePage, lexiconPage, mechanicPage } from "./pages/core.mjs";
 import { graphPage, timelinePage, reactorPage, labsPage, labUncertaintyPage, labTimingPage } from "./pages/tools.mjs";
 import { resourcesPage, methodPage, apiPage, notFoundPage } from "./pages/info.mjs";
+import { chartsPage } from "./pages/charts.mjs";
+import { chartGames } from "./lib/chartData.mjs";
 
 const lib = dirname(fileURLToPath(import.meta.url));
 export const ROOT = join(lib, "..");
@@ -38,6 +40,7 @@ export function buildAll() {
   for (const m of mechanics) add(`lexicon/${m.id}/index.html`, mechanicPage(m));
   add("graph/index.html", graphPage());
   add("timeline/index.html", timelinePage());
+  add("charts/index.html", chartsPage());
   add("reactor/index.html", reactorPage());
   add("labs/index.html", labsPage());
   add("labs/uncertainty/index.html", labUncertaintyPage());
@@ -123,6 +126,20 @@ export function buildAll() {
     { url: "api/v1/resources.json", content: JSON.stringify(resources, null, 1) },
     { url: "api/v1/status.json", content: JSON.stringify({ generatedAt: new Date().toISOString(), ...stats }, null, 1) },
     { url: "api/v1/mechanic.schema.json", content: read("schema/mechanic.schema.json") },
+    {
+      url: "api/v1/charts.json",
+      content: JSON.stringify(
+        {
+          kind: "inferred-mechanic-attributions",
+          review: "ai-draft",
+          source: charts.source,
+          note: "每个游戏的机制是按 Steam 公开的类型标签和商店简介推断的，basis 字段写明依据；strength 取 sourced（按公开资料补充，带 source）/ strong / mid / weak。没有逐款试玩确认，也没有经过人工评审。",
+          games: chartGames.map((g) => ({ appId: g.appId, name: g.name, nameZh: g.nameZh ?? "", type: g.type ?? "", url: `https://store.steampowered.com/app/${g.appId}/`, topSellers: g.topSellers ?? null, mostPlayed: g.mostPlayed ?? null, genres: g.genres ?? [], uses: g.uses.map((u) => ({ id: u.id, strength: u.strength, basis: u.basis, ...(u.source ? { source: u.source } : {}) })) }))
+        },
+        null,
+        1
+      )
+    },
     { url: "llms.txt", content: llmsTxt(list) },
     { url: ".nojekyll", content: "" },
     { url: "sitemap.xml", content: sitemap },
@@ -131,7 +148,7 @@ export function buildAll() {
     { url: "assets/models.js", content: read("src/lib/models.mjs") },
     { url: "assets/rules.js", content: read("src/lib/rules.mjs") },
     { url: "assets/mark.svg", content: read("src/static/mark.svg") },
-    ...["app.js", "reactor.js", "lab-uncertainty.js", "lab-timing.js"].map((f) => ({ url: `assets/${f}`, content: read(`src/static/${f}`) }))
+    ...["app.js", "reactor.js", "lab-uncertainty.js", "lab-timing.js", "charts.js"].map((f) => ({ url: `assets/${f}`, content: read(`src/static/${f}`) }))
   ];
 
   const bytes = (s) => Buffer.byteLength(s, "utf8");
@@ -168,6 +185,7 @@ function llmsTxt(list) {
     `- [词库](lexicon/)`,
     `- [组合反应堆](reactor/) 与 [规则 JSON](api/v1/rules.json)`,
     `- [不确定性实验室](labs/uncertainty/)、[时机沙盒](labs/timing/)`,
+    `- [Steam 榜单与机制](charts/) 与 [榜单 JSON](api/v1/charts.json)（机制匹配是按标签和简介推断的，basis 字段写明依据）`,
     `- [资料库](resources/)（链接均经访问确认）`,
     `- [方法与可信度](method/)`,
     `- [数据状态 JSON](api/v1/status.json)`,

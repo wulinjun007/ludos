@@ -5,6 +5,7 @@ import { starMap, layerStack, egoGraph, stateFlow, resourceFlow, EGO_LIMIT } fro
 import { vtag, draftTag, sectionHead, codeBlock } from "../lib/ui.mjs";
 import { page, icon } from "../lib/layout.mjs";
 import { toMarkdown } from "../lib/markdown.mjs";
+import { gamesUsing, strengthOf } from "../lib/chartData.mjs";
 
 const sourceStats = () => {
   const v = stats.verification.primarySource ?? { total: 0 };
@@ -57,11 +58,12 @@ export function homePage() {
 
   <section class="section section--alt">
     <div class="wrap">
-      ${sectionHead("怎么用", "三种打开方式")}
+      ${sectionHead("怎么用", "四种打开方式")}
       <ol class="use-list">
         <li class="use"><span class="use-num">01</span><div class="use-body"><h3 class="title2">动手之前，先看组合会不会踩坑</h3><p>把打算用的机制放进组合反应堆。它按 ${rules.length} 条规则指出风险在哪，并列出能解除风险的机制。规则是启发式的，命中不代表一定出问题。</p><a class="link-arrow" href="reactor/">进入反应堆 ${icon("arrow")}</a></div></li>
         <li class="use"><span class="use-num">02</span><div class="use-body"><h3 class="title2">调数值的时候，看分布怎么变</h3><p>两个实验室。一个比较四种随机模型的长尾，一个算清楚判定窗口和输入缓冲到底值多少命中率。里面的数字都由你的浏览器当场算出来。</p><a class="link-arrow" href="labs/">进实验室 ${icon("arrow")}</a></div></li>
         <li class="use"><span class="use-num">03</span><div class="use-body"><h3 class="title2">写进 AI 的上下文</h3><p>每个条目底部可以把这一页复制成 Markdown。也有 JSON 接口和给 AI 读的 llms.txt。复制出去的内容带着同样的核验标记，AI 不会把未核验的东西当成定论。</p><a class="link-arrow" href="api/">看接口 ${icon("arrow")}</a></div></li>
+        <li class="use"><span class="use-num">04</span><div class="use-body"><h3 class="title2">看看卖得最好、玩的人最多的游戏在用什么</h3><p>Steam 畅销榜和畅玩榜各取前 100，逐款列出用到的机制，并写明每个判断的依据。</p><a class="link-arrow" href="charts/">看榜单 ${icon("arrow")}</a></div></li>
       </ol>
     </div>
   </section>
@@ -142,6 +144,20 @@ export function lexiconPage() {
 }
 
 // ---------------------------------------------------------------- mechanic detail
+/** Games on the Steam charts that use this mechanic; the basis for each is on the charts page. */
+const chartExamples = (id) => {
+  const sourced = gamesUsing(id, "sourced").filter((g) => strengthOf(g, id) === "sourced");
+  const strong = gamesUsing(id, "strong").filter((g) => !sourced.includes(g));
+  const mid = gamesUsing(id, "mid").filter((g) => !strong.includes(g)).slice(0, 8);
+  const label = (g) => g.nameZh || g.name;
+  if (!sourced.length && !strong.length && !mid.length) return html`<p class="footnote">Steam 两张榜单上，暂时没有能对上这个机制的游戏。</p>`;
+  return html`<p class="section-note">按 Steam 的类型标签和商店简介推断，每一条的依据写在榜单页。</p>
+    ${sourced.length ? html`<p class="section-note">有出处</p><ul class="chiprow">${sourced.slice(0, 12).map((g) => html`<li><a class="chip is-sourced" href="../../charts/#app-${g.appId}">${label(g)}</a></li>`)}</ul>` : ""}
+    ${strong.length ? html`<p class="section-note">直接对应</p><ul class="chiprow">${strong.slice(0, 12).map((g) => html`<li><a class="chip" href="../../charts/#app-${g.appId}">${label(g)}</a></li>`)}</ul>` : ""}
+    ${mid.length ? html`<p class="section-note">类型常见</p><ul class="chiprow">${mid.map((g) => html`<li><a class="chip is-dim" href="../../charts/#app-${g.appId}">${label(g)}</a></li>`)}</ul>` : ""}
+    <p class="footnote"><a href="../../charts/">到榜单页逐款看</a></p>`;
+};
+
 export function mechanicPage(m) {
   const L = layerOf(m);
   const nb = neighbors(m.id);
@@ -159,7 +175,7 @@ export function mechanicPage(m) {
   };
   const chips = (list) => (list.length ? html`<ul class="chiprow">${list.map((n) => html`<li><a class="chip ln-${n.layer}" href="../${n.id}/"><i class="dot"></i>${n.name}</a></li>`)}</ul>` : html`<p class="footnote">暂无标注。</p>`);
   const chap = [
-    ["mechanism", "机制"], ["params", "参数"], ["relations", "关系"], ["lineage", "演变"], ["failure", "失效"], ["criteria", "验收"], ["sources", "出处"], ["code", "代码"]
+    ["mechanism", "机制"], ["params", "参数"], ["relations", "关系"], ["charts", "榜单"], ["lineage", "演变"], ["failure", "失效"], ["criteria", "验收"], ["sources", "出处"], ["code", "代码"]
   ];
   const jsonld = {
     "@context": "https://schema.org",
@@ -207,6 +223,11 @@ export function mechanicPage(m) {
         ${egoGraph(m, { href: (id) => `../${id}/` })}
         <p class="footnote">关系标注同样是 AI 起草的，没有经过评审。</p>
         ${more.length ? html`<p class="section-note">图上每侧最多画 ${EGO_LIMIT} 个，其余 ${more.length} 个：</p>${chips(more)}` : ""}
+      </section>
+
+      <section id="charts" class="doc-sec">
+        <h2 class="title1">榜单上的例子</h2>
+        ${chartExamples(m.id)}
       </section>
 
       <section id="lineage" class="doc-sec">

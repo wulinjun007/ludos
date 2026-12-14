@@ -20,7 +20,7 @@
 <a class="skip" href="#main">跳到正文</a>
 <header class="nav" id="site-menu"><div class="nav-inner">
   <a class="brand" href="../../" aria-label="LUDOS 首页"><svg class="brand-mark" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><circle class="bm-0" cx="12.00" cy="4.00" r="3.1"/><circle class="bm-1" cx="18.93" cy="8.00" r="3.1"/><circle class="bm-2" cx="18.93" cy="16.00" r="3.1"/><circle class="bm-3" cx="12.00" cy="20.00" r="3.1"/><circle class="bm-4" cx="5.07" cy="16.00" r="3.1"/><circle class="bm-5" cx="5.07" cy="8.00" r="3.1"/></svg><span>LUDOS</span></a>
-  <nav class="nav-links" id="nav-links" aria-label="主导航"><a href="../../lexicon/" aria-current="page">词库</a><a href="../../graph/">星图</a><a href="../../timeline/">时间线</a><a href="../../reactor/">反应堆</a><a href="../../labs/">实验室</a><a href="../../resources/">资料库</a><a href="../../method/">方法</a></nav>
+  <nav class="nav-links" id="nav-links" aria-label="主导航"><a href="../../lexicon/" aria-current="page">词库</a><a href="../../charts/">榜单</a><a href="../../graph/">星图</a><a href="../../timeline/">时间线</a><a href="../../reactor/">反应堆</a><a href="../../labs/">实验室</a><a href="../../resources/">资料库</a><a href="../../method/">方法</a></nav>
   <button class="nav-menu" type="button" data-menu-toggle aria-expanded="false" aria-controls="nav-links">菜单</button>
   <button class="theme-toggle" type="button" data-theme-toggle aria-label="在深色和浅色之间切换"><svg class="ic ic-sun" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="ic ic-moon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5z"/></svg></button>
 </div></header>
@@ -34,7 +34,7 @@
       <p class="doc-status"><span class="tag tag--draft" title="这段内容由 AI 起草，尚未经过人工评审。">AI 起草 · 未评审</span><span>这一页的正文由 AI 起草，没有经过人工评审，也没有实测依据。数字和出处旁边的标签，说明它有没有被核验过。</span></p>
     </div>
   </header>
-  <nav class="chapnav" aria-label="本页章节"><div class="wrap chapnav-inner"><a href="#mechanism">机制</a><a href="#params">参数</a><a href="#relations">关系</a><a href="#lineage">演变</a><a href="#failure">失效</a><a href="#criteria">验收</a><a href="#sources">出处</a><a href="#code">代码</a></div></nav>
+  <nav class="chapnav" aria-label="本页章节"><div class="wrap chapnav-inner"><a href="#mechanism">机制</a><a href="#params">参数</a><a href="#relations">关系</a><a href="#charts">榜单</a><a href="#lineage">演变</a><a href="#failure">失效</a><a href="#criteria">验收</a><a href="#sources">出处</a><a href="#code">代码</a></div></nav>
   <div class="wrap doc-grid">
     <article class="doc-main">
       <section id="mechanism" class="doc-sec">
@@ -67,6 +67,11 @@
   </svg>
         <p class="footnote">关系标注同样是 AI 起草的，没有经过评审。</p>
         
+      </section>
+
+      <section id="charts" class="doc-sec">
+        <h2 class="title1">榜单上的例子</h2>
+        <p class="footnote">Steam 两张榜单上，暂时没有能对上这个机制的游戏。</p>
       </section>
 
       <section id="lineage" class="doc-sec">
@@ -196,7 +201,7 @@ export function onTakeDamage(p: Player, dmg: number) {
 <footer class="footer">
   <div class="wrap footer-grid">
     <div class="footer-intro"><p class="footer-brand"><svg class="brand-mark" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><circle class="bm-0" cx="12.00" cy="4.00" r="3.1"/><circle class="bm-1" cx="18.93" cy="8.00" r="3.1"/><circle class="bm-2" cx="18.93" cy="16.00" r="3.1"/><circle class="bm-3" cx="12.00" cy="20.00" r="3.1"/><circle class="bm-4" cx="5.07" cy="16.00" r="3.1"/><circle class="bm-5" cx="5.07" cy="8.00" r="3.1"/></svg><span>LUDOS</span></p><p>游戏玩法知识库。内容目前是 AI 起草的初稿，还没有经过人工评审。每一条陈述都标着它可不可信。</p></div>
-    <nav class="footer-col" aria-label="浏览"><p class="footer-h">浏览</p><a href="../../lexicon/">词库</a><a href="../../graph/">星图</a><a href="../../timeline/">时间线</a></nav>
+    <nav class="footer-col" aria-label="浏览"><p class="footer-h">浏览</p><a href="../../lexicon/">词库</a><a href="../../charts/">榜单</a><a href="../../graph/">星图</a><a href="../../timeline/">时间线</a></nav>
     <nav class="footer-col" aria-label="动手"><p class="footer-h">动手</p><a href="../../reactor/">组合反应堆</a><a href="../../labs/uncertainty/">不确定性实验室</a><a href="../../labs/timing/">时机沙盒</a></nav>
     <nav class="footer-col" aria-label="依据"><p class="footer-h">依据</p><a href="../../resources/">资料库</a><a href="../../method/">方法与可信度</a><a href="../../api/">JSON 接口</a><a href="../../llms.txt">llms.txt</a></nav>
   </div>

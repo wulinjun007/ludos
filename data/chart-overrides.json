@@ -1,0 +1,93 @@
+{
+  "note": "榜单机制匹配的人工核对结果。drop：按标签推断出来的误判，写明原因；add：标签和简介里看不出来的标志性机制，按公开资料补充，附出处和原文。出处页在 2026-12-15 打开核对过原文；两项都没有经过人工评审。",
+  "checkedAt": "2026-12-15",
+  "drop": {
+    "552990": {
+      "turn-based-phase-split": "「Turn-Based Combat」是用户误标，战舰世界是实时射击"
+    },
+    "553850": {
+      "extraction-wipe": "「Extraction Shooter」是用户误标，绝地潜兵 2 是任务制合作射击，阵亡不丢装备",
+      "meta-insurance-floor": "同上，没有保险或安全箱"
+    }
+  },
+  "add": [
+    {
+      "appId": 550,
+      "id": "ai-director-pacing",
+      "note": "资料补充：导演系统按每名玩家当下的处境决定敌人的数量和位置",
+      "source": { "label": "Left 4 Dead Wiki · The Director", "url": "https://left4dead.fandom.com/wiki/The_Director", "quote": "Instead of set spawn points for enemies, the Director places enemies in varying positions and numbers based upon each player's current situation" }
+    },
+    {
+      "appId": 730,
+      "id": "rubber-banding-comeback",
+      "note": "资料补充：连败补偿金，输的回合越多，下一回合拿到的钱越多",
+      "source": { "label": "Counter-Strike Wiki · Money", "url": "https://counterstrike.fandom.com/wiki/Money", "quote": "Round loss bonuses are based on the count of a team's round losses." }
+    },
+    {
+      "appId": 730,
+      "id": "hard-resource-sink",
+      "note": "资料补充：钱只在买装备或受罚时花掉，买来的装备随回合清空",
+      "source": { "label": "Counter-Strike Wiki · Money", "url": "https://counterstrike.fandom.com/wiki/Money", "quote": "The amount of money the player owns is retained between rounds, and is only lost when the player buys equipment or incurs a penalty" }
+    },
+    {
+      "appId": 570,
+      "id": "bounty-shutdown-sink",
+      "note": "资料补充：终结对方连杀的人拿到一笔额外赏金",
+      "source": { "label": "Dota 2 Wiki · Gold", "url": "https://dota2.fandom.com/wiki/Gold", "quote": "An additional gold bounty is granted to the player that ends another player's kill streak; this is sometimes called Shutdown Gold." }
+    },
+    {
+      "appId": 1174180,
+      "id": "tactical-time-dilation",
+      "note": "资料补充：死亡之眼放慢时间并标记多个目标",
+      "source": { "label": "Wikipedia · Red Dead Redemption 2（Gameplay 一节）", "url": "https://en.wikipedia.org/wiki/Red_Dead_Redemption_2", "quote": "The player can use Dead Eye to slow down time and mark targets." }
+    },
+    {
+      "appId": 1091500,
+      "id": "tactical-time-dilation",
+      "note": "资料补充：义体「时滞」把时间放慢一段，玩家自己不受影响",
+      "source": { "label": "Cyberpunk Wiki · Sandevistan", "url": "https://cyberpunk.fandom.com/wiki/Sandevistan", "quote": "By default, Sandevistan will slow down time to a certain percentage for a set duration." }
+    },
+    {
+      "appId": 230410,
+      "id": "deterministic-crafting-converter",
+      "note": "资料补充：铸造台按蓝图列出的部件合成，攒够材料就能确定做出这件东西",
+      "source": { "label": "WARFRAME Wiki · Foundry", "url": "https://wiki.warframe.com/w/Crafting", "quote": "Forging an item involves acquiring the blueprint for that item, gathering the necessary components specified by that blueprint, initializing the build process, and waiting for the item to complete in real-time." }
+    },
+    {
+      "appId": 230410,
+      "id": "free-market-auction",
+      "note": "资料补充：玩家之间可以直接交易物品",
+      "source": { "label": "WARFRAME Wiki · Trading", "url": "https://wiki.warframe.com/w/Trading", "quote": "The Trading System allows players to trade any tradables (see below) at the Clan Dojo" }
+    },
+    {
+      "appId": 2694490,
+      "id": "socket-combinatorics",
+      "note": "资料补充：技能来自宝石，辅助宝石插在技能上改变它的效果",
+      "source": { "label": "Path of Exile 2 Wiki · Gem", "url": "https://www.poe2wiki.net/wiki/Support_gem", "quote": "Gems are a type of item that either grants a skill (skill gem) or modifies a skill (support gem) when placed into a gem socket." }
+    },
+    {
+      "appId": 440,
+      "id": "deterministic-crafting-converter",
+      "note": "资料补充：按蓝图合成，照着配方做出来的就是配方写的那件",
+      "source": { "label": "Official Team Fortress Wiki · Crafting", "url": "https://wiki.teamfortress.com/wiki/Crafting", "quote": "After following a valid blueprint recipe, the player gains the item specified by the blueprint." }
+    },
+    {
+      "appId": 440,
+      "id": "free-market-auction",
+      "note": "资料补充：玩家之间可以直接交换物品",
+      "source": { "label": "Official Team Fortress Wiki · Trading", "url": "https://wiki.teamfortress.com/wiki/Trading", "quote": "Trading is a system that lets players exchange items with other players." }
+    },
+    {
+      "appId": 892970,
+      "id": "corpse-run-tension",
+      "note": "资料补充：死后装备留在墓碑里，要跑回去取",
+      "source": { "label": "Valheim Wiki · Death", "url": "https://valheim.fandom.com/wiki/Death", "quote": "The tombstone contains all of the player equipment and is accessible by anyone who finds it." }
+    },
+    {
+      "appId": 39210,
+      "id": "role-trinity-synergy",
+      "note": "资料补充：职业指南把战斗职业分成坦克、治疗和输出三类",
+      "source": {"label":"FINAL FANTASY XIV 官方职业指南","url":"https://na.finalfantasyxiv.com/jobguide/battle/","quote":"\"High in HP and trained in defense\" … \"to mend wounded companions\" … \"Melee DPS\", \"Physical Ranged DPS\", and \"Magical Ranged DPS\""}
+    }
+  ]
+}

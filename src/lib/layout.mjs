@@ -4,6 +4,7 @@ import { stats } from "./data.mjs";
 
 export const NAV = [
   ["lexicon", "词库", "lexicon/"],
+  ["charts", "榜单", "charts/"],
   ["graph", "星图", "graph/"],
   ["timeline", "时间线", "timeline/"],
   ["reactor", "反应堆", "reactor/"],
@@ -43,7 +44,7 @@ const nav = (r, active) => html`<header class="nav" id="site-menu"><div class="n
 const footer = (r) => html`<footer class="footer">
   <div class="wrap footer-grid">
     <div class="footer-intro"><p class="footer-brand">${brandMark()}<span>LUDOS</span></p><p>游戏玩法知识库。内容目前是 AI 起草的初稿，还没有经过人工评审。每一条陈述都标着它可不可信。</p></div>
-    <nav class="footer-col" aria-label="浏览"><p class="footer-h">浏览</p><a href="${r}lexicon/">词库</a><a href="${r}graph/">星图</a><a href="${r}timeline/">时间线</a></nav>
+    <nav class="footer-col" aria-label="浏览"><p class="footer-h">浏览</p><a href="${r}lexicon/">词库</a><a href="${r}charts/">榜单</a><a href="${r}graph/">星图</a><a href="${r}timeline/">时间线</a></nav>
     <nav class="footer-col" aria-label="动手"><p class="footer-h">动手</p><a href="${r}reactor/">组合反应堆</a><a href="${r}labs/uncertainty/">不确定性实验室</a><a href="${r}labs/timing/">时机沙盒</a></nav>
     <nav class="footer-col" aria-label="依据"><p class="footer-h">依据</p><a href="${r}resources/">资料库</a><a href="${r}method/">方法与可信度</a><a href="${r}api/">JSON 接口</a><a href="${r}llms.txt">llms.txt</a></nav>
   </div>

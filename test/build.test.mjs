@@ -12,7 +12,7 @@ const STATUS = new Set(["confirmed", "corrected", "partial", "wrong", "not-found
 
 test("build produces every route", () => {
   for (const must of ["index.html", "lexicon/index.html", "graph/index.html", "timeline/index.html", "reactor/index.html", "labs/index.html",
-    "labs/uncertainty/index.html", "labs/timing/index.html", "resources/index.html", "method/index.html", "api/index.html", "404.html", "llms.txt", ".nojekyll"]) {
+    "labs/uncertainty/index.html", "labs/timing/index.html", "resources/index.html", "method/index.html", "charts/index.html", "api/index.html", "404.html", "llms.txt", ".nojekyll", "assets/charts.js", "api/v1/charts.json"]) {
     assert.ok(allUrls.has(must), must);
   }
   for (const m of mechanics) {
@@ -87,6 +87,35 @@ test("the API says ai-draft everywhere and uses only known status values", () =>
     for (const s of d.sources) assert.ok(STATUS.has(s.status), `${m.id}: ${s.status}`);
     for (const p of d.parameters) assert.ok(STATUS.has(p.range.status) && STATUS.has(p.reference.status));
     assert.ok(!("metrics" in d), `${m.id}: no invented scores in the API`);
+  }
+});
+
+test("chart attributions name known mechanics, each with a stated basis, and are reachable from every mechanic page", () => {
+  const api = JSON.parse(built.files.find((f) => f.url === "api/v1/charts.json").content);
+  assert.equal(api.review, "ai-draft");
+  assert.ok(api.games.length >= 150, `${api.games.length} chart entries`);
+  const ids = new Set(mechanics.map((m) => m.id));
+  const chartsPage = built.pages.find((p) => p.url === "charts/index.html").html;
+  const withMechanics = new Set();
+  for (const g of api.games) {
+    assert.ok(chartsPage.includes(`id="app-${g.appId}"`), g.name);
+    for (const u of g.uses) {
+      assert.ok(ids.has(u.id), `${g.name}: ${u.id}`);
+      assert.ok(["sourced", "strong", "mid", "weak"].includes(u.strength), `${g.name}: ${u.strength}`);
+      assert.ok(u.basis.length >= 1 && u.basis.every((b) => /^(标签「.+」|简介或类型里的“.+”|资料补充：.+)/.test(b)), `${g.name}: ${u.id} has no stated basis`);
+      // A sourced addition is the one kind that outranks the tags, so it must carry its source.
+      assert.equal(u.strength === "sourced", /^https:\/\//.test(u.source?.url ?? ""), `${g.name}: ${u.id} sourced additions need a source URL`);
+      if (u.source) assert.ok(u.source.quote && u.source.label, `${g.name}: ${u.id} source needs a label and a quote`);
+      withMechanics.add(u.id);
+    }
+  }
+  // data/chart-overrides.json falls back to empty when it does not parse; catch that here.
+  assert.ok(api.games.some((g) => g.uses.some((u) => u.strength === "sourced")), "no sourced additions: is data/chart-overrides.json valid JSON?");
+  assert.ok(withMechanics.size >= 40, `only ${withMechanics.size} mechanics appear on the charts`);
+  for (const m of mechanics) {
+    const p = built.pages.find((x) => x.url === `lexicon/${m.id}/index.html`).html;
+    assert.ok(p.includes("<section id=\"charts\" class=\"doc-sec\">"), m.id);
+    assert.ok(p.includes("../../charts/"), `${m.id} links to the charts page`);
   }
 });
 

@@ -12,7 +12,12 @@ const CHARTS = { topSellers: "https://store.steampowered.com/charts/topselling",
 mkdirSync(RAW, { recursive: true });
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
-const strip = (s) => s.replace(/<[^>]+>/g, " ").replace(/&amp;/g, "&").replace(/&quot;/g, '"').replace(/&#\d+;|&[a-z]+;/g, " ").replace(/\s+/g, " ").trim();
+const entity = (m, body) => {
+  const code = /^&#(x[0-9a-f]+|\d+);$/i.exec(m);
+  if (!code) return " ";
+  try { return String.fromCodePoint(code[1][0].toLowerCase() === "x" ? parseInt(code[1].slice(1), 16) : +code[1]); } catch { return " "; }
+};
+const strip = (s) => s.replace(/<[^>]+>/g, " ").replace(/&quot;/g, "\"").replace(/&#x[0-9a-f]+;|&#\d+;|&[a-z]+;/gi, entity).replace(/\s+/g, " ").trim();
 const num = (s) => +String(s).replace(/[^\d-]/g, "");
 
 async function get(url, cacheFile, { asJson = false, cookie = "" } = {}) {
@@ -72,6 +77,7 @@ for (const g of [...byApp.values()].sort((a, b) => Math.min(a.topSellers?.rank ?
       out.nameZh = d.name && d.name !== g.name ? d.name : "";
       out.description = String(d.short_description ?? "").slice(0, 220);
       out.releaseDate = d.release_date?.date ?? "";
+      out.type = d.type ?? ""; // "game", "application", "dlc", …
       out.isFree = d.is_free ?? false;
       out.developers = (d.developers ?? []).slice(0, 3);
       out.genres = (d.genres ?? []).map((x) => (typeof x === "string" ? x : x.description));

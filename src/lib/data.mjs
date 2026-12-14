@@ -40,6 +40,8 @@ export const projectRisks = PROJECT_RISKS;
 // Verification verdicts, talks and resources are produced by scripts/ and read in at build time.
 export const verification = readJson("data/verification.json", { rows: {} });
 export const talks = readJson("data/talks.json", { talks: [] });
+export const charts = readJson("data/charts.json", { games: [] });
+export const chartOverrides = readJson("data/chart-overrides.json", { drop: {}, add: [] });
 export const resources = readJson("data/resources.json", { github: [], web: [], design: [] });
 
 export const VERDICTS = {
