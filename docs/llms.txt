@@ -13,6 +13,7 @@
 - [组合反应堆](reactor/) 与 [规则 JSON](api/v1/rules.json)
 - [不确定性实验室](labs/uncertainty/)、[时机沙盒](labs/timing/)
 - [Steam 榜单与机制](charts/) 与 [榜单 JSON](api/v1/charts.json)（机制匹配是按标签和简介推断的，basis 字段写明依据）
+- 其他平台：[App Store](charts/appstore/) · [Google Play](charts/googleplay/) · [抖音小游戏](charts/douyin/) · [微信小游戏](charts/wechat/) · [中国安卓商店](charts/android/)，合在一个 [JSON](api/v1/charts-platforms.json) 里
 - [资料库](resources/)（链接均经访问确认）
 - [方法与可信度](method/)
 - [数据状态 JSON](api/v1/status.json)

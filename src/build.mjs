@@ -3,15 +3,16 @@ import { readFileSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { performance } from "node:perf_hooks";
-import { mechanics, layers, stats, rules, resources, byId, charts } from "./lib/data.mjs";
+import { mechanics, layers, stats, rules, resources, byId, charts, platformCharts } from "./lib/data.mjs";
 import { setBuildLabel } from "./lib/layout.mjs";
 import { toMarkdown } from "./lib/markdown.mjs";
 import { tokensCss } from "./lib/tokens.mjs";
 import { homePage, lexiconPage, mechanicPage } from "./pages/core.mjs";
 import { graphPage, timelinePage, reactorPage, labsPage, labUncertaintyPage, labTimingPage } from "./pages/tools.mjs";
 import { resourcesPage, methodPage, apiPage, notFoundPage } from "./pages/info.mjs";
-import { chartsPage } from "./pages/charts.mjs";
-import { chartGames } from "./lib/chartData.mjs";
+import { chartsPage, platformPage } from "./pages/charts.mjs";
+import { chartGames, platforms, platformSorted } from "./lib/chartData.mjs";
+const chartsPlatforms = platformCharts;
 
 const lib = dirname(fileURLToPath(import.meta.url));
 export const ROOT = join(lib, "..");
@@ -41,6 +42,7 @@ export function buildAll() {
   add("graph/index.html", graphPage());
   add("timeline/index.html", timelinePage());
   add("charts/index.html", chartsPage());
+  for (const p of platforms) add(`charts/${p.id}/index.html`, platformPage(p));
   add("reactor/index.html", reactorPage());
   add("labs/index.html", labsPage());
   add("labs/uncertainty/index.html", labUncertaintyPage());
@@ -140,6 +142,20 @@ export function buildAll() {
         1
       )
     },
+    {
+      url: "api/v1/charts-platforms.json",
+      content: JSON.stringify(
+        {
+          kind: "inferred-mechanic-attributions",
+          review: "ai-draft",
+          note: "App Store、Google Play、抖音小游戏、微信小游戏和中国安卓商店的榜单快照与机制推断。没有逐款试玩确认，也没有经过人工评审。",
+          generatedAt: chartsPlatforms.generatedAt,
+          platforms: platforms.map((p) => ({ id: p.id, name: p.name, region: p.region, source: p.source, lists: p.lists, games: platformSorted(p).map((g) => ({ id: g.id, name: g.name, developer: g.developer ?? "", url: g.url ?? "", tags: g.tags ?? [], lists: g.lists, uses: g.uses.map((u) => ({ id: u.id, strength: u.strength, basis: u.basis, ...(u.source ? { source: u.source } : {}) })) })) }))
+        },
+        null,
+        1
+      )
+    },
     { url: "llms.txt", content: llmsTxt(list) },
     { url: ".nojekyll", content: "" },
     { url: "sitemap.xml", content: sitemap },
@@ -186,6 +202,7 @@ function llmsTxt(list) {
     `- [组合反应堆](reactor/) 与 [规则 JSON](api/v1/rules.json)`,
     `- [不确定性实验室](labs/uncertainty/)、[时机沙盒](labs/timing/)`,
     `- [Steam 榜单与机制](charts/) 与 [榜单 JSON](api/v1/charts.json)（机制匹配是按标签和简介推断的，basis 字段写明依据）`,
+    `- 其他平台：[App Store](charts/appstore/) · [Google Play](charts/googleplay/) · [抖音小游戏](charts/douyin/) · [微信小游戏](charts/wechat/) · [中国安卓商店](charts/android/)，合在一个 [JSON](api/v1/charts-platforms.json) 里`,
     `- [资料库](resources/)（链接均经访问确认）`,
     `- [方法与可信度](method/)`,
     `- [数据状态 JSON](api/v1/status.json)`,

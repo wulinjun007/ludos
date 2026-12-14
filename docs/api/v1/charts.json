@@ -188,6 +188,13 @@
      ]
     },
     {
+     "id": "deckbuilding-cycle",
+     "strength": "weak",
+     "basis": [
+      "简介或类型里的“卡牌”：…费开玩 多人 跨平台多人 Steam 集换式卡牌 Steam 创意工坊 Steam 创意工坊 应…"
+     ]
+    },
+    {
      "id": "objective-zone-control",
      "strength": "weak",
      "basis": [
@@ -271,10 +278,24 @@
      ]
     },
     {
+     "id": "deckbuilding-cycle",
+     "strength": "weak",
+     "basis": [
+      "简介或类型里的“卡牌”：…eam 成就 完全支持控制器 Steam 集换式卡牌 Steam 创意工坊 应用内购买 视角舒适度…"
+     ]
+    },
+    {
      "id": "output-rng-crit",
      "strength": "weak",
      "basis": [
       "标签「RPG」"
+     ]
+    },
+    {
+     "id": "sandbox-emergent-affordance",
+     "strength": "weak",
+     "basis": [
+      "简介或类型里的“开放世界”：…在这个惊心动魄，且拥有独特第三人称战斗体验的庞大开放世界中发挥你的真正潜力。 动作 角色扮演 免费开…"
      ]
     }
    ]
@@ -334,6 +355,13 @@
      "basis": [
       "标签「MOBA」",
       "简介或类型里的“多人”：…正地焕发了生命。 动作 策略 免费开玩 多人 合作 Steam 集换式卡牌 Steam 创意…"
+     ]
+    },
+    {
+     "id": "deckbuilding-cycle",
+     "strength": "weak",
+     "basis": [
+      "简介或类型里的“卡牌”：…略 免费开玩 多人 合作 Steam 集换式卡牌 Steam 创意工坊 SteamVR 收藏品…"
      ]
     },
     {
@@ -535,6 +563,13 @@
      "strength": "mid",
      "basis": [
       "标签「RTS」"
+     ]
+    },
+    {
+     "id": "deckbuilding-cycle",
+     "strength": "weak",
+     "basis": [
+      "简介或类型里的“卡牌”：…在线合作 Steam 成就 Steam 集换式卡牌 视角舒适度 可选颜色 自定义音量控制 可调整难…"
      ]
     },
     {
@@ -857,6 +892,13 @@
      ]
     },
     {
+     "id": "deckbuilding-cycle",
+     "strength": "weak",
+     "basis": [
+      "简介或类型里的“卡牌”：…eam 成就 完全支持控制器 Steam 集换式卡牌 Steam 云 家庭共享…"
+     ]
+    },
+    {
      "id": "output-rng-crit",
      "strength": "weak",
      "basis": [
@@ -940,6 +982,13 @@
      ]
     },
     {
+     "id": "deckbuilding-cycle",
+     "strength": "weak",
+     "basis": [
+      "简介或类型里的“卡牌”：…跨平台多人 Steam 成就 Steam 集换式卡牌 支持字幕 Steam 创意工坊 应用内购买 视…"
+     ]
+    },
+    {
      "id": "seasonal-ladder-reset",
      "strength": "weak",
      "basis": [
@@ -1000,6 +1049,13 @@
      ]
     },
     {
+     "id": "deckbuilding-cycle",
+     "strength": "weak",
+     "basis": [
+      "简介或类型里的“卡牌”：…作 在线合作 完全支持控制器 Steam 集换式卡牌 应用内购买 DUALSHOCK 控制器支持 D…"
+     ]
+    },
+    {
      "id": "seasonal-ladder-reset",
      "strength": "weak",
      "basis": [
@@ -1052,6 +1108,13 @@
      "strength": "weak",
      "basis": [
       "标签「Crafting」"
+     ]
+    },
+    {
+     "id": "deckbuilding-cycle",
+     "strength": "weak",
+     "basis": [
+      "简介或类型里的“卡牌”：…跨平台多人 Steam 成就 Steam 集换式卡牌 Steam 创意工坊 应用内购买 可调整文字大…"
      ]
     },
     {
@@ -1288,7 +1351,8 @@
      "id": "exponential-multiplier-scaling",
      "strength": "mid",
      "basis": [
-      "标签「Idler」"
+      "标签「Idler」",
+      "简介或类型里的“放置类”：…remental MMO IdleOn - 放置类MMO 唯一一款当你离开了之后，你的人物还在…"
      ]
     },
     {
@@ -1455,6 +1519,13 @@
      ]
     },
     {
+     "id": "deckbuilding-cycle",
+     "strength": "weak",
+     "basis": [
+      "简介或类型里的“卡牌”：…上玩家对战 Steam 成就 Steam 集换式卡牌 视角舒适度 自定义音量控制 无需应对快速反应事…"
+     ]
+    },
+    {
      "id": "pvp-zero-sum-duel",
      "strength": "weak",
      "basis": [
@@ -1546,6 +1617,13 @@
      "strength": "weak",
      "basis": [
       "标签「Souls-like」"
+     ]
+    },
+    {
+     "id": "deckbuilding-cycle",
+     "strength": "weak",
+     "basis": [
+      "简介或类型里的“卡牌”：…eam 成就 完全支持控制器 Steam 集换式卡牌 视角舒适度 推荐使用手柄 可以仅用键盘 无需应…"
      ]
     },
     {
@@ -1689,6 +1767,13 @@
       "标签「Battle Royale」",
       "简介或类型里的“多人”：…及创新游戏元素。 动作 冒险 免费开玩 多人 玩家对战 线上玩家对战 合作 在线合作 Ste…"
      ]
+    },
+    {
+     "id": "deckbuilding-cycle",
+     "strength": "weak",
+     "basis": [
+      "简介或类型里的“卡牌”：…eam 成就 完全支持控制器 Steam 集换式卡牌 应用内购买 聊天语音转文字 无需应对快速反应事…"
+     ]
     }
    ]
   },
@@ -1708,6 +1793,13 @@
     "动作"
    ],
    "uses": [
+    {
+     "id": "deckbuilding-cycle",
+     "strength": "weak",
+     "basis": [
+      "简介或类型里的“卡牌”：…eam 成就 完全支持控制器 Steam 集换式卡牌 应用内购买 DUALSHOCK 控制器支持 D…"
+     ]
+    },
     {
      "id": "pvp-zero-sum-duel",
      "strength": "weak",
@@ -1778,10 +1870,10 @@
    ],
    "uses": [
     {
-     "id": "asymmetric-social-deduction",
-     "strength": "strong",
+     "id": "deckbuilding-cycle",
+     "strength": "weak",
      "basis": [
-      "简介或类型里的“非对称”：…生者在残忍对局中面对嗜血杀手。选择一方，进入多人非对称竞技游戏世界，获得最佳恐怖游戏体验。 动作…"
+      "简介或类型里的“卡牌”：…eam 成就 完全支持控制器 Steam 集换式卡牌 可选颜色 自定义音量控制 Steam 输入 A…"
      ]
     },
     {
@@ -1816,6 +1908,13 @@
     "免费开玩"
    ],
    "uses": [
+    {
+     "id": "deckbuilding-cycle",
+     "strength": "weak",
+     "basis": [
+      "简介或类型里的“卡牌”：…完全支持控制器 已支持 VR Steam 集换式卡牌 应用内购买 可调整文字大小 视角舒适度 可选颜…"
+     ]
+    },
     {
      "id": "pvp-zero-sum-duel",
      "strength": "weak",
@@ -1970,6 +2069,13 @@
      ]
     },
     {
+     "id": "deckbuilding-cycle",
+     "strength": "weak",
+     "basis": [
+      "简介或类型里的“卡牌”：…eam 成就 完全支持控制器 Steam 集换式卡牌 Steam 创意工坊 可调整文字大小 可选颜色…"
+     ]
+    },
+    {
      "id": "sandbox-emergent-affordance",
      "strength": "weak",
      "basis": [
@@ -2001,7 +2107,15 @@
     "动作",
     "冒险"
    ],
-   "uses": []
+   "uses": [
+    {
+     "id": "deckbuilding-cycle",
+     "strength": "weak",
+     "basis": [
+      "简介或类型里的“卡牌”：…eam 成就 完全支持控制器 Steam 集换式卡牌 支持字幕 DUALSHOCK 控制器支持 DU…"
+     ]
+    }
+   ]
   },
   {
    "appId": 1091500,
@@ -2032,10 +2146,24 @@
      }
     },
     {
+     "id": "deckbuilding-cycle",
+     "strength": "weak",
+     "basis": [
+      "简介或类型里的“卡牌”：…eam 成就 完全支持控制器 Steam 集换式卡牌 可调整文字大小 视角舒适度 可选颜色 自定义音…"
+     ]
+    },
+    {
      "id": "output-rng-crit",
      "strength": "weak",
      "basis": [
       "标签「RPG」"
+     ]
+    },
+    {
+     "id": "sandbox-emergent-affordance",
+     "strength": "weak",
+     "basis": [
+      "简介或类型里的“开放世界”：…朋克 2077 《赛博朋克 2077》是一款开放世界动作冒险 RPG 游戏。故事发生在暗黑未来的夜之…"
      ]
     }
    ]
@@ -2056,6 +2184,13 @@
     "动作"
    ],
    "uses": [
+    {
+     "id": "deckbuilding-cycle",
+     "strength": "weak",
+     "basis": [
+      "简介或类型里的“卡牌”：…eam 成就 完全支持控制器 Steam 集换式卡牌 Steam 云 在平板上远程畅玩 在电视上远程…"
+     ]
+    },
     {
      "id": "output-rng-crit",
      "strength": "weak",
@@ -2343,6 +2478,13 @@
      ]
     },
     {
+     "id": "sandbox-emergent-affordance",
+     "strength": "weak",
+     "basis": [
+      "简介或类型里的“开放世界”：…后的美国。加入数百万玩家的行列，在这款规模庞大的开放世界多人冒险游戏中探索、追寻、建设并战胜强敌。…"
+     ]
+    },
+    {
      "id": "pvp-zero-sum-duel",
      "strength": "weak",
      "basis": [
@@ -2482,6 +2624,13 @@
       "标签「3D Platformer」",
       "标签「Platformer」"
      ]
+    },
+    {
+     "id": "deckbuilding-cycle",
+     "strength": "weak",
+     "basis": [
+      "简介或类型里的“卡牌”：…eam 成就 完全支持控制器 Steam 集换式卡牌 Steam 云 在手机上远程畅玩 在平板上远程…"
+     ]
     }
    ]
   },
@@ -2514,6 +2663,13 @@
      "strength": "weak",
      "basis": [
       "标签「Character Customization」"
+     ]
+    },
+    {
+     "id": "deckbuilding-cycle",
+     "strength": "weak",
+     "basis": [
+      "简介或类型里的“卡牌”：…单人 Steam 成就 Steam 集换式卡牌 部分支持控制器 包含关卡编辑器 在手机上远程畅…"
      ]
     },
     {
@@ -2581,6 +2737,13 @@
      ]
     },
     {
+     "id": "deckbuilding-cycle",
+     "strength": "weak",
+     "basis": [
+      "简介或类型里的“卡牌”：…在线合作 Steam 成就 Steam 集换式卡牌 Steam 创意工坊 Steam 云 已启用…"
+     ]
+    },
+    {
      "id": "sandbox-emergent-affordance",
      "strength": "weak",
      "basis": [
@@ -2634,7 +2797,8 @@
      "id": "exponential-multiplier-scaling",
      "strength": "mid",
      "basis": [
-      "标签「Idler」"
+      "标签「Idler」",
+      "简介或类型里的“放置RPG”：…ro TBH: 塔斯克巴·英雄 终极迷你放置RPG！ 可爱的像素勇者们正等待着与你一同踏上冒险——…"
      ]
     },
     {
@@ -2841,6 +3005,13 @@
      "basis": [
       "标签「Parkour」"
      ]
+    },
+    {
+     "id": "deckbuilding-cycle",
+     "strength": "weak",
+     "basis": [
+      "简介或类型里的“卡牌”：…单人 Steam 成就 Steam 集换式卡牌 支持字幕 应用内购买 可调整文字大小 视角舒适…"
+     ]
     }
    ]
   },
@@ -2873,6 +3044,13 @@
      "strength": "weak",
      "basis": [
       "标签「Economy」"
+     ]
+    },
+    {
+     "id": "deckbuilding-cycle",
+     "strength": "weak",
+     "basis": [
+      "简介或类型里的“卡牌”：…在线合作 Steam 成就 Steam 集换式卡牌 Steam 创意工坊 视角舒适度 自定义音量控…"
      ]
     },
     {
@@ -2979,10 +3157,24 @@
      ]
     },
     {
+     "id": "deckbuilding-cycle",
+     "strength": "weak",
+     "basis": [
+      "简介或类型里的“卡牌”：…上玩家对战 Steam 成就 Steam 集换式卡牌 视角舒适度 自定义音量控制 立体声 环绕声…"
+     ]
+    },
+    {
      "id": "objective-zone-control",
      "strength": "weak",
      "basis": [
       "标签「PvP」"
+     ]
+    },
+    {
+     "id": "sandbox-emergent-affordance",
+     "strength": "weak",
+     "basis": [
+      "简介或类型里的“沙盒”：…戏，在一个最高可支持 100 名玩家的大规模军事沙盒中，融合了战术枪战、诸兵种联合作战以及建造与破坏…"
      ]
     }
    ]
@@ -3119,6 +3311,13 @@
      ]
     },
     {
+     "id": "deckbuilding-cycle",
+     "strength": "weak",
+     "basis": [
+      "简介或类型里的“卡牌”：…合作 同屏/分屏 跨平台多人 Steam 集换式卡牌 Steam 创意工坊 部分支持控制器 远程同乐…"
+     ]
+    },
+    {
      "id": "output-rng-crit",
      "strength": "weak",
      "basis": [
@@ -3250,6 +3449,13 @@
      ]
     },
     {
+     "id": "deckbuilding-cycle",
+     "strength": "weak",
+     "basis": [
+      "简介或类型里的“卡牌”：…eam 成就 完全支持控制器 Steam 集换式卡牌 DUALSHOCK 控制器支持 DualSen…"
+     ]
+    },
+    {
      "id": "sandbox-emergent-affordance",
      "strength": "weak",
      "basis": [
@@ -3296,6 +3502,13 @@
      ]
     },
     {
+     "id": "deckbuilding-cycle",
+     "strength": "weak",
+     "basis": [
+      "简介或类型里的“卡牌”：…eam 成就 完全支持控制器 Steam 集换式卡牌 可调整文字大小 视角舒适度 可选颜色 自定义音…"
+     ]
+    },
+    {
      "id": "output-rng-crit",
      "strength": "weak",
      "basis": [
@@ -3334,6 +3547,13 @@
      "strength": "weak",
      "basis": [
       "标签「Crafting」"
+     ]
+    },
+    {
+     "id": "deckbuilding-cycle",
+     "strength": "weak",
+     "basis": [
+      "简介或类型里的“卡牌”：…eam 成就 完全支持控制器 Steam 集换式卡牌 Steam 云 在手机上远程畅玩 在平板上远程…"
      ]
     },
     {
@@ -3452,6 +3672,13 @@
      ]
     },
     {
+     "id": "deckbuilding-cycle",
+     "strength": "weak",
+     "basis": [
+      "简介或类型里的“卡牌”：…eam 成就 完全支持控制器 Steam 集换式卡牌 可调整文字大小 视角舒适度 可选颜色 自定义音…"
+     ]
+    },
+    {
      "id": "output-rng-crit",
      "strength": "weak",
      "basis": [
@@ -3515,6 +3742,13 @@
      "strength": "mid",
      "basis": [
       "标签「RTS」"
+     ]
+    },
+    {
+     "id": "deckbuilding-cycle",
+     "strength": "weak",
+     "basis": [
+      "简介或类型里的“卡牌”：…跨平台多人 Steam 成就 Steam 集换式卡牌 Steam 创意工坊 Steam 云 在平板上…"
      ]
     },
     {
@@ -3781,6 +4015,13 @@
      ]
     },
     {
+     "id": "deckbuilding-cycle",
+     "strength": "weak",
+     "basis": [
+      "简介或类型里的“卡牌”：…eam 成就 完全支持控制器 Steam 集换式卡牌 应用内购买 DUALSHOCK 控制器支持 D…"
+     ]
+    },
+    {
      "id": "corpse-run-tension",
      "strength": "weak",
      "basis": [
@@ -3904,6 +4145,13 @@
      ]
     },
     {
+     "id": "deckbuilding-cycle",
+     "strength": "weak",
+     "basis": [
+      "简介或类型里的“卡牌”：…跨平台多人 Steam 成就 Steam 集换式卡牌 Steam 创意工坊 推荐使用手柄 DUALS…"
+     ]
+    },
+    {
      "id": "seasonal-ladder-reset",
      "strength": "weak",
      "basis": [
@@ -3977,10 +4225,24 @@
    ],
    "uses": [
     {
+     "id": "deckbuilding-cycle",
+     "strength": "weak",
+     "basis": [
+      "简介或类型里的“卡牌”：…单人 Steam 成就 Steam 集换式卡牌 Steam 创意工坊 可调整文字大小 视角舒适…"
+     ]
+    },
+    {
      "id": "output-rng-crit",
      "strength": "weak",
      "basis": [
       "标签「RPG」"
+     ]
+    },
+    {
+     "id": "sandbox-emergent-affordance",
+     "strength": "weak",
+     "basis": [
+      "简介或类型里的“开放世界”：…级和优化。扮演猎魔人利维亚的杰洛特，在黑暗的奇幻开放世界中踏上追寻养女希里的史诗之旅。 角色扮演…"
      ]
     }
    ]
@@ -4061,6 +4323,13 @@
      "strength": "mid",
      "basis": [
       "标签「Roguelite」"
+     ]
+    },
+    {
+     "id": "deckbuilding-cycle",
+     "strength": "weak",
+     "basis": [
+      "简介或类型里的“卡牌”：…eam 成就 完全支持控制器 Steam 集换式卡牌 Steam 云 在电视上远程畅玩 远程同乐 家…"
      ]
     },
     {
@@ -4164,6 +4433,13 @@
      ]
     },
     {
+     "id": "deckbuilding-cycle",
+     "strength": "weak",
+     "basis": [
+      "简介或类型里的“卡牌”：…eam 成就 完全支持控制器 Steam 集换式卡牌 Steam 创意工坊 DUALSHOCK 控制…"
+     ]
+    },
+    {
      "id": "output-rng-crit",
      "strength": "weak",
      "basis": [
@@ -4174,7 +4450,8 @@
      "id": "sandbox-emergent-affordance",
      "strength": "weak",
      "basis": [
-      "标签「Sandbox」"
+      "标签「Sandbox」",
+      "简介或类型里的“开放世界”：…农活，工业生产等，这是一款支持多人游戏模式的全新开放世界生存制作游戏。 动作 冒险 独立 角色扮演…"
      ]
     },
     {
@@ -4245,6 +4522,13 @@
      ]
     },
     {
+     "id": "deckbuilding-cycle",
+     "strength": "weak",
+     "basis": [
+      "简介或类型里的“卡牌”：…人 多人 大型多人在线 合作 Steam 集换式卡牌…"
+     ]
+    },
+    {
      "id": "kishotenketsu-level-arc",
      "strength": "weak",
      "basis": [
@@ -4287,6 +4571,13 @@
      ]
     },
     {
+     "id": "deckbuilding-cycle",
+     "strength": "weak",
+     "basis": [
+      "简介或类型里的“卡牌”：…跨平台多人 Steam 成就 Steam 集换式卡牌 支持字幕 Steam 创意工坊 可选颜色 自定…"
+     ]
+    },
+    {
      "id": "pvp-zero-sum-duel",
      "strength": "weak",
      "basis": [
@@ -4324,6 +4615,13 @@
      "basis": [
       "标签「PvP」",
       "简介或类型里的“多人”：…其他玩家在战斗中并肩作战！ 动作 休闲 大型多人在线 角色扮演 模拟 体育 策略 免费开玩…"
+     ]
+    },
+    {
+     "id": "deckbuilding-cycle",
+     "strength": "weak",
+     "basis": [
+      "简介或类型里的“卡牌”：…在线合作 Steam 成就 Steam 集换式卡牌 应用内购买 可调整文字大小 视角舒适度 可选颜…"
      ]
     },
     {
@@ -4406,6 +4704,13 @@
      ]
     },
     {
+     "id": "deckbuilding-cycle",
+     "strength": "weak",
+     "basis": [
+      "简介或类型里的“卡牌”：…跨平台多人 Steam 成就 Steam 集换式卡牌 Steam 创意工坊 可调整文字大小 自定义音…"
+     ]
+    },
+    {
      "id": "output-rng-crit",
      "strength": "weak",
      "basis": [
@@ -4438,6 +4743,13 @@
      "strength": "weak",
      "basis": [
       "标签「Character Customization」"
+     ]
+    },
+    {
+     "id": "deckbuilding-cycle",
+     "strength": "weak",
+     "basis": [
+      "简介或类型里的“卡牌”：…闲 模拟 免费开玩 单人 Steam 集换式卡牌 应用内购买 可以仅用鼠标 无需应对快速反应事件…"
      ]
     },
     {
@@ -4478,6 +4790,13 @@
      "strength": "weak",
      "basis": [
       "标签「Character Customization」"
+     ]
+    },
+    {
+     "id": "deckbuilding-cycle",
+     "strength": "weak",
+     "basis": [
+      "简介或类型里的“卡牌”：…上玩家对战 Steam 成就 Steam 集换式卡牌 Steam 创意工坊 部分支持控制器 Stea…"
      ]
     },
     {
@@ -4729,6 +5048,13 @@
      "strength": "strong",
      "basis": [
       "标签「Turn-Based Strategy」"
+     ]
+    },
+    {
+     "id": "deckbuilding-cycle",
+     "strength": "weak",
+     "basis": [
+      "简介或类型里的“卡牌”：…跨平台多人 Steam 成就 Steam 集换式卡牌 Steam 创意工坊 应用内购买 Steam…"
      ]
     },
     {
@@ -5083,6 +5409,13 @@
      ]
     },
     {
+     "id": "deckbuilding-cycle",
+     "strength": "weak",
+     "basis": [
+      "简介或类型里的“卡牌”：…线上玩家对战 合作 在线合作 Steam 集换式卡牌 支持字幕 应用内购买 视角舒适度 聊天文字转语…"
+     ]
+    },
+    {
      "id": "output-rng-crit",
      "strength": "weak",
      "basis": [
@@ -5124,6 +5457,13 @@
    ],
    "uses": [
     {
+     "id": "deckbuilding-cycle",
+     "strength": "weak",
+     "basis": [
+      "简介或类型里的“卡牌”：…同屏/分屏 Steam 成就 Steam 集换式卡牌 视角舒适度 自定义音量控制 可以仅用键盘 无需…"
+     ]
+    },
+    {
      "id": "sandbox-emergent-affordance",
      "strength": "weak",
      "basis": [
@@ -5155,7 +5495,15 @@
     "动作",
     "冒险"
    ],
-   "uses": []
+   "uses": [
+    {
+     "id": "deckbuilding-cycle",
+     "strength": "weak",
+     "basis": [
+      "简介或类型里的“卡牌”：…eam 成就 完全支持控制器 Steam 集换式卡牌 支持字幕 推荐使用手柄 DUALSHOCK 控…"
+     ]
+    }
+   ]
   },
   {
    "appId": 2807960,
@@ -5229,7 +5577,8 @@
      "id": "sandbox-emergent-affordance",
      "strength": "weak",
      "basis": [
-      "标签「Sandbox」"
+      "标签「Sandbox」",
+      "简介或类型里的“开放世界”：…《猎人：荒野的召唤™》 走进一个动态的开放世界，体验原汁原味的狩猎之旅，这里的一切都会因你的一…"
      ]
     }
    ]
@@ -5276,6 +5625,13 @@
      "basis": [
       "标签「MOBA」",
       "简介或类型里的“多人”：…一场关乎荣耀或毁灭的豪赌。 动作 冒险 大型多人在线 角色扮演 策略 免费开玩 多人 大型多…"
+     ]
+    },
+    {
+     "id": "deckbuilding-cycle",
+     "strength": "weak",
+     "basis": [
+      "简介或类型里的“卡牌”：…在线合作 Steam 成就 Steam 集换式卡牌 应用内购买 家庭共享…"
      ]
     },
     {
@@ -5333,6 +5689,13 @@
      ]
     },
     {
+     "id": "deckbuilding-cycle",
+     "strength": "weak",
+     "basis": [
+      "简介或类型里的“卡牌”：…eam 成就 完全支持控制器 Steam 集换式卡牌 视角舒适度 可选颜色 #category_co…"
+     ]
+    },
+    {
      "id": "sandbox-emergent-affordance",
      "strength": "weak",
      "basis": [
@@ -5370,6 +5733,13 @@
      "strength": "mid",
      "basis": [
       "标签「RTS」"
+     ]
+    },
+    {
+     "id": "deckbuilding-cycle",
+     "strength": "weak",
+     "basis": [
+      "简介或类型里的“卡牌”：…局域网合作 Steam 成就 Steam 集换式卡牌 视角舒适度 可选颜色 自定义音量控制 可调整难…"
      ]
     },
     {
@@ -5413,6 +5783,13 @@
      "strength": "weak",
      "basis": [
       "标签「Crafting」"
+     ]
+    },
+    {
+     "id": "deckbuilding-cycle",
+     "strength": "weak",
+     "basis": [
+      "简介或类型里的“卡牌”：…eam 成就 完全支持控制器 Steam 集换式卡牌 Steam 创意工坊 Steam 云 在手机上…"
      ]
     },
     {
@@ -5701,6 +6078,13 @@
      ]
     },
     {
+     "id": "deckbuilding-cycle",
+     "strength": "weak",
+     "basis": [
+      "简介或类型里的“卡牌”：…eam 成就 完全支持控制器 Steam 集换式卡牌 视角舒适度 自定义音量控制 无需应对快速反应事…"
+     ]
+    },
+    {
      "id": "output-rng-crit",
      "strength": "weak",
      "basis": [
@@ -5752,10 +6136,18 @@
      ]
     },
     {
+     "id": "deckbuilding-cycle",
+     "strength": "weak",
+     "basis": [
+      "简介或类型里的“卡牌”：…eam 成就 完全支持控制器 Steam 集换式卡牌 DUALSHOCK 控制器支持 DUALSHO…"
+     ]
+    },
+    {
      "id": "sandbox-emergent-affordance",
      "strength": "weak",
      "basis": [
-      "标签「Building」"
+      "标签「Building」",
+      "简介或类型里的“开放世界”：…to Die 《7 Days》是一款开放世界游戏，独具特色地融合了第一人称射击、生存恐怖、塔…"
      ]
     },
     {
@@ -5845,7 +6237,8 @@
      "id": "sandbox-emergent-affordance",
      "strength": "weak",
      "basis": [
-      "标签「Building」"
+      "标签「Building」",
+      "简介或类型里的“开放世界”：…factory 幸福工厂 是一款第一人称开放世界工厂建造游戏，融入探索和战斗等特色元素。玩家可以…"
      ]
     },
     {
@@ -5876,10 +6269,24 @@
    ],
    "uses": [
     {
+     "id": "deckbuilding-cycle",
+     "strength": "weak",
+     "basis": [
+      "简介或类型里的“卡牌”：…eam 成就 完全支持控制器 Steam 集换式卡牌 自定义音量控制 可调整难度 推荐使用手柄 Du…"
+     ]
+    },
+    {
      "id": "output-rng-crit",
      "strength": "weak",
      "basis": [
       "标签「RPG」"
+     ]
+    },
+    {
+     "id": "sandbox-emergent-affordance",
+     "strength": "weak",
+     "basis": [
+      "简介或类型里的“开放世界”：…he Blood of Dawnwalker》为开放世界的黑暗奇幻动作RPG。 故事背景在14世纪的欧洲…"
      ]
     }
    ]
@@ -5905,6 +6312,13 @@
      "strength": "mid",
      "basis": [
       "标签「RTS」"
+     ]
+    },
+    {
+     "id": "deckbuilding-cycle",
+     "strength": "weak",
+     "basis": [
+      "简介或类型里的“卡牌”：…跨平台多人 Steam 成就 Steam 集换式卡牌 可调整文字大小 可选颜色 自定义音量控制 可调…"
      ]
     },
     {
@@ -5939,6 +6353,13 @@
      "strength": "weak",
      "basis": [
       "标签「RPG」"
+     ]
+    },
+    {
+     "id": "sandbox-emergent-affordance",
+     "strength": "weak",
+     "basis": [
+      "简介或类型里的“开放世界”：…维京战士。在英格兰的黑暗时代背景中探索美丽多变的开放世界。劫掠您的敌人，发展您的居民地，在英灵殿的众神间…"
      ]
     }
    ]
@@ -6022,6 +6443,13 @@
      }
     },
     {
+     "id": "deckbuilding-cycle",
+     "strength": "weak",
+     "basis": [
+      "简介或类型里的“卡牌”：…eam 成就 完全支持控制器 Steam 集换式卡牌 支持字幕 Steam 创意工坊 视角舒适度 可…"
+     ]
+    },
+    {
      "id": "pvp-zero-sum-duel",
      "strength": "weak",
      "basis": [
@@ -6049,10 +6477,24 @@
    ],
    "uses": [
     {
+     "id": "deckbuilding-cycle",
+     "strength": "weak",
+     "basis": [
+      "简介或类型里的“卡牌”：…单人 Steam 成就 Steam 集换式卡牌 支持字幕 应用内购买 可调整文字大小 视角舒适…"
+     ]
+    },
+    {
      "id": "output-rng-crit",
      "strength": "weak",
      "basis": [
       "标签「RPG」"
+     ]
+    },
+    {
+     "id": "sandbox-emergent-affordance",
+     "strength": "weak",
+     "basis": [
+      "简介或类型里的“开放世界”：…，化为强大传奇武士，在一片混沌的时代，进入美丽的开放世界进行探索！ 动作 冒险 角色扮演 单人…"
      ]
     }
    ]
@@ -6258,6 +6700,13 @@
      ]
     },
     {
+     "id": "deckbuilding-cycle",
+     "strength": "weak",
+     "basis": [
+      "简介或类型里的“卡牌”：…线上玩家对战 合作 在线合作 Steam 集换式卡牌 应用内购买 部分支持控制器…"
+     ]
+    },
+    {
      "id": "output-rng-crit",
      "strength": "weak",
      "basis": [
@@ -6455,6 +6904,13 @@
      ]
     },
     {
+     "id": "deckbuilding-cycle",
+     "strength": "weak",
+     "basis": [
+      "简介或类型里的“卡牌”：…上玩家对战 Steam 成就 Steam 集换式卡牌 应用内购买 可选颜色 自定义音量控制 无需应对…"
+     ]
+    },
+    {
      "id": "objective-zone-control",
      "strength": "weak",
      "basis": [
@@ -6542,6 +6998,13 @@
      "strength": "weak",
      "basis": [
       "标签「Economy」"
+     ]
+    },
+    {
+     "id": "deckbuilding-cycle",
+     "strength": "weak",
+     "basis": [
+      "简介或类型里的“卡牌”：…上玩家对战 Steam 成就 Steam 集换式卡牌 Steam 创意工坊 可调整文字大小 视角舒适…"
      ]
     },
     {
@@ -6633,6 +7096,13 @@
      "basis": [
       "标签「RPG」"
      ]
+    },
+    {
+     "id": "sandbox-emergent-affordance",
+     "strength": "weak",
+     "basis": [
+      "简介或类型里的“开放世界”：…红色沙漠：增强版 以帕卫尔大陆为背景展开的开放世界动作冒险游戏——《红色沙漠》。 你将化身灰鬃的克…"
+     ]
     }
    ]
   },
@@ -6687,6 +7157,13 @@
      "basis": [
       "标签「PvP」",
       "简介或类型里的“PvP”：…核高回报的撤离式射击游戏。追踪畸变怪物，在残酷的PvP对抗中生还。深入被历史遗忘的腐化荒泽，夺取悬赏赏…"
+     ]
+    },
+    {
+     "id": "deckbuilding-cycle",
+     "strength": "weak",
+     "basis": [
+      "简介或类型里的“卡牌”：…eam 成就 完全支持控制器 Steam 集换式卡牌 应用内购买 Steam 排行榜 在平板上远程畅…"
      ]
     },
     {
@@ -6752,6 +7229,13 @@
      "strength": "weak",
      "basis": [
       "标签「Crafting」"
+     ]
+    },
+    {
+     "id": "deckbuilding-cycle",
+     "strength": "weak",
+     "basis": [
+      "简介或类型里的“卡牌”：…单人 Steam 成就 Steam 集换式卡牌 Steam 创意工坊 Steam 创意工坊 应…"
      ]
     }
    ]
@@ -7039,6 +7523,13 @@
      ]
     },
     {
+     "id": "deckbuilding-cycle",
+     "strength": "weak",
+     "basis": [
+      "简介或类型里的“卡牌”：…局域网合作 完全支持控制器 Steam 集换式卡牌 Steam 创意工坊 应用内购买 可调整文字大…"
+     ]
+    },
+    {
      "id": "sandbox-emergent-affordance",
      "strength": "weak",
      "basis": [
@@ -7110,7 +7601,8 @@
      "id": "sandbox-emergent-affordance",
      "strength": "weak",
      "basis": [
-      "标签「Building」"
+      "标签「Building」",
+      "简介或类型里的“开放世界”：…人玩，也可与多达10名玩家共同探索建造的外星生存开放世界建造游戏。你将收集资源、建设自己的基地、生存并改…"
      ]
     },
     {
@@ -7139,7 +7631,15 @@
     "独立",
     "抢先体验"
    ],
-   "uses": []
+   "uses": [
+    {
+     "id": "deckbuilding-cycle",
+     "strength": "weak",
+     "basis": [
+      "简介或类型里的“卡牌”：…定位控制器支持 已支持 VR Steam 集换式卡牌 视角舒适度 可调整难度 无需应对快速反应事件…"
+     ]
+    }
+   ]
   },
   {
    "appId": 3564740,
@@ -7251,6 +7751,13 @@
      ]
     },
     {
+     "id": "sandbox-emergent-affordance",
+     "strength": "weak",
+     "basis": [
+      "简介或类型里的“开放世界”：…《燕云十六声》是一款以武侠文化为核心的史诗级开放世界动作冒险角色扮演游戏。 故事背景设定在动荡的十世…"
+     ]
+    },
+    {
      "id": "pvp-zero-sum-duel",
      "strength": "weak",
      "basis": [
@@ -7288,6 +7795,13 @@
      "basis": [
       "标签「Economy」"
      ]
+    },
+    {
+     "id": "deckbuilding-cycle",
+     "strength": "weak",
+     "basis": [
+      "简介或类型里的“卡牌”：…单人 多人 Steam 成就 Steam 集换式卡牌 Steam 云 在平板上远程畅玩 家庭共享…"
+     ]
     }
    ]
   },
@@ -7315,6 +7829,13 @@
      "basis": [
       "标签「Parkour」"
      ]
+    },
+    {
+     "id": "sandbox-emergent-affordance",
+     "strength": "weak",
+     "basis": [
+      "简介或类型里的“开放世界”：…遭受了多年的实验，被改造成了半人半野兽的怪物。在开放世界和动作生存恐怖相结合的独特游戏体验里，追杀把你变…"
+     ]
     }
    ]
   },
@@ -7337,10 +7858,24 @@
    ],
    "uses": [
     {
+     "id": "deckbuilding-cycle",
+     "strength": "weak",
+     "basis": [
+      "简介或类型里的“卡牌”：…eam 成就 完全支持控制器 Steam 集换式卡牌 自定义音量控制 无需应对快速反应事件 DUAL…"
+     ]
+    },
+    {
      "id": "output-rng-crit",
      "strength": "weak",
      "basis": [
       "标签「RPG」"
+     ]
+    },
+    {
+     "id": "sandbox-emergent-affordance",
+     "strength": "weak",
+     "basis": [
+      "简介或类型里的“开放世界”：…救2 走进 15 世纪的欧洲，体验丰富多彩的开放世界，畅玩这款精彩的叙事驱动型角色扮演游戏，开启究极…"
      ]
     }
    ]
@@ -7422,10 +7957,24 @@
      ]
     },
     {
+     "id": "deckbuilding-cycle",
+     "strength": "weak",
+     "basis": [
+      "简介或类型里的“卡牌”：…单人 Steam 成就 Steam 集换式卡牌 Steam 创意工坊 DualSense 控制…"
+     ]
+    },
+    {
      "id": "output-rng-crit",
      "strength": "weak",
      "basis": [
       "标签「RPG」"
+     ]
+    },
+    {
+     "id": "sandbox-emergent-affordance",
+     "strength": "weak",
+     "basis": [
+      "简介或类型里的“开放世界”：…心 进入切尔诺贝利异常区域——这是一个广袤的开放世界，特异点、变异体和对手都将成为你的阻碍。探索、搜…"
      ]
     }
    ]
@@ -7494,6 +8043,13 @@
      "strength": "weak",
      "basis": [
       "标签「Crafting」"
+     ]
+    },
+    {
+     "id": "deckbuilding-cycle",
+     "strength": "weak",
+     "basis": [
+      "简介或类型里的“卡牌”：…局域网合作 Steam 成就 Steam 集换式卡牌 Steam 创意工坊 应用内购买 视角舒适度…"
      ]
     },
     {
@@ -7621,6 +8177,13 @@
      "strength": "mid",
      "basis": [
       "标签「3D Platformer」"
+     ]
+    },
+    {
+     "id": "deckbuilding-cycle",
+     "strength": "weak",
+     "basis": [
+      "简介或类型里的“卡牌”：…eam 成就 完全支持控制器 Steam 集换式卡牌 视角舒适度 可选颜色 #category_co…"
      ]
     },
     {

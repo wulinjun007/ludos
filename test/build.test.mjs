@@ -12,7 +12,7 @@ const STATUS = new Set(["confirmed", "corrected", "partial", "wrong", "not-found
 
 test("build produces every route", () => {
   for (const must of ["index.html", "lexicon/index.html", "graph/index.html", "timeline/index.html", "reactor/index.html", "labs/index.html",
-    "labs/uncertainty/index.html", "labs/timing/index.html", "resources/index.html", "method/index.html", "charts/index.html", "api/index.html", "404.html", "llms.txt", ".nojekyll", "assets/charts.js", "api/v1/charts.json"]) {
+    "labs/uncertainty/index.html", "labs/timing/index.html", "resources/index.html", "method/index.html", "charts/index.html", "charts/appstore/index.html", "charts/googleplay/index.html", "charts/douyin/index.html", "charts/wechat/index.html", "charts/android/index.html", "api/index.html", "404.html", "llms.txt", ".nojekyll", "assets/charts.js", "api/v1/charts.json", "api/v1/charts-platforms.json"]) {
     assert.ok(allUrls.has(must), must);
   }
   for (const m of mechanics) {
@@ -52,11 +52,16 @@ test("every internal link and asset reference resolves to a built file", () => {
 });
 
 test("page copy avoids stock filler phrases and emoji-as-icons", () => {
-  const banned = ["赋能", "无缝", "旨在", "致力于", "值得注意的是", "总而言之", "综上所述", "深入探讨", "爽感", "多巴胺", "封神", "神作", "圣经", "教科书级", "拉满", "肾上腺素", "永动机", "破表", "降维", "✨", "🚀", "🎉", "✅", "🔥", "💡", "🎮", "⚔️", "🛡️", "☠️", "unleash", "unlock the power"];
+  const phrases = ["赋能", "无缝", "旨在", "致力于", "值得注意的是", "总而言之", "综上所述", "深入探讨", "爽感", "多巴胺", "封神", "神作", "圣经", "教科书级", "拉满", "肾上腺素", "永动机", "破表", "降维", "unleash", "unlock the power"];
+  const emoji = ["✨", "🚀", "🎉", "✅", "🔥", "💡", "🎮", "⚔️", "🛡️", "☠️"];
   const hits = [];
   for (const p of built.pages) {
-    const text = p.html.replace(/<script[\s\S]*?<\/script>/g, "").replace(/<style[\s\S]*?<\/style>/g, "").replace(/<[^>]+>/g, " ");
-    for (const b of banned) if (text.includes(b)) hits.push(`${p.url}: ${b}`);
+    // Charts pages quote store descriptions, tags and attribution contexts verbatim (and repeat
+    // them in data-search), so filler phrases there are data rather than copy written for the site.
+    // Emoji are stripped from store copy at fetch time and are checked everywhere.
+    const text = p.html.replace(/<script[\s\S]*?<\/script>/g, "").replace(/<style[\s\S]*?<\/style>/g, "").replace(/\sdata-search="[^"]*"/g, "").replace(/<[^>]+>/g, " ");
+    for (const b of emoji) if (text.includes(b)) hits.push(`${p.url}: ${b}`);
+    if (!p.url.startsWith("charts/")) for (const b of phrases) if (text.includes(b)) hits.push(`${p.url}: ${b}`);
   }
   assert.deepEqual([...new Set(hits)], []);
 });
@@ -116,6 +121,28 @@ test("chart attributions name known mechanics, each with a stated basis, and are
     const p = built.pages.find((x) => x.url === `lexicon/${m.id}/index.html`).html;
     assert.ok(p.includes("<section id=\"charts\" class=\"doc-sec\">"), m.id);
     assert.ok(p.includes("../../charts/"), `${m.id} links to the charts page`);
+  }
+});
+
+test("platform chart pages name known mechanics, each with a stated basis, and state their source", () => {
+  const api = JSON.parse(built.files.find((f) => f.url === "api/v1/charts-platforms.json").content);
+  assert.equal(api.platforms.length, 5);
+  const ids = new Set(mechanics.map((m) => m.id));
+  for (const p of api.platforms) {
+    const html = built.pages.find((x) => x.url === `charts/${p.id}/index.html`)?.html ?? "";
+    assert.ok(html.includes("class=\"chart-tabs\""), p.id);
+    assert.ok(html.includes("AI 起草"), p.id);
+    assert.ok(html.includes("id=\"glist\""), p.id);
+    assert.ok(p.games.length >= 40, `${p.id}: only ${p.games.length} games`);
+    assert.ok(p.source?.url && p.source?.note && p.source?.capturedAt, `${p.id}: source missing`);
+    for (const g of p.games) {
+      assert.ok(html.includes(`id="app-${g.id}"`), `${p.id}: ${g.name} not in the page`);
+      for (const u of g.uses) {
+        assert.ok(ids.has(u.id), `${p.id}/${g.name}: ${u.id}`);
+        assert.ok(["sourced", "strong", "mid", "weak"].includes(u.strength), `${p.id}/${g.name}: ${u.strength}`);
+        assert.ok(u.basis.length >= 1, `${p.id}/${g.name}: ${u.id} has no stated basis`);
+      }
+    }
   }
 });
 

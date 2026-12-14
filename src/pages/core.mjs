@@ -5,7 +5,7 @@ import { starMap, layerStack, egoGraph, stateFlow, resourceFlow, EGO_LIMIT } fro
 import { vtag, draftTag, sectionHead, codeBlock } from "../lib/ui.mjs";
 import { page, icon } from "../lib/layout.mjs";
 import { toMarkdown } from "../lib/markdown.mjs";
-import { gamesUsing, strengthOf } from "../lib/chartData.mjs";
+import { gamesUsing, strengthOf, platformGamesUsing } from "../lib/chartData.mjs";
 
 const sourceStats = () => {
   const v = stats.verification.primarySource ?? { total: 0 };
@@ -150,11 +150,14 @@ const chartExamples = (id) => {
   const strong = gamesUsing(id, "strong").filter((g) => !sourced.includes(g));
   const mid = gamesUsing(id, "mid").filter((g) => !strong.includes(g)).slice(0, 8);
   const label = (g) => g.nameZh || g.name;
-  if (!sourced.length && !strong.length && !mid.length) return html`<p class="footnote">Steam 两张榜单上，暂时没有能对上这个机制的游戏。</p>`;
+  const plat = platformGamesUsing(id, "mid");
+  const platBlock = plat.length ? html`<p class="section-note">手机与小游戏榜单</p><ul class="chiprow">${plat.map((x) => html`<li><a class="chip" href="../../charts/${x.platform.id}/">${x.platform.name} ${x.count} 款</a></li>`)}</ul>` : "";
+  if (!sourced.length && !strong.length && !mid.length) return html`<p class="footnote">Steam 两张榜单上，暂时没有能对上这个机制的游戏。</p>${platBlock}`;
   return html`<p class="section-note">按 Steam 的类型标签和商店简介推断，每一条的依据写在榜单页。</p>
     ${sourced.length ? html`<p class="section-note">有出处</p><ul class="chiprow">${sourced.slice(0, 12).map((g) => html`<li><a class="chip is-sourced" href="../../charts/#app-${g.appId}">${label(g)}</a></li>`)}</ul>` : ""}
     ${strong.length ? html`<p class="section-note">直接对应</p><ul class="chiprow">${strong.slice(0, 12).map((g) => html`<li><a class="chip" href="../../charts/#app-${g.appId}">${label(g)}</a></li>`)}</ul>` : ""}
     ${mid.length ? html`<p class="section-note">类型常见</p><ul class="chiprow">${mid.map((g) => html`<li><a class="chip is-dim" href="../../charts/#app-${g.appId}">${label(g)}</a></li>`)}</ul>` : ""}
+    ${platBlock}
     <p class="footnote"><a href="../../charts/">到榜单页逐款看</a></p>`;
 };
 
