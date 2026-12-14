@@ -104,7 +104,7 @@ const body = html`
         <button class="seg-btn" type="button" data-list="top play">两张都在</button>
       </div>
     </div>
-    <p class="result-count" id="ccount" aria-live="polite"></p>
+    <p class="result-count" id="ccount" aria-live="polite">显示 ${ordered.length} 个，一共 ${ordered.length} 个</p>
     <ol class="glist" id="glist">${ordered.map(gameItem)}</ol>
       <p class="empty" id="cempty" hidden>没有匹配的游戏。</p>
     </div>
@@ -194,7 +194,7 @@ export function platformPage(p) {
           ${p.lists.length >= 2 ? html`<button class="seg-btn" type="button" data-list="${p.lists.map((l) => l.id).join(" ")}">都在</button>` : ""}
         </div>
       </div>
-      <p class="result-count" id="ccount" aria-live="polite"></p>
+      <p class="result-count" id="ccount" aria-live="polite">显示 ${ordered.length} 个，一共 ${ordered.length} 个</p>
       <ol class="glist" id="glist">${ordered.map((g) => platformItem(p, g))}</ol>
       <p class="empty" id="cempty" hidden>没有匹配的游戏。</p>
     </div>
