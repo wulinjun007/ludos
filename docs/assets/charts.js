@@ -36,6 +36,8 @@
       });
     }
 
+    apply();
+
     // Arriving from a mechanic page (#app-123) should open that game and scroll to it.
     const target = location.hash ? document.getElementById(location.hash.slice(1)) : null;
     if (target) {

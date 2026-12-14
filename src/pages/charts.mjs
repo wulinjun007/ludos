@@ -163,7 +163,7 @@ export function platformPage(p) {
   const body = html`
   <section class="page-head"><div class="wrap">
     <p class="eyebrow">榜单 · ${p.name}（${p.region}）</p>
-    <h1 class="display2">${p.name}榜单上的游戏，用了哪些机制</h1>
+    <h1 class="display2">${p.name}${/^[A-Za-z]/.test(p.name) ? " " : ""}榜单上的游戏，用了哪些机制</h1>
     <p class="lead">${listCounts}，合并去重后一共 ${ordered.length} 款。每一款下面列出它用到的机制，以及这个判断是怎么来的。</p>
     <p class="doc-status">${draftTag()}<span>机制匹配是按商店公开的标签和简介做的推断，没有逐款试玩确认。四种强度：「有出处」${byStrength.sourced} 条，「直接对应」${byStrength.strong} 条，「类型常见」${byStrength.mid} 条，「可能相关」${byStrength.weak} 条。</span></p>
     <dl class="chart-meta">
