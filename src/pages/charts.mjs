@@ -66,15 +66,20 @@ const body = html`
       <div><dt>畅销榜</dt><dd><a class="ext" href="https://store.steampowered.com/charts/topselling" target="_blank" rel="noopener noreferrer">Steam 畅销榜前 100</a>，按销量</dd></div>
       <div><dt>畅玩榜</dt><dd><a class="ext" href="https://store.steampowered.com/charts/mostplayed" target="_blank" rel="noopener noreferrer">Steam 畅玩榜前 100</a>，按当前在线人数</dd></div>
       <div><dt>两张榜都在</dt><dd>${both} 款</dd></div>
-      ${chartTools.length ? html`<div><dt>实用工具</dt><dd>${chartTools.map((g) => g.name).join("、")}，Steam 把它们也排进了榜</dd></div>` : ""}
+      ${chartTools.length ? html`<div class="chart-meta-wide"><dt>实用工具</dt><dd>${chartTools.map((g) => g.name).join("、")}，Steam 把它们也排进了榜</dd></div>` : ""}
     </dl>
   </div></section>
 
-  ${sectionHead("看整体", "最常见的机制", "数的是「直接对应」加「类型常见」的次数。深色是有出处或直接对应，浅色是类型常见。")}
-  <div class="wrap panel panel--pad">${legend}<p class="footnote">只看 Steam 这两张榜，不代表全部游戏；主机和手机平台不在里面。</p></div>
+  <section class="section">
+    <div class="wrap">
+      ${sectionHead("看整体", "最常见的机制", "数的是「有出处」「直接对应」加「类型常见」的次数。深色是有出处或直接对应，浅色是类型常见。")}
+      <div class="panel panel--pad">${legend}<p class="footnote">只看 Steam 这两张榜，不代表全部游戏；主机和手机平台不在里面。</p></div>
+    </div>
+  </section>
 
-  ${sectionHead("看细节", "逐款看", "点开一行，能看到每个机制的判断依据。")}
-  <div class="wrap">
+  <section class="section">
+    <div class="wrap">
+      ${sectionHead("看细节", "逐款看", "点开一行，能看到每个机制的判断依据。")}
     <div class="toolbar">
       <label class="search"><input id="cq" type="search" placeholder="搜游戏名或标签" autocomplete="off" aria-label="搜索游戏"></label>
       <label class="select-wrap"><span class="visually-hidden">按机制筛选</span><select id="cm" aria-label="按机制筛选"><option value="">全部机制</option>${counts.map((c) => html`<option value="${c.id}">${byId.get(c.id).name}（${c.total}）</option>`)}</select></label>
@@ -87,8 +92,9 @@ const body = html`
     </div>
     <p class="result-count" id="ccount" aria-live="polite"></p>
     <ol class="glist" id="glist">${ordered.map(gameItem)}</ol>
-    <p class="empty" id="cempty" hidden>没有匹配的游戏。</p>
-  </div>`;
+      <p class="empty" id="cempty" hidden>没有匹配的游戏。</p>
+    </div>
+  </section>`;
 
 export function chartsPage() {
   return page({ depth: 1, title: "榜单", description: `Steam 畅销榜和畅玩榜各前 100，共 ${ordered.length} 款游戏，每款列出它用到的机制和判断依据。`, active: "charts", body, scripts: ["charts.js"] });
