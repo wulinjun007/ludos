@@ -30,8 +30,8 @@
 
 ## 出现与演变
 
-- 2003 Diablo II Ladder 1.10（未核验）：天梯赛季重置与专属符文之语开启周期制刷宝浪潮（未核验）
-- 2013 Path of Exile（未核验）：把“13 周赛季实验场 + 择优并入主线”打磨成全球最稳健长线模式（未核验）
+- 2003 Diablo II Ladder 1.10（无法核验）：天梯赛季重置与专属符文之语开启周期制刷宝浪潮（未核验）
+- 2013 Path of Exile（已核验）：把“13 周赛季实验场 + 择优并入主线”打磨成全球最稳健长线模式（未核验）
 
 ## 会怎么坏
 
@@ -49,7 +49,7 @@
 
 ## 出处线索
 
-- GDC 2019 Chris Wilson《Designing Path of Exile to Be Played Forever》SteamDB Concurrency Graphs（未核验）
+- GDC 2019 Chris Wilson《Designing Path of Exile to Be Played Forever》SteamDB Concurrency Graphs（部分核实）
 - Rust / Escape from Tarkov Wipe Cycle Player Retention Telemetry（未核验）
 
 ## 示意代码（未经运行验证）

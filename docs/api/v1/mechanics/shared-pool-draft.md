@@ -30,8 +30,8 @@
 
 ## 出现与演变
 
-- 1993 Magic: The Gathering Booster Draft（未核验）：轮抽信息信号传递奠定共享池博弈理论（未核验）
-- 2019 Dota Auto Chess / TFT（未核验）：把有限共享牌池做成 8 人实时经济博弈大逃杀（未核验）
+- 1993 Magic: The Gathering Booster Draft（已核验）：轮抽信息信号传递奠定共享池博弈理论（未核验）
+- 2019 Dota Auto Chess / TFT（已核验）：把有限共享牌池做成 8 人实时经济博弈大逃杀（未核验）
 
 ## 会怎么坏
 

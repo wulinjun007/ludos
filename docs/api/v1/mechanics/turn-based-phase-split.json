@@ -64,7 +64,7 @@
   {
    "year": {
     "value": 1994,
-    "status": "pending"
+    "status": "confirmed"
    },
    "game": "X-COM: UFO Defense",
    "mutation": {
@@ -75,7 +75,7 @@
   {
    "year": {
     "value": 2001,
-    "status": "pending"
+    "status": "confirmed"
    },
    "game": "Final Fantasy X",
    "mutation": {
@@ -86,7 +86,7 @@
   {
    "year": {
     "value": 2018,
-    "status": "pending"
+    "status": "confirmed"
    },
    "game": "Into the Breach",
    "mutation": {

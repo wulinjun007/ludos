@@ -33,9 +33,9 @@
 
 ## 出现与演变
 
-- 2008 Dominion 领土（未核验）：Donald X. Vaccarino 发明桌游牌库构筑品类（未核验）
-- 2017 Slay the Spire 杀戮尖塔（未核验）：与肉鸽爬塔+遗物+敌方意图预告结合，引爆全球电子牌库浪潮（未核验）
-- 2024 Balatro 小丑牌（未核验）：把牌库修改和“小丑牌”的全局乘区分开，组合空间一下子变大（未核验）
+- 2008 Dominion 领土（已核验）：Donald X. Vaccarino 发明桌游牌库构筑品类（未核验）
+- 2017 Slay the Spire 杀戮尖塔（已核验）：与肉鸽爬塔+遗物+敌方意图预告结合，引爆全球电子牌库浪潮（未核验）
+- 2024 Balatro 小丑牌（已核验）：把牌库修改和“小丑牌”的全局乘区分开，组合空间一下子变大（未核验）
 
 ## 会怎么坏
 
@@ -53,7 +53,7 @@
 
 ## 出处线索
 
-- GDC 2019 Anthony Giovannetti《Slay the Spire: Metrics Driven Design and Balance》（未核验）
+- GDC 2019 Anthony Giovannetti《Slay the Spire: Metrics Driven Design and Balance》（已核验）
 - Donald X. Vaccarino《The Secret History of Dominion》Primary Essay（未核验）
 
 ## 示意代码（未经运行验证）

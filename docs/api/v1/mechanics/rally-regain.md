@@ -33,8 +33,8 @@
 
 ## 出现与演变
 
-- 1995 Vampire Hunter / Tekken Tag（未核验）：格斗游戏红血可恢复机制雏形（未核验）
-- 2015 Bloodborne（未核验）：取消盾牌 + 虚血反抢，重塑魂系进攻侵略性（未核验）
+- 1995 Vampire Hunter / Tekken Tag（已更正：1995（Vampire Hunter）、1999（Tekken Tag Tournament））：格斗游戏红血可恢复机制雏形（未核验）
+- 2015 Bloodborne（已核验）：取消盾牌 + 虚血反抢，重塑魂系进攻侵略性（未核验）
 
 ## 会怎么坏
 

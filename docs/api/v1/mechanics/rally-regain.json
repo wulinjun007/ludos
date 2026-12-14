@@ -63,7 +63,7 @@
   {
    "year": {
     "value": 1995,
-    "status": "pending"
+    "status": "corrected"
    },
    "game": "Vampire Hunter / Tekken Tag",
    "mutation": {
@@ -74,7 +74,7 @@
   {
    "year": {
     "value": 2015,
-    "status": "pending"
+    "status": "confirmed"
    },
    "game": "Bloodborne",
    "mutation": {

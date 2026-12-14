@@ -65,7 +65,7 @@
   {
    "year": {
     "value": 2016,
-    "status": "pending"
+    "status": "confirmed"
    },
    "game": "DOOM (2016)",
    "mutation": {
@@ -76,7 +76,7 @@
   {
    "year": {
     "value": 2020,
-    "status": "pending"
+    "status": "confirmed"
    },
    "game": "DOOM Eternal",
    "mutation": {
@@ -87,7 +87,7 @@
   {
    "year": {
     "value": 2020,
-    "status": "pending"
+    "status": "confirmed"
    },
    "game": "ULTRAKILL",
    "mutation": {

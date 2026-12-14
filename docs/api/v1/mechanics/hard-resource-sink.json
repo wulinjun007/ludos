@@ -63,7 +63,7 @@
   {
    "year": {
     "value": 2003,
-    "status": "pending"
+    "status": "confirmed"
    },
    "game": "EVE Online",
    "mutation": {
@@ -74,7 +74,7 @@
   {
    "year": {
     "value": 2013,
-    "status": "pending"
+    "status": "confirmed"
    },
    "game": "Path of Exile",
    "mutation": {

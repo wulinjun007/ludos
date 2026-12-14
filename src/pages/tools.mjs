@@ -2,7 +2,7 @@
 import { html, raw, jsonForScript } from "../lib/html.mjs";
 import { mechanics, layers, byId, stats, lineage, rules, uncoveredByRules } from "../lib/data.mjs";
 import { starMap, timeline } from "../lib/viz.mjs";
-import { draftTag, draftNote, sectionHead } from "../lib/ui.mjs";
+import { draftTag, draftNote, sectionHead, vtag } from "../lib/ui.mjs";
 import { page, icon } from "../lib/layout.mjs";
 import { mulberry32, runIndependent, runTwoRoll, runPrd, runSoftPity, prdConstant, summarize, hitProbability } from "../lib/models.mjs";
 
@@ -30,6 +30,8 @@ export function graphPage() {
 
 // ---------------------------------------------------------------- timeline
 export function timelinePage() {
+  const lv = stats.verification.lineage ?? {};
+  const lineageChecked = (lv.confirmed ?? 0) + (lv.corrected ?? 0);
   const decades = new Map();
   for (const e of lineage) {
     const d = Math.floor(e.year / 10) * 10;
@@ -43,14 +45,14 @@ export function timelinePage() {
   </div></section>
   <div class="wrap">
     <div class="panel">${timeline({ href: (id) => `../lexicon/${id}/` })}</div>
-    ${draftNote("年份和演变说明")}
+    <p class="notice">${draftTag()} ${lineage.length} 条年份记录里，${lineageChecked} 条已对照公开来源核验（状态见各词条）；演变说明仍是 AI 起草，没有经过评审。</p>
     <div class="decades">
       ${[...decades.entries()].sort((a, b) => a[0] - b[0]).map(([d, list]) => html`<section class="decade"><h2 class="title2">${d} 年代</h2><ul class="tl-list">${list
         .slice()
         .sort((a, b) => a.year - b.year || a.game.localeCompare(b.game))
         .map((e) => {
           const m = byId.get(e.mechanicId);
-          return html`<li class="ln-${m.layer}"><a class="tl-item" href="../lexicon/${m.id}/"><span class="yr">${e.year}</span><span class="game">${e.game}</span><span class="tl-m">${m.name}</span></a></li>`;
+          return html`<li class="ln-${m.layer}"><a class="tl-item" href="../lexicon/${m.id}/"><span class="yr">${e.year}</span><span class="game">${e.game}</span>${e.status === "confirmed" ? "" : vtag("lineage", e.mechanicId, e.idx)}<span class="tl-m">${m.name}</span></a></li>`;
         })}</ul></section>`)}
     </div>
   </div>`;

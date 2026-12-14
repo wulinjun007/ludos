@@ -67,7 +67,7 @@
   {
    "year": {
     "value": 1995,
-    "status": "pending"
+    "status": "corrected"
    },
    "game": "Warcraft II / StarCraft",
    "mutation": {
@@ -78,7 +78,7 @@
   {
    "year": {
     "value": 2009,
-    "status": "pending"
+    "status": "corrected"
    },
    "game": "League of Legends / Dota 2",
    "mutation": {

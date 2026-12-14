@@ -78,7 +78,7 @@
   {
    "year": {
     "value": 2004,
-    "status": "pending"
+    "status": "confirmed"
    },
    "game": "Monster Hunter",
    "mutation": {
@@ -89,7 +89,7 @@
   {
    "year": {
     "value": 2009,
-    "status": "pending"
+    "status": "confirmed"
    },
    "game": "Demon’s Souls",
    "mutation": {
@@ -100,7 +100,7 @@
   {
    "year": {
     "value": 2020,
-    "status": "pending"
+    "status": "confirmed"
    },
    "game": "Hades",
    "mutation": {

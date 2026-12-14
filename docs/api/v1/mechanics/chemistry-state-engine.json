@@ -62,7 +62,7 @@
   {
    "year": {
     "value": 2000,
-    "status": "pending"
+    "status": "confirmed"
    },
    "game": "Deus Ex",
    "mutation": {
@@ -73,7 +73,7 @@
   {
    "year": {
     "value": 2017,
-    "status": "pending"
+    "status": "confirmed"
    },
    "game": "The Legend of Zelda: Breath of the Wild",
    "mutation": {
@@ -84,7 +84,7 @@
   {
    "year": {
     "value": 2019,
-    "status": "pending"
+    "status": "confirmed"
    },
    "game": "Noita",
    "mutation": {
@@ -102,15 +102,15 @@
  "sources": [
   {
    "text": "GDC 2017 Fujibayashi / Takizawa / Dohta《Breaking Conventions with The Legend of Zelda: Breath of the Wild》",
-   "status": "pending",
+   "status": "confirmed",
    "correction": "",
-   "evidence": ""
+   "evidence": "https://gdcvault.com/play/1024562"
   },
   {
    "text": "GDC 2019 Petri Purho《Exploring the Tech and Design of Noita》",
-   "status": "pending",
+   "status": "confirmed",
    "correction": "",
-   "evidence": ""
+   "evidence": "https://gdcvault.com/play/1025695"
   }
  ],
  "codeStub": "const CHEMISTRY_RULES: Record<string, Record<string, string>> = {\n  FIRE:  { WOOD: 'IGNITE_UPDRAFT', OIL: 'EXPLODE_RADIUS_4', ICE: 'MELT_TO_WATER' },\n  SHOCK: { WATER: 'AOE_CONDUCT_STUN', METAL: 'ARC_CHAIN_LIGHTNING' }\n};\nexport const resolveReaction = (el: string, mat: string) => CHEMISTRY_RULES[el]?.[mat] ?? 'NONE';",

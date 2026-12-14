@@ -30,8 +30,8 @@
 
 ## 出现与演变
 
-- 2003 EVE Online（未核验）：飞船白金保险赔付机制维系全爆太空生态（未核验）
-- 2017 Escape from Tarkov（未核验）：Prapor 投保 + Gamma 安全箱 + 免费 Scav 模式构成搜打撤三层护垫（未核验）
+- 2003 EVE Online（已核验）：飞船白金保险赔付机制维系全爆太空生态（未核验）
+- 2017 Escape from Tarkov（已核验）：Prapor 投保 + Gamma 安全箱 + 免费 Scav 模式构成搜打撤三层护垫（未核验）
 
 ## 会怎么坏
 

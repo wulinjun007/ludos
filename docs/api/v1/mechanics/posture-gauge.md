@@ -33,8 +33,8 @@
 
 ## 出现与演变
 
-- 2009 Final Fantasy XIII（未核验）：Chain/Stagger 失衡槽进入主流 JRPG 体系（未核验）
-- 2019 Sekiro（未核验）：和弹反判定绑定，架势的恢复速度随血量变化（未核验）
+- 2009 Final Fantasy XIII（已核验）：Chain/Stagger 失衡槽进入主流 JRPG 体系（未核验）
+- 2019 Sekiro（已核验）：和弹反判定绑定，架势的恢复速度随血量变化（未核验）
 
 ## 会怎么坏
 

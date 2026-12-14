@@ -62,7 +62,7 @@
   {
    "year": {
     "value": 2002,
-    "status": "pending"
+    "status": "confirmed"
    },
    "game": "Warcraft III",
    "mutation": {
@@ -73,7 +73,7 @@
   {
    "year": {
     "value": 2013,
-    "status": "pending"
+    "status": "confirmed"
    },
    "game": "Dota 2",
    "mutation": {

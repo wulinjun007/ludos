@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T17:57:40.770Z",
+ "generatedAt": "2026-12-14T18:49:23.952Z",
  "mechanics": 64,
  "layers": 6,
  "lineage": 146,
@@ -8,7 +8,20 @@
  "synergyPairs": 135,
  "conflictPairs": 44,
  "parameters": 116,
- "verification": {},
+ "verification": {
+  "lineage": {
+   "total": 146,
+   "confirmed": 130,
+   "corrected": 12,
+   "partial": 3,
+   "unverifiable": 1
+  },
+  "primarySource": {
+   "total": 6,
+   "confirmed": 5,
+   "partial": 1
+  }
+ },
  "humanReviewed": 0,
  "talks": 4,
  "resources": 96

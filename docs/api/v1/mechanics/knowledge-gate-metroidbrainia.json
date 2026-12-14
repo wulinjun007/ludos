@@ -65,7 +65,7 @@
   {
    "year": {
     "value": 2016,
-    "status": "pending"
+    "status": "confirmed"
    },
    "game": "The Witness",
    "mutation": {
@@ -76,7 +76,7 @@
   {
    "year": {
     "value": 2019,
-    "status": "pending"
+    "status": "confirmed"
    },
    "game": "Outer Wilds 星际拓荒",
    "mutation": {
@@ -87,7 +87,7 @@
   {
    "year": {
     "value": 2022,
-    "status": "pending"
+    "status": "confirmed"
    },
    "game": "Tunic",
    "mutation": {

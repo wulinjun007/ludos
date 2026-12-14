@@ -63,7 +63,7 @@
   {
    "year": {
     "value": 2009,
-    "status": "pending"
+    "status": "confirmed"
    },
    "game": "Demon’s Souls",
    "mutation": {
@@ -74,7 +74,7 @@
   {
    "year": {
     "value": 2017,
-    "status": "pending"
+    "status": "confirmed"
    },
    "game": "Nioh",
    "mutation": {
@@ -85,7 +85,7 @@
   {
    "year": {
     "value": 2022,
-    "status": "pending"
+    "status": "confirmed"
    },
    "game": "Elden Ring",
    "mutation": {

@@ -65,7 +65,7 @@
   {
    "year": {
     "value": 2001,
-    "status": "pending"
+    "status": "confirmed"
    },
    "game": "Devil May Cry",
    "mutation": {
@@ -76,7 +76,7 @@
   {
    "year": {
     "value": 2020,
-    "status": "pending"
+    "status": "confirmed"
    },
    "game": "ULTRAKILL",
    "mutation": {

@@ -63,7 +63,7 @@
   {
    "year": {
     "value": 2005,
-    "status": "pending"
+    "status": "confirmed"
    },
    "game": "Resident Evil 4",
    "mutation": {
@@ -74,7 +74,7 @@
   {
    "year": {
     "value": 2008,
-    "status": "pending"
+    "status": "confirmed"
    },
    "game": "Left 4 Dead",
    "mutation": {
@@ -85,7 +85,7 @@
   {
    "year": {
     "value": 2014,
-    "status": "pending"
+    "status": "confirmed"
    },
    "game": "Alien: Isolation",
    "mutation": {

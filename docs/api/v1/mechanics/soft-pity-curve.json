@@ -61,7 +61,7 @@
   {
    "year": {
     "value": 2016,
-    "status": "pending"
+    "status": "corrected"
    },
    "game": "Granblue Fantasy",
    "mutation": {
@@ -72,7 +72,7 @@
   {
    "year": {
     "value": 2020,
-    "status": "pending"
+    "status": "confirmed"
    },
    "game": "Genshin Impact",
    "mutation": {

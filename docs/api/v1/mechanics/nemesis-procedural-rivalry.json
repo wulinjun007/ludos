@@ -50,7 +50,7 @@
   {
    "year": {
     "value": 2014,
-    "status": "pending"
+    "status": "confirmed"
    },
    "game": "Middle-earth: Shadow of Mordor",
    "mutation": {
@@ -61,7 +61,7 @@
   {
    "year": {
     "value": 2021,
-    "status": "pending"
+    "status": "corrected"
    },
    "game": "Warframe (Kuva Lich) / Watch Dogs: Legion",
    "mutation": {

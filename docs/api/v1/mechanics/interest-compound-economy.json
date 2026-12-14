@@ -64,7 +64,7 @@
   {
    "year": {
     "value": 2019,
-    "status": "pending"
+    "status": "confirmed"
    },
    "game": "Dota Auto Chess 刀塔自走棋",
    "mutation": {
@@ -75,7 +75,7 @@
   {
    "year": {
     "value": 2019,
-    "status": "pending"
+    "status": "confirmed"
    },
    "game": "Teamfight Tactics 云顶之弈",
    "mutation": {

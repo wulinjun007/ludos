@@ -91,8 +91,21 @@ function uniquePairs(field) {
 export const synergyPairs = uniquePairs("synergies");
 export const conflictPairs = uniquePairs("conflicts");
 
+/** Year to plot for a lineage row: the corrected one when verification gave a single clean year. */
+export function effectiveYear(statedYear, mechanicId, idx) {
+  const st = statusOf("lineage", mechanicId, idx);
+  const y = st.key === "corrected" ? /^\s*(\d{4})/.exec(st.correction ?? "") : null;
+  return y ? +y[1] : statedYear;
+}
+
+/** Every lineage row with its verification state attached. `year` is the year to plot. */
 export const lineage = mechanics
-  .flatMap((m) => (m.lineage ?? []).map((l, idx) => ({ ...l, mechanicId: m.id, idx })))
+  .flatMap((m) =>
+    (m.lineage ?? []).map((l, idx) => {
+      const st = statusOf("lineage", m.id, idx);
+      return { ...l, mechanicId: m.id, idx, statedYear: l.year, year: effectiveYear(l.year, m.id, idx), status: st.key, correction: st.correction };
+    })
+  )
   .sort((a, b) => a.year - b.year || a.game.localeCompare(b.game));
 
 /** Games mentioned in lineage, deduplicated by exact title. */

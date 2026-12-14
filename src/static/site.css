@@ -311,6 +311,10 @@ a.chip:hover { background: color-mix(in srgb, var(--ln-fill, var(--focus)) 28%, 
 .lineage .yr { font-family: var(--mono); font-weight: 600; color: var(--text-2); font-variant-numeric: tabular-nums; }
 .lineage .game { font-weight: 600; }
 .lineage .game .tag { margin-left: 8px; }
+.yr--off { text-decoration: line-through; color: var(--text-3); }
+.yr-fix { display: block; font-size: 13px; font-weight: 400; line-height: 1.45; color: var(--bad); margin-top: 2px; }
+.yr-fix--note { color: var(--text-2); }
+.tl-list .tag { margin-left: 8px; }
 .lineage li p { grid-column: 2; margin: 0; font-size: 15px; color: var(--text-2); line-height: 1.6; }
 .src-list { margin: 0; padding-left: 22px; }
 .src-list li { padding: 10px 0; border-bottom: 1px solid var(--hairline); font-size: 15px; line-height: 1.6; }

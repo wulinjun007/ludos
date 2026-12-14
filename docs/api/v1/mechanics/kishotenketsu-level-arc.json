@@ -49,7 +49,7 @@
   {
    "year": {
     "value": 1985,
-    "status": "pending"
+    "status": "confirmed"
    },
    "game": "Super Mario Bros. World 1-1",
    "mutation": {
@@ -60,7 +60,7 @@
   {
    "year": {
     "value": 2013,
-    "status": "pending"
+    "status": "confirmed"
    },
    "game": "Super Mario 3D World",
    "mutation": {

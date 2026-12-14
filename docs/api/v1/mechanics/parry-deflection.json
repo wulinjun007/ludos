@@ -79,7 +79,7 @@
   {
    "year": {
     "value": 1999,
-    "status": "pending"
+    "status": "confirmed"
    },
    "game": "Street Fighter III: 3rd Strike",
    "mutation": {
@@ -90,7 +90,7 @@
   {
    "year": {
     "value": 2011,
-    "status": "pending"
+    "status": "confirmed"
    },
    "game": "Dark Souls",
    "mutation": {
@@ -101,7 +101,7 @@
   {
    "year": {
     "value": 2019,
-    "status": "pending"
+    "status": "confirmed"
    },
    "game": "Sekiro: Shadows Die Twice",
    "mutation": {

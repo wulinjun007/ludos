@@ -33,9 +33,9 @@
 
 ## 出现与演变
 
-- 2000 Deus Ex（未核验）：沉浸模拟开创系统化交互多解法范式（未核验）
-- 2017 The Legend of Zelda: Breath of the Wild（未核验）：GDC 公开「化学引擎 + 物理引擎」双轨乘法设计震撼业界（未核验）
-- 2019 Noita（未核验）：把化学反应用到逐个像素的物理模拟上（未核验）
+- 2000 Deus Ex（已核验）：沉浸模拟开创系统化交互多解法范式（未核验）
+- 2017 The Legend of Zelda: Breath of the Wild（已核验）：GDC 公开「化学引擎 + 物理引擎」双轨乘法设计震撼业界（未核验）
+- 2019 Noita（已核验）：把化学反应用到逐个像素的物理模拟上（未核验）
 
 ## 会怎么坏
 
@@ -53,8 +53,8 @@
 
 ## 出处线索
 
-- GDC 2017 Fujibayashi / Takizawa / Dohta《Breaking Conventions with The Legend of Zelda: Breath of the Wild》（未核验）
-- GDC 2019 Petri Purho《Exploring the Tech and Design of Noita》（未核验）
+- GDC 2017 Fujibayashi / Takizawa / Dohta《Breaking Conventions with The Legend of Zelda: Breath of the Wild》（已核验）
+- GDC 2019 Petri Purho《Exploring the Tech and Design of Noita》（已核验）
 
 ## 示意代码（未经运行验证）
 

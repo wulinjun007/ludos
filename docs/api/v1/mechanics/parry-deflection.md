@@ -36,9 +36,9 @@
 
 ## 出现与演变
 
-- 1999 Street Fighter III: 3rd Strike（未核验）：前推零扣血 Blocking + 长顿帧，确立现代格斗弹反美学（未核验）
-- 2011 Dark Souls（未核验）：长前摇高风险换处决暴击，服务重承诺节奏（未核验）
-- 2019 Sekiro: Shadows Die Twice（未核验）：0 帧启动 + 连按衰减 + 架势条闭环，升格为核心战斗语言（未核验）
+- 1999 Street Fighter III: 3rd Strike（已核验）：前推零扣血 Blocking + 长顿帧，确立现代格斗弹反美学（未核验）
+- 2011 Dark Souls（已核验）：长前摇高风险换处决暴击，服务重承诺节奏（未核验）
+- 2019 Sekiro: Shadows Die Twice（已核验）：0 帧启动 + 连按衰减 + 架势条闭环，升格为核心战斗语言（未核验）
 
 ## 会怎么坏
 

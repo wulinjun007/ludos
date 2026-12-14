@@ -49,7 +49,7 @@
   {
    "year": {
     "value": 1993,
-    "status": "pending"
+    "status": "confirmed"
    },
    "game": "Magic: The Gathering Booster Draft",
    "mutation": {
@@ -60,7 +60,7 @@
   {
    "year": {
     "value": 2019,
-    "status": "pending"
+    "status": "confirmed"
    },
    "game": "Dota Auto Chess / TFT",
    "mutation": {

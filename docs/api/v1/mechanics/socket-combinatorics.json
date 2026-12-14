@@ -64,7 +64,7 @@
   {
    "year": {
     "value": 1997,
-    "status": "pending"
+    "status": "confirmed"
    },
    "game": "Final Fantasy VII",
    "mutation": {
@@ -75,7 +75,7 @@
   {
    "year": {
     "value": 2013,
-    "status": "pending"
+    "status": "confirmed"
    },
    "game": "Path of Exile",
    "mutation": {
@@ -86,7 +86,7 @@
   {
    "year": {
     "value": 2019,
-    "status": "pending"
+    "status": "confirmed"
    },
    "game": "Noita",
    "mutation": {
@@ -104,9 +104,9 @@
  "sources": [
   {
    "text": "GDC 2019 Chris Wilson《Designing Path of Exile to Be Played Forever》",
-   "status": "pending",
+   "status": "confirmed",
    "correction": "",
-   "evidence": ""
+   "evidence": "https://gdcvault.com/play/1025784"
   },
   {
    "text": "Noita Wand Mechanics Reverse-Engineered Cast-State Stack Documentation",

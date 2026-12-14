@@ -36,8 +36,8 @@
 
 ## 出现与演变
 
-- 1994 Donkey Kong Country（未核验）：早期主机平台利用离地宽容帧实现丝滑边沿起跳（未核验）
-- 2018 Celeste（未核验）：把 7 项隐藏的手感辅助参数写进游戏自带的说明文件里公开，后来被广泛引用（未核验）
+- 1994 Donkey Kong Country（已核验）：早期主机平台利用离地宽容帧实现丝滑边沿起跳（未核验）
+- 2018 Celeste（已核验）：把 7 项隐藏的手感辅助参数写进游戏自带的说明文件里公开，后来被广泛引用（未核验）
 
 ## 会怎么坏
 
@@ -56,7 +56,7 @@
 ## 出处线索
 
 - Maddy Thorson (Celeste) Official Twitter Thread & Source Code (Player.cs: jumpGraceTimer = 0.1f)（未核验）
-- GDC 2016 Kyle Pittman《Math for Game Programmers: Building a Better Jump》（未核验）
+- GDC 2016 Kyle Pittman《Math for Game Programmers: Building a Better Jump》（已核验）
 
 ## 示意代码（未经运行验证）
 

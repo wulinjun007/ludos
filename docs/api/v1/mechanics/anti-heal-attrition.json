@@ -62,7 +62,7 @@
   {
    "year": {
     "value": 2013,
-    "status": "pending"
+    "status": "corrected"
    },
    "game": "World of Warcraft Arena",
    "mutation": {
@@ -73,7 +73,7 @@
   {
    "year": {
     "value": 2024,
-    "status": "pending"
+    "status": "confirmed"
    },
    "game": "Overwatch 2 Season 9",
    "mutation": {

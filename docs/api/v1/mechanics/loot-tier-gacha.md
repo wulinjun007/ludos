@@ -33,8 +33,8 @@
 
 ## 出现与演变
 
-- 1996 Diablo / Diablo II（未核验）：TreasureClassEx 嵌套掉落表+彩光音效定义全球刷宝心理学（未核验）
-- 2014 Diablo III: Reaper of Souls（未核验）：Smart Loot 2.0 拯救口碑，确立现代刷宝掉率体感标准（未核验）
+- 1996 Diablo / Diablo II（已更正：1997（Diablo）、2000（Diablo II））：TreasureClassEx 嵌套掉落表+彩光音效定义全球刷宝心理学（未核验）
+- 2014 Diablo III: Reaper of Souls（已核验）：Smart Loot 2.0 拯救口碑，确立现代刷宝掉率体感标准（未核验）
 
 ## 会怎么坏
 

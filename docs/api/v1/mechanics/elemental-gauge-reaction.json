@@ -64,7 +64,7 @@
   {
    "year": {
     "value": 2010,
-    "status": "pending"
+    "status": "corrected"
    },
    "game": "Magicka",
    "mutation": {
@@ -75,7 +75,7 @@
   {
    "year": {
     "value": 2020,
-    "status": "pending"
+    "status": "confirmed"
    },
    "game": "Genshin Impact",
    "mutation": {

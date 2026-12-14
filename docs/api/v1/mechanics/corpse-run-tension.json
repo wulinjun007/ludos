@@ -52,7 +52,7 @@
   {
    "year": {
     "value": 1999,
-    "status": "pending"
+    "status": "corrected"
    },
    "game": "EverQuest / Diablo II",
    "mutation": {
@@ -63,7 +63,7 @@
   {
    "year": {
     "value": 2009,
-    "status": "pending"
+    "status": "corrected"
    },
    "game": "Demon’s Souls / Dark Souls",
    "mutation": {
@@ -74,7 +74,7 @@
   {
    "year": {
     "value": 2023,
-    "status": "pending"
+    "status": "confirmed"
    },
    "game": "Lies of P",
    "mutation": {

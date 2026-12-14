@@ -36,9 +36,9 @@
 
 ## 出现与演变
 
-- 1991 Street Fighter II（未核验）：命中停顿与取消必杀技 (Special Cancel) 奠定动作语法（未核验）
-- 2001 Devil May Cry（未核验）：把格斗取消树带入 3D 动作，演化出浮空连段与风格评分（未核验）
-- 2009 Bayonetta（未核验）：Dodge Offset 机制允许闪避不中断普攻段数（未核验）
+- 1991 Street Fighter II（已核验）：命中停顿与取消必杀技 (Special Cancel) 奠定动作语法（未核验）
+- 2001 Devil May Cry（已核验）：把格斗取消树带入 3D 动作，演化出浮空连段与风格评分（未核验）
+- 2009 Bayonetta（已核验）：Dodge Offset 机制允许闪避不中断普攻段数（未核验）
 
 ## 会怎么坏
 

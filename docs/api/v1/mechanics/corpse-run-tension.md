@@ -30,9 +30,9 @@
 
 ## 出现与演变
 
-- 1999 EverQuest / Diablo II（未核验）：早期跑尸捡装备机制雏形（未核验）
-- 2009 Demon’s Souls / Dark Souls（未核验）：细化成“只掉没花掉的货币，等级和装备保留”（未核验）
-- 2023 Lies of P（未核验）：优化掉魂落点至 Boss 门外，消除多余挫败（未核验）
+- 1999 EverQuest / Diablo II（已更正：1999（EverQuest）、2000（Diablo II））：早期跑尸捡装备机制雏形（未核验）
+- 2009 Demon’s Souls / Dark Souls（已更正：2009（Demon’s Souls）、2011（Dark Souls））：细化成“只掉没花掉的货币，等级和装备保留”（未核验）
+- 2023 Lies of P（已核验）：优化掉魂落点至 Boss 门外，消除多余挫败（未核验）
 
 ## 会怎么坏
 

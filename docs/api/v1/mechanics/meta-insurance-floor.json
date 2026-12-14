@@ -49,7 +49,7 @@
   {
    "year": {
     "value": 2003,
-    "status": "pending"
+    "status": "confirmed"
    },
    "game": "EVE Online",
    "mutation": {
@@ -60,7 +60,7 @@
   {
    "year": {
     "value": 2017,
-    "status": "pending"
+    "status": "confirmed"
    },
    "game": "Escape from Tarkov",
    "mutation": {

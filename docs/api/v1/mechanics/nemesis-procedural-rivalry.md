@@ -30,8 +30,8 @@
 
 ## 出现与演变
 
-- 2014 Middle-earth: Shadow of Mordor（未核验）：Monolith 发明复仇女神系统，震撼业界十余年（未核验）
-- 2021 Warframe (Kuva Lich) / Watch Dogs: Legion（未核验）：不同变体探索动态宿敌与角色记忆网络（未核验）
+- 2014 Middle-earth: Shadow of Mordor（已核验）：Monolith 发明复仇女神系统，震撼业界十余年（未核验）
+- 2021 Warframe (Kuva Lich) / Watch Dogs: Legion（已更正：2013（Warframe）、2020（Watch Dogs: Legion）；Kuva Lich 更新日期没有核实）：不同变体探索动态宿敌与角色记忆网络（未核验）
 
 ## 会怎么坏
 

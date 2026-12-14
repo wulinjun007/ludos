@@ -63,7 +63,7 @@
   {
    "year": {
     "value": 1999,
-    "status": "pending"
+    "status": "partial"
    },
    "game": "Counter-Strike",
    "mutation": {
@@ -74,7 +74,7 @@
   {
    "year": {
     "value": 2007,
-    "status": "pending"
+    "status": "confirmed"
    },
    "game": "Team Fortress 2",
    "mutation": {

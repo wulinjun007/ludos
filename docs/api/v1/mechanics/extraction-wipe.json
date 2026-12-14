@@ -67,7 +67,7 @@
   {
    "year": {
     "value": 2016,
-    "status": "pending"
+    "status": "confirmed"
    },
    "game": "The Division Dark Zone",
    "mutation": {
@@ -78,7 +78,7 @@
   {
    "year": {
     "value": 2017,
-    "status": "pending"
+    "status": "confirmed"
    },
    "game": "Escape from Tarkov 逃离塔科夫",
    "mutation": {
@@ -89,7 +89,7 @@
   {
    "year": {
     "value": 2023,
-    "status": "pending"
+    "status": "confirmed"
    },
    "game": "Dark and Darker / 暗区突围",
    "mutation": {

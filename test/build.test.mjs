@@ -2,7 +2,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { posix } from "node:path";
 import { buildAll } from "../src/build.mjs";
-import { mechanics } from "../src/lib/data.mjs";
+import { mechanics, verification } from "../src/lib/data.mjs";
 
 const built = buildAll();
 const pageUrls = new Set(built.pages.map((p) => p.url));
@@ -65,7 +65,14 @@ test("each mechanic page states its review status and labels unverified sources"
   for (const m of mechanics) {
     const html = built.pages.find((p) => p.url === `lexicon/${m.id}/index.html`).html;
     assert.ok(html.includes("AI 起草 · 未评审"), m.id);
-    if ((m.primarySources ?? []).length) assert.ok(html.includes("还没有核验记录的线索"), m.id);
+    // The unverified-leads block appears exactly when at least one source has no verdict yet.
+    const pendingSources = (m.primarySources ?? []).filter((_, i) => !verification.rows[`primarySource:${m.id}:${i}`]);
+    assert.equal(html.includes("还没有核验记录的线索"), pendingSources.length > 0, `${m.id}: pending-sources block iff a source has no verdict`);
+    // A corrected year is shown struck through next to its replacement, never silently replaced.
+    (m.lineage ?? []).forEach((_, i) => {
+      const v = verification.rows[`lineage:${m.id}:${i}`];
+      if (v?.verdict === "corrected") assert.ok(html.includes("yr--off") && html.includes("应为"), `${m.id}: correction visible`);
+    });
     assert.ok(html.includes("阈值") && html.includes("没有实测依据"), `${m.id}: thresholds labelled as hypotheses`);
   }
 });

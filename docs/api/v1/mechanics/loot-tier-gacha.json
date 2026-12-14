@@ -67,7 +67,7 @@
   {
    "year": {
     "value": 1996,
-    "status": "pending"
+    "status": "corrected"
    },
    "game": "Diablo / Diablo II",
    "mutation": {
@@ -78,7 +78,7 @@
   {
    "year": {
     "value": 2014,
-    "status": "pending"
+    "status": "confirmed"
    },
    "game": "Diablo III: Reaper of Souls",
    "mutation": {

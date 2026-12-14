@@ -63,7 +63,7 @@
   {
    "year": {
     "value": 2004,
-    "status": "pending"
+    "status": "confirmed"
    },
    "game": "Monster Hunter",
    "mutation": {
@@ -74,7 +74,7 @@
   {
    "year": {
     "value": 2008,
-    "status": "pending"
+    "status": "confirmed"
    },
    "game": "Dead Space",
    "mutation": {
@@ -85,7 +85,7 @@
   {
    "year": {
     "value": 2017,
-    "status": "pending"
+    "status": "confirmed"
    },
    "game": "Horizon Zero Dawn",
    "mutation": {

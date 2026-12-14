@@ -68,7 +68,7 @@
   {
    "year": {
     "value": 1991,
-    "status": "pending"
+    "status": "confirmed"
    },
    "game": "Street Fighter II",
    "mutation": {
@@ -79,7 +79,7 @@
   {
    "year": {
     "value": 1998,
-    "status": "pending"
+    "status": "confirmed"
    },
    "game": "StarCraft: Brood War",
    "mutation": {

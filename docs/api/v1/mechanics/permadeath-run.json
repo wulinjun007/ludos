@@ -52,7 +52,7 @@
   {
    "year": {
     "value": 1980,
-    "status": "pending"
+    "status": "confirmed"
    },
    "game": "Rogue",
    "mutation": {
@@ -63,7 +63,7 @@
   {
    "year": {
     "value": 2008,
-    "status": "pending"
+    "status": "confirmed"
    },
    "game": "Spelunky",
    "mutation": {

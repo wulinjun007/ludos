@@ -63,7 +63,7 @@
   {
    "year": {
     "value": 1994,
-    "status": "pending"
+    "status": "confirmed"
    },
    "game": "Super Metroid",
    "mutation": {
@@ -74,7 +74,7 @@
   {
    "year": {
     "value": 2011,
-    "status": "pending"
+    "status": "confirmed"
    },
    "game": "Dark Souls",
    "mutation": {
@@ -85,7 +85,7 @@
   {
    "year": {
     "value": 2017,
-    "status": "pending"
+    "status": "confirmed"
    },
    "game": "Hollow Knight",
    "mutation": {

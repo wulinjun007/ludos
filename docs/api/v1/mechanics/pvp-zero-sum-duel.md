@@ -33,8 +33,8 @@
 
 ## 出现与演变
 
-- 1991 Street Fighter II（未核验）：确立立回(Footsies)+投防打循环猜拳与读心(Yomi)现代竞技语法（未核验）
-- 1998 StarCraft: Brood War（未核验）：三个阵营各不相同却保持平衡，成了电竞长期平衡的一个参照（未核验）
+- 1991 Street Fighter II（已核验）：确立立回(Footsies)+投防打循环猜拳与读心(Yomi)现代竞技语法（未核验）
+- 1998 StarCraft: Brood War（已核验）：三个阵营各不相同却保持平衡，成了电竞长期平衡的一个参照（未核验）
 
 ## 会怎么坏
 

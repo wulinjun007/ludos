@@ -33,9 +33,9 @@
 
 ## 出现与演变
 
-- 1997 Final Fantasy VII（未核验）：魔晶石(Materia)连结插槽（全员化/反击/吸收）开创技能编排先河（未核验）
-- 2013 Path of Exile（未核验）：技能宝石、连携孔和天赋盘叠在一起，构筑深度很深（未核验）
-- 2019 Noita（未核验）：法杖施法栈变成真实的图灵完备法术编程语言（未核验）
+- 1997 Final Fantasy VII（已核验）：魔晶石(Materia)连结插槽（全员化/反击/吸收）开创技能编排先河（未核验）
+- 2013 Path of Exile（已核验）：技能宝石、连携孔和天赋盘叠在一起，构筑深度很深（未核验）
+- 2019 Noita（已核验）：法杖施法栈变成真实的图灵完备法术编程语言（未核验）
 
 ## 会怎么坏
 
@@ -53,7 +53,7 @@
 
 ## 出处线索
 
-- GDC 2019 Chris Wilson《Designing Path of Exile to Be Played Forever》（未核验）
+- GDC 2019 Chris Wilson《Designing Path of Exile to Be Played Forever》（已核验）
 - Noita Wand Mechanics Reverse-Engineered Cast-State Stack Documentation（未核验）
 
 ## 示意代码（未经运行验证）

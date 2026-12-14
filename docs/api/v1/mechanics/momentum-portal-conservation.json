@@ -65,7 +65,7 @@
   {
    "year": {
     "value": 1996,
-    "status": "pending"
+    "status": "confirmed"
    },
    "game": "Quake",
    "mutation": {
@@ -76,7 +76,7 @@
   {
    "year": {
     "value": 2007,
-    "status": "pending"
+    "status": "confirmed"
    },
    "game": "Portal",
    "mutation": {
@@ -87,7 +87,7 @@
   {
    "year": {
     "value": 2016,
-    "status": "pending"
+    "status": "confirmed"
    },
    "game": "Titanfall 2",
    "mutation": {

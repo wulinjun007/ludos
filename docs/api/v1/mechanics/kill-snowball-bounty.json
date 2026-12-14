@@ -48,7 +48,7 @@
   {
    "year": {
     "value": 2000,
-    "status": "pending"
+    "status": "confirmed"
    },
    "game": "Counter-Strike",
    "mutation": {
@@ -59,7 +59,7 @@
   {
    "year": {
     "value": 2009,
-    "status": "pending"
+    "status": "confirmed"
    },
    "game": "League of Legends",
    "mutation": {

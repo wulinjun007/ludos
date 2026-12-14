@@ -63,7 +63,7 @@
   {
    "year": {
     "value": 1987,
-    "status": "pending"
+    "status": "partial"
    },
    "game": "Punch-Out!!",
    "mutation": {
@@ -74,7 +74,7 @@
   {
    "year": {
     "value": 2019,
-    "status": "pending"
+    "status": "confirmed"
    },
    "game": "Sekiro",
    "mutation": {

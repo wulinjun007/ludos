@@ -33,8 +33,8 @@
 
 ## 出现与演变
 
-- 1995 Warcraft II / StarCraft（未核验）：三态迷雾+高地视野差奠定 RTS 信息博弈基石（未核验）
-- 2009 League of Legends / Dota 2（未核验）：把饰品眼/真眼/诡计之雾打造成团队信息经济学核心（未核验）
+- 1995 Warcraft II / StarCraft（已更正：1995（Warcraft II）、1998（StarCraft））：三态迷雾+高地视野差奠定 RTS 信息博弈基石（未核验）
+- 2009 League of Legends / Dota 2（已更正：2009（League of Legends）、2013（Dota 2））：把饰品眼/真眼/诡计之雾打造成团队信息经济学核心（未核验）
 
 ## 会怎么坏
 

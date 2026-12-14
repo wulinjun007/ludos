@@ -30,8 +30,8 @@
 
 ## 出现与演变
 
-- 1999 EverQuest / World of Warcraft（未核验）：仇恨列表加上团队副本，把战法牧的分工固定了下来，后来的网游大多照搬（未核验）
-- 2016 Overwatch（未核验）：把 MMO 铁三角成功移植到第一人称竞技射击（未核验）
+- 1999 EverQuest / World of Warcraft（已更正：1999（EverQuest）、2004（World of Warcraft））：仇恨列表加上团队副本，把战法牧的分工固定了下来，后来的网游大多照搬（未核验）
+- 2016 Overwatch（已核验）：把 MMO 铁三角成功移植到第一人称竞技射击（未核验）
 
 ## 会怎么坏
 

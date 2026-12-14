@@ -51,7 +51,7 @@
   {
    "year": {
     "value": 2003,
-    "status": "pending"
+    "status": "unverifiable"
    },
    "game": "Diablo II Ladder 1.10",
    "mutation": {
@@ -62,7 +62,7 @@
   {
    "year": {
     "value": 2013,
-    "status": "pending"
+    "status": "confirmed"
    },
    "game": "Path of Exile",
    "mutation": {
@@ -80,9 +80,9 @@
  "sources": [
   {
    "text": "GDC 2019 Chris Wilson《Designing Path of Exile to Be Played Forever》SteamDB Concurrency Graphs",
-   "status": "pending",
+   "status": "partial",
    "correction": "",
-   "evidence": ""
+   "evidence": "https://gdcvault.com/play/1025784"
   },
   {
    "text": "Rust / Escape from Tarkov Wipe Cycle Player Retention Telemetry",

@@ -49,7 +49,7 @@
   {
    "year": {
     "value": 2014,
-    "status": "pending"
+    "status": "confirmed"
    },
    "game": "Dota 2 (6.82 Rubberband)",
    "mutation": {
@@ -60,7 +60,7 @@
   {
    "year": {
     "value": 2018,
-    "status": "pending"
+    "status": "corrected"
    },
    "game": "League of Legends",
    "mutation": {

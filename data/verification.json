@@ -1,4 +1,1076 @@
 {
- "note": "Empty until a verification run completes. Every claim displays as 未核验.",
- "rows": {}
+  "note": "Verdicts merged from audit/verdicts.jsonl. Only claims with a row here have a status other than 未核验. Verification means: the source was opened on the public web and title/author/year matched; numbers inside citations are not verified by this.",
+  "mergedAt": "2026-12-14",
+  "counts": {
+    "confirmed": 135,
+    "partial": 4,
+    "corrected": 12,
+    "unverifiable": 1
+  },
+  "rows": {
+    "lineage:ability-gate-metroidvania:0": {
+      "verdict": "confirmed",
+      "evidence": "https://en.wikipedia.org/wiki/Super_Metroid",
+      "correction": "",
+      "note": "SNES, 1994.",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:ability-gate-metroidvania:1": {
+      "verdict": "confirmed",
+      "evidence": "https://en.wikipedia.org/wiki/Dark_Souls_(video_game)",
+      "correction": "",
+      "note": "Wikipedia lead states 2011.",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:ability-gate-metroidvania:2": {
+      "verdict": "confirmed",
+      "evidence": "https://en.wikipedia.org/wiki/Hollow_Knight",
+      "correction": "",
+      "note": "Wikipedia lead states 2017.",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:ai-director-pacing:0": {
+      "verdict": "confirmed",
+      "evidence": "https://en.wikipedia.org/wiki/Resident_Evil_4",
+      "correction": "",
+      "note": "GameCube, 2005.",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:ai-director-pacing:1": {
+      "verdict": "confirmed",
+      "evidence": "https://en.wikipedia.org/wiki/Left_4_Dead",
+      "correction": "",
+      "note": "Released November 2008.",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:ai-director-pacing:2": {
+      "verdict": "confirmed",
+      "evidence": "https://en.wikipedia.org/wiki/Alien:_Isolation",
+      "correction": "",
+      "note": "Wikipedia lead states 2014.",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:anti-heal-attrition:0": {
+      "verdict": "corrected",
+      "evidence": "https://en.wikipedia.org/wiki/World_of_Warcraft",
+      "correction": "2004（2013 年是一次平衡补丁，不是发售）",
+      "note": "魔兽世界 2004 年 11 月发售；2013 年只是“疲劳”机制的上线补丁。",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:anti-heal-attrition:1": {
+      "verdict": "confirmed",
+      "evidence": "https://en.wikipedia.org/wiki/Overwatch_(2023_video_game)",
+      "correction": "",
+      "note": "Year is the season, not the game: Season 9 began February 2024 (Overwatch 2 itself launched 2022/2023).",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:asymmetric-social-deduction:0": {
+      "verdict": "confirmed",
+      "evidence": "https://en.wikipedia.org/wiki/Mafia_(party_game)",
+      "correction": "",
+      "note": "Party game created in 1986 by Dmitry Davidoff (not a video game).",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:asymmetric-social-deduction:1": {
+      "verdict": "confirmed",
+      "evidence": "https://en.wikipedia.org/wiki/Among_Us",
+      "correction": "",
+      "note": "Mobile June 2018, Windows November 2018.",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:attrition-checkpoint:0": {
+      "verdict": "confirmed",
+      "evidence": "https://en.wikipedia.org/wiki/Dark_Souls_(video_game)",
+      "correction": "",
+      "note": "Wikipedia lead states 2011.",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:attrition-checkpoint:1": {
+      "verdict": "confirmed",
+      "evidence": "https://en.wikipedia.org/wiki/Elden_Ring",
+      "correction": "",
+      "note": "Released February 25, 2022.",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:auto-fire-movement-focus:0": {
+      "verdict": "confirmed",
+      "evidence": "https://itunes.apple.com/search?term=archero&entity=software&limit=4&country=us",
+      "correction": "",
+      "note": "Apple iTunes lookup lists Archero (Habby) with releaseDate 2019-05-13; no Wikipedia article exists.",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:auto-fire-movement-focus:1": {
+      "verdict": "partial",
+      "evidence": "https://en.wikipedia.org/wiki/Vampire_Survivors",
+      "correction": "2021 年 12 月抢先体验，2022 年正式发售",
+      "note": "口径问题：抢先体验算 2021 年，正式发售算 2022 年。",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:automation-belt-throughput:0": {
+      "verdict": "confirmed",
+      "evidence": "https://en.wikipedia.org/wiki/Factorio",
+      "correction": "",
+      "note": "Early access February 25, 2016; 1.0 on August 14, 2020.",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:automation-belt-throughput:1": {
+      "verdict": "confirmed",
+      "evidence": "https://en.wikipedia.org/wiki/Dyson_Sphere_Program",
+      "correction": "",
+      "note": "Early access January 2021 (Wikipedia still calls it upcoming).",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:bounty-shutdown-sink:0": {
+      "verdict": "confirmed",
+      "evidence": "https://store.steampowered.com/oldnews/14529",
+      "correction": "",
+      "note": "Year is the patch, not the game: Steam dates the 6.82b update Sep 28, 2014 (Dota 2 itself released 2013).",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:bounty-shutdown-sink:1": {
+      "verdict": "corrected",
+      "evidence": "https://en.wikipedia.org/wiki/League_of_Legends",
+      "correction": "2009（游戏发售年；2018 年的改动没有核实到）",
+      "note": "League of Legends 2009 年 10 月发售；标题里提到的 2018 年没有对应的发售或更新记录。",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:chemistry-state-engine:0": {
+      "verdict": "confirmed",
+      "evidence": "https://en.wikipedia.org/wiki/Deus_Ex_(video_game)",
+      "correction": "",
+      "note": "Windows, 2000.",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:chemistry-state-engine:1": {
+      "verdict": "confirmed",
+      "evidence": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_Breath_of_the_Wild",
+      "correction": "",
+      "note": "Wii U and Switch, 2017.",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:chemistry-state-engine:2": {
+      "verdict": "confirmed",
+      "evidence": "https://en.wikipedia.org/wiki/Noita_(video_game)",
+      "correction": "",
+      "note": "Early access September 24, 2019; 1.0 on October 15, 2020.",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:cognitive-rule-escalation:0": {
+      "verdict": "confirmed",
+      "evidence": "https://en.wikipedia.org/wiki/Papers,_Please",
+      "correction": "",
+      "note": "Released August 8, 2013.",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:cognitive-rule-escalation:1": {
+      "verdict": "confirmed",
+      "evidence": "https://en.wikipedia.org/wiki/Overcooked",
+      "correction": "",
+      "note": "Released August 2016.",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:combo-decay-meter:0": {
+      "verdict": "confirmed",
+      "evidence": "https://en.wikipedia.org/wiki/Devil_May_Cry_(video_game)",
+      "correction": "",
+      "note": "PlayStation 2, 2001.",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:combo-decay-meter:1": {
+      "verdict": "confirmed",
+      "evidence": "https://en.wikipedia.org/wiki/Ultrakill",
+      "correction": "",
+      "note": "Steam early access September 3, 2020; Wikipedia still lists it as upcoming.",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:commitment-animation:0": {
+      "verdict": "confirmed",
+      "evidence": "https://en.wikipedia.org/wiki/Castlevania_(1986_video_game)",
+      "correction": "",
+      "note": "Famicom Disk System September 1986 (NES 1987).",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:commitment-animation:1": {
+      "verdict": "confirmed",
+      "evidence": "https://en.wikipedia.org/wiki/Monster_Hunter_(video_game)",
+      "correction": "",
+      "note": "Japan March 2004.",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:commitment-animation:2": {
+      "verdict": "confirmed",
+      "evidence": "https://en.wikipedia.org/wiki/Dark_Souls_(video_game)",
+      "correction": "",
+      "note": "Wikipedia lead states 2011.",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:corpse-run-tension:0": {
+      "verdict": "corrected",
+      "evidence": "https://en.wikipedia.org/wiki/Diablo_II",
+      "correction": "1999（EverQuest）、2000（Diablo II）",
+      "note": "EverQuest 的年份对，Diablo II 是 2000 年 6 月发售。",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:corpse-run-tension:1": {
+      "verdict": "corrected",
+      "evidence": "https://en.wikipedia.org/wiki/Dark_Souls_(video_game)",
+      "correction": "2009（Demon’s Souls）、2011（Dark Souls）",
+      "note": "Demon’s Souls 的年份对，Dark Souls 是 2011 年发售。",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:corpse-run-tension:2": {
+      "verdict": "confirmed",
+      "evidence": "https://en.wikipedia.org/wiki/Lies_of_P",
+      "correction": "",
+      "note": "Wikipedia lead states 2023.",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:coyote-input-buffer:0": {
+      "verdict": "confirmed",
+      "evidence": "https://en.wikipedia.org/wiki/Donkey_Kong_Country",
+      "correction": "",
+      "note": "SNES, 1994.",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:coyote-input-buffer:1": {
+      "verdict": "confirmed",
+      "evidence": "https://en.wikipedia.org/wiki/Celeste_(video_game)",
+      "correction": "",
+      "note": "Wikipedia lead states 2018.",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:deckbuilding-cycle:0": {
+      "verdict": "confirmed",
+      "evidence": "https://en.wikipedia.org/wiki/Dominion_(card_game)",
+      "correction": "",
+      "note": "Board game first published 2008 by Rio Grande Games.",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:deckbuilding-cycle:1": {
+      "verdict": "confirmed",
+      "evidence": "https://en.wikipedia.org/wiki/Slay_the_Spire",
+      "correction": "",
+      "note": "Early access late 2017; full release January 2019.",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:deckbuilding-cycle:2": {
+      "verdict": "confirmed",
+      "evidence": "https://en.wikipedia.org/wiki/Balatro",
+      "correction": "",
+      "note": "Released February 20, 2024.",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:deterministic-crafting-converter:0": {
+      "verdict": "confirmed",
+      "evidence": "https://en.wikipedia.org/wiki/Monster_Hunter_(video_game)",
+      "correction": "",
+      "note": "Japan March 2004.",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:deterministic-crafting-converter:1": {
+      "verdict": "confirmed",
+      "evidence": "https://en.wikipedia.org/wiki/Hearthstone",
+      "correction": "",
+      "note": "Wikipedia lead states 2014.",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:deterministic-preview:0": {
+      "verdict": "confirmed",
+      "evidence": "https://en.wikipedia.org/wiki/Into_the_Breach",
+      "correction": "",
+      "note": "Released February 2018.",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:deterministic-preview:1": {
+      "verdict": "confirmed",
+      "evidence": "https://en.wikipedia.org/wiki/Tactical_Breach_Wizards",
+      "correction": "",
+      "note": "Released August 22, 2024.",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:durability-attrition:0": {
+      "verdict": "confirmed",
+      "evidence": "https://en.wikipedia.org/wiki/Fire_Emblem:_Shadow_Dragon_and_the_Blade_of_Light",
+      "correction": "",
+      "note": "Family Computer, 1990.",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:durability-attrition:1": {
+      "verdict": "confirmed",
+      "evidence": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_Breath_of_the_Wild",
+      "correction": "",
+      "note": "Abbreviated title; Wii U and Switch, 2017.",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:elemental-gauge-reaction:0": {
+      "verdict": "corrected",
+      "evidence": "https://en.wikipedia.org/wiki/Magicka",
+      "correction": "2011",
+      "note": "Magicka 于 2011 年 1 月在 Windows 上发售，不是 2010 年。",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:elemental-gauge-reaction:1": {
+      "verdict": "confirmed",
+      "evidence": "https://en.wikipedia.org/wiki/Genshin_Impact",
+      "correction": "",
+      "note": "Wikipedia lead states 2020.",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:elixir-positive-trade:0": {
+      "verdict": "confirmed",
+      "evidence": "https://en.wikipedia.org/wiki/Clash_Royale",
+      "correction": "",
+      "note": "Released worldwide March 2, 2016.",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:exponential-multiplier-scaling:0": {
+      "verdict": "confirmed",
+      "evidence": "https://en.wikipedia.org/wiki/Path_of_Exile",
+      "correction": "",
+      "note": "Released October 23, 2013.",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:exponential-multiplier-scaling:1": {
+      "verdict": "confirmed",
+      "evidence": "https://en.wikipedia.org/wiki/Balatro",
+      "correction": "",
+      "note": "Released February 20, 2024.",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:extraction-wipe:0": {
+      "verdict": "confirmed",
+      "evidence": "https://en.wikipedia.org/wiki/Tom_Clancy%27s_The_Division",
+      "correction": "",
+      "note": "The Division released 2016; the Dark Zone is a launch zone, not a separate title.",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:extraction-wipe:1": {
+      "verdict": "confirmed",
+      "evidence": "https://en.wikipedia.org/wiki/Escape_from_Tarkov",
+      "correction": "",
+      "note": "Closed beta July 28, 2017; version 1.0 only on November 15, 2025.",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:extraction-wipe:2": {
+      "verdict": "confirmed",
+      "evidence": "https://en.wikipedia.org/wiki/Dark_and_Darker",
+      "correction": "",
+      "note": "Dark and Darker early access August 7, 2023; Arena Breakout global July 14, 2023 (China July 2022).",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:fog-of-war-vision:0": {
+      "verdict": "corrected",
+      "evidence": "https://en.wikipedia.org/wiki/StarCraft_(video_game)",
+      "correction": "1995（Warcraft II）、1998（StarCraft）",
+      "note": "Warcraft II 的年份对，StarCraft 是 1998 年发售。",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:fog-of-war-vision:1": {
+      "verdict": "corrected",
+      "evidence": "https://en.wikipedia.org/wiki/Dota_2",
+      "correction": "2009（League of Legends）、2013（Dota 2）",
+      "note": "League of Legends 的年份对，Dota 2 是 2013 年发售。",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:free-market-auction:0": {
+      "verdict": "confirmed",
+      "evidence": "https://en.wikipedia.org/wiki/Eve_Online",
+      "correction": "",
+      "note": "Released May 2003.",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:free-market-auction:1": {
+      "verdict": "confirmed",
+      "evidence": "https://en.wikipedia.org/wiki/Diablo_III",
+      "correction": "",
+      "note": "(反面教材) is an editorial label, not part of the title; Diablo III released May 2012.",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:free-market-auction:2": {
+      "verdict": "confirmed",
+      "evidence": "https://en.wikipedia.org/wiki/Albion_Online",
+      "correction": "",
+      "note": "Released 2017.",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:hard-resource-sink:0": {
+      "verdict": "confirmed",
+      "evidence": "https://en.wikipedia.org/wiki/Eve_Online",
+      "correction": "",
+      "note": "Released May 2003.",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:hard-resource-sink:1": {
+      "verdict": "confirmed",
+      "evidence": "https://en.wikipedia.org/wiki/Path_of_Exile",
+      "correction": "",
+      "note": "Released October 23, 2013.",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:hitstop-cancel-chain:0": {
+      "verdict": "confirmed",
+      "evidence": "https://en.wikipedia.org/wiki/Street_Fighter_II",
+      "correction": "",
+      "note": "Arcade release 1991.",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:hitstop-cancel-chain:1": {
+      "verdict": "confirmed",
+      "evidence": "https://en.wikipedia.org/wiki/Devil_May_Cry_(video_game)",
+      "correction": "",
+      "note": "PlayStation 2, 2001.",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:hitstop-cancel-chain:2": {
+      "verdict": "confirmed",
+      "evidence": "https://en.wikipedia.org/wiki/Bayonetta_(video_game)",
+      "correction": "",
+      "note": "Japan October 2009; NA/EU January 2010.",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:iframes-dodge-roll:0": {
+      "verdict": "confirmed",
+      "evidence": "https://en.wikipedia.org/wiki/Monster_Hunter_(video_game)",
+      "correction": "",
+      "note": "Japan March 2004, NA September 2004.",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:iframes-dodge-roll:1": {
+      "verdict": "confirmed",
+      "evidence": "https://en.wikipedia.org/wiki/Demon%27s_Souls",
+      "correction": "",
+      "note": "Japan February 2009.",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:iframes-dodge-roll:2": {
+      "verdict": "confirmed",
+      "evidence": "https://en.wikipedia.org/wiki/Hades_(video_game)",
+      "correction": "",
+      "note": "Full release September 2020 (early access from December 2018).",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:input-rng-draw:0": {
+      "verdict": "confirmed",
+      "evidence": "https://en.wikipedia.org/wiki/FTL:_Faster_Than_Light",
+      "correction": "",
+      "note": "FTL September 2012; Spelunky remake also 2012 (original freeware Spelunky is 2008).",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:input-rng-draw:1": {
+      "verdict": "confirmed",
+      "evidence": "https://en.wikipedia.org/wiki/Slay_the_Spire",
+      "correction": "",
+      "note": "Early access late 2017; full release January 2019.",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:interest-compound-economy:0": {
+      "verdict": "confirmed",
+      "evidence": "https://en.wikipedia.org/wiki/Dota_Auto_Chess",
+      "correction": "",
+      "note": "Dota 2 mod released January 2019.",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:interest-compound-economy:1": {
+      "verdict": "confirmed",
+      "evidence": "https://en.wikipedia.org/wiki/Teamfight_Tactics",
+      "correction": "",
+      "note": "Released as a League of Legends mode June 2019.",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:kill-snowball-bounty:0": {
+      "verdict": "confirmed",
+      "evidence": "https://en.wikipedia.org/wiki/Counter-Strike_(video_game)",
+      "correction": "",
+      "note": "Retail release November 2000 (first beta June 1999).",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:kill-snowball-bounty:1": {
+      "verdict": "confirmed",
+      "evidence": "https://en.wikipedia.org/wiki/League_of_Legends",
+      "correction": "",
+      "note": "Released October 2009.",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:kishotenketsu-level-arc:0": {
+      "verdict": "confirmed",
+      "evidence": "https://en.wikipedia.org/wiki/Super_Mario_Bros.",
+      "correction": "",
+      "note": "World 1-1 is a level, not a game; Super Mario Bros. released 1985.",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:kishotenketsu-level-arc:1": {
+      "verdict": "confirmed",
+      "evidence": "https://en.wikipedia.org/wiki/Super_Mario_3D_World",
+      "correction": "",
+      "note": "Wii U, 2013.",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:knowledge-gate-metroidbrainia:0": {
+      "verdict": "confirmed",
+      "evidence": "https://en.wikipedia.org/wiki/The_Witness_(2016_video_game)",
+      "correction": "",
+      "note": "Wikipedia lead states 2016.",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:knowledge-gate-metroidbrainia:1": {
+      "verdict": "confirmed",
+      "evidence": "https://en.wikipedia.org/wiki/Outer_Wilds",
+      "correction": "",
+      "note": "Wikipedia lead states 2019.",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:knowledge-gate-metroidbrainia:2": {
+      "verdict": "confirmed",
+      "evidence": "https://en.wikipedia.org/wiki/Tunic_(video_game)",
+      "correction": "",
+      "note": "Wikipedia lead states 2022.",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:loot-tier-gacha:0": {
+      "verdict": "corrected",
+      "evidence": "https://en.wikipedia.org/wiki/Diablo_(video_game)",
+      "correction": "1997（Diablo）、2000（Diablo II）",
+      "note": "维基百科写的是 Diablo 1997 年 1 月、Diablo II 2000 年 6 月，两个都不是 1996 年。",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:loot-tier-gacha:1": {
+      "verdict": "confirmed",
+      "evidence": "https://en.wikipedia.org/wiki/Diablo_III:_Reaper_of_Souls",
+      "correction": "",
+      "note": "Expansion pack released March 25, 2014.",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:meta-insurance-floor:0": {
+      "verdict": "confirmed",
+      "evidence": "https://en.wikipedia.org/wiki/Eve_Online",
+      "correction": "",
+      "note": "Released May 2003.",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:meta-insurance-floor:1": {
+      "verdict": "confirmed",
+      "evidence": "https://en.wikipedia.org/wiki/Escape_from_Tarkov",
+      "correction": "",
+      "note": "Closed beta July 28, 2017.",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:meta-progression-unlock:0": {
+      "verdict": "confirmed",
+      "evidence": "https://en.wikipedia.org/wiki/Rogue_Legacy",
+      "correction": "",
+      "note": "Wikipedia lead states 2013.",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:meta-progression-unlock:1": {
+      "verdict": "confirmed",
+      "evidence": "https://en.wikipedia.org/wiki/Hades_(video_game)",
+      "correction": "",
+      "note": "Full release September 2020.",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:momentum-portal-conservation:0": {
+      "verdict": "confirmed",
+      "evidence": "https://en.wikipedia.org/wiki/Quake_(video_game)",
+      "correction": "",
+      "note": "MS-DOS, 1996.",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:momentum-portal-conservation:1": {
+      "verdict": "confirmed",
+      "evidence": "https://en.wikipedia.org/wiki/Portal_(video_game)",
+      "correction": "",
+      "note": "The Orange Box, 2007.",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:momentum-portal-conservation:2": {
+      "verdict": "confirmed",
+      "evidence": "https://en.wikipedia.org/wiki/Titanfall_2",
+      "correction": "",
+      "note": "Released October 28, 2016.",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:nemesis-procedural-rivalry:0": {
+      "verdict": "confirmed",
+      "evidence": "https://en.wikipedia.org/wiki/Middle-earth:_Shadow_of_Mordor",
+      "correction": "",
+      "note": "Wikipedia lead states 2014.",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:nemesis-procedural-rivalry:1": {
+      "verdict": "corrected",
+      "evidence": "https://en.wikipedia.org/wiki/Watch_Dogs:_Legion",
+      "correction": "2013（Warframe）、2020（Watch Dogs: Legion）；Kuva Lich 更新日期没有核实",
+      "note": "两个游戏都不是 2021 年发售；Kuva Lich 的更新日期没有查到。",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:objective-zone-control:0": {
+      "verdict": "partial",
+      "evidence": "https://en.wikipedia.org/wiki/Counter-Strike_(video_game)",
+      "correction": "1999 年 6 月首个公开测试版，2000 年 11 月零售版",
+      "note": "口径问题：作为模组的公开测试是 1999 年，零售版是 2000 年。",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:objective-zone-control:1": {
+      "verdict": "confirmed",
+      "evidence": "https://en.wikipedia.org/wiki/Team_Fortress_2",
+      "correction": "",
+      "note": "Released October 2007.",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:output-rng-crit:0": {
+      "verdict": "confirmed",
+      "evidence": "https://en.wikipedia.org/wiki/Dungeons_%26_Dragons",
+      "correction": "",
+      "note": "Tabletop RPG first published 1974.",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:output-rng-crit:1": {
+      "verdict": "confirmed",
+      "evidence": "https://en.wikipedia.org/wiki/Fire_Emblem:_The_Binding_Blade",
+      "correction": "",
+      "note": "Game Boy Advance, 2002.",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:oxygen-depth-tether:0": {
+      "verdict": "confirmed",
+      "evidence": "https://en.wikipedia.org/wiki/Subnautica",
+      "correction": "",
+      "note": "1.0 release January 2018 (early access from 2014).",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:oxygen-depth-tether:1": {
+      "verdict": "confirmed",
+      "evidence": "https://en.wikipedia.org/wiki/Dave_the_Diver",
+      "correction": "",
+      "note": "Full release June 2023 (early access from October 2022).",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:parry-deflection:0": {
+      "verdict": "confirmed",
+      "evidence": "https://en.wikipedia.org/wiki/Street_Fighter_III:_3rd_Strike",
+      "correction": "",
+      "note": "Arcade release 1999 (Wikipedia lead); console ports came later.",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:parry-deflection:1": {
+      "verdict": "confirmed",
+      "evidence": "https://en.wikipedia.org/wiki/Dark_Souls_(video_game)",
+      "correction": "",
+      "note": "Wikipedia lead states 2011.",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:parry-deflection:2": {
+      "verdict": "confirmed",
+      "evidence": "https://en.wikipedia.org/wiki/Sekiro:_Shadows_Die_Twice",
+      "correction": "",
+      "note": "Released March 2019.",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:part-break-stagger:0": {
+      "verdict": "confirmed",
+      "evidence": "https://en.wikipedia.org/wiki/Monster_Hunter_(video_game)",
+      "correction": "",
+      "note": "Japan March 2004.",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:part-break-stagger:1": {
+      "verdict": "confirmed",
+      "evidence": "https://en.wikipedia.org/wiki/Dead_Space_(2008_video_game)",
+      "correction": "",
+      "note": "Wikipedia lead states 2008.",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:part-break-stagger:2": {
+      "verdict": "confirmed",
+      "evidence": "https://en.wikipedia.org/wiki/Horizon_Zero_Dawn",
+      "correction": "",
+      "note": "Wikipedia lead states 2017.",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:passive-regen:0": {
+      "verdict": "confirmed",
+      "evidence": "https://en.wikipedia.org/wiki/Halo:_Combat_Evolved",
+      "correction": "",
+      "note": "Xbox, November 15, 2001.",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:passive-regen:1": {
+      "verdict": "confirmed",
+      "evidence": "https://en.wikipedia.org/wiki/Call_of_Duty_2",
+      "correction": "",
+      "note": "Released October/November 2005.",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:permadeath-run:0": {
+      "verdict": "confirmed",
+      "evidence": "https://en.wikipedia.org/wiki/Rogue_(video_game)",
+      "correction": "",
+      "note": "Developed around 1980.",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:permadeath-run:1": {
+      "verdict": "confirmed",
+      "evidence": "https://en.wikipedia.org/wiki/Spelunky",
+      "correction": "",
+      "note": "Original freeware release 2008 (remake 2012).",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:posture-gauge:0": {
+      "verdict": "confirmed",
+      "evidence": "https://en.wikipedia.org/wiki/Final_Fantasy_XIII",
+      "correction": "",
+      "note": "Japan December 2009 (international March 2010).",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:posture-gauge:1": {
+      "verdict": "confirmed",
+      "evidence": "https://en.wikipedia.org/wiki/Sekiro:_Shadows_Die_Twice",
+      "correction": "",
+      "note": "Released March 2019.",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:pseudo-random-prd:0": {
+      "verdict": "confirmed",
+      "evidence": "https://en.wikipedia.org/wiki/Warcraft_III:_Reign_of_Chaos",
+      "correction": "",
+      "note": "Released July 2002.",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:pseudo-random-prd:1": {
+      "verdict": "confirmed",
+      "evidence": "https://en.wikipedia.org/wiki/Dota_2",
+      "correction": "",
+      "note": "Wikipedia lead states 2013.",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:push-forward-sustain:0": {
+      "verdict": "confirmed",
+      "evidence": "https://en.wikipedia.org/wiki/Doom_(2016_video_game)",
+      "correction": "",
+      "note": "Released May 2016.",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:push-forward-sustain:1": {
+      "verdict": "confirmed",
+      "evidence": "https://en.wikipedia.org/wiki/Doom_Eternal",
+      "correction": "",
+      "note": "Wikipedia lead states 2020.",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:push-forward-sustain:2": {
+      "verdict": "confirmed",
+      "evidence": "https://en.wikipedia.org/wiki/Ultrakill",
+      "correction": "",
+      "note": "Steam early access September 3, 2020.",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:pvp-zero-sum-duel:0": {
+      "verdict": "confirmed",
+      "evidence": "https://en.wikipedia.org/wiki/Street_Fighter_II",
+      "correction": "",
+      "note": "Arcade release 1991.",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:pvp-zero-sum-duel:1": {
+      "verdict": "confirmed",
+      "evidence": "https://en.wikipedia.org/wiki/StarCraft:_Brood_War",
+      "correction": "",
+      "note": "Expansion pack released December 1998.",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:rally-regain:0": {
+      "verdict": "corrected",
+      "evidence": "https://en.wikipedia.org/wiki/Tekken_Tag_Tournament",
+      "correction": "1995（Vampire Hunter）、1999（Tekken Tag Tournament）",
+      "note": "Vampire Hunter 是 1995 年的游戏，Tekken Tag Tournament 是 1999 年的街机游戏，与原写的年份对不上。",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:rally-regain:1": {
+      "verdict": "confirmed",
+      "evidence": "https://en.wikipedia.org/wiki/Bloodborne",
+      "correction": "",
+      "note": "Wikipedia lead states 2015.",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:role-trinity-synergy:0": {
+      "verdict": "corrected",
+      "evidence": "https://en.wikipedia.org/wiki/World_of_Warcraft",
+      "correction": "1999（EverQuest）、2004（World of Warcraft）",
+      "note": "EverQuest 的年份对，魔兽世界是 2004 年 11 月发售。",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:role-trinity-synergy:1": {
+      "verdict": "confirmed",
+      "evidence": "https://en.wikipedia.org/wiki/Overwatch_(2016_video_game)",
+      "correction": "",
+      "note": "Released May 24, 2016.",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:rubber-banding-comeback:0": {
+      "verdict": "confirmed",
+      "evidence": "https://en.wikipedia.org/wiki/Super_Mario_Kart",
+      "correction": "",
+      "note": "SNES, 1992.",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:rubber-banding-comeback:1": {
+      "verdict": "confirmed",
+      "evidence": "https://en.wikipedia.org/wiki/Teamfight_Tactics",
+      "correction": "",
+      "note": "Released June 2019.",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:rule-as-object-logic:0": {
+      "verdict": "confirmed",
+      "evidence": "https://en.wikipedia.org/wiki/Baba_Is_You",
+      "correction": "",
+      "note": "Released March 13, 2019 (2017 Nordic Game Jam prototype).",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:rule-as-object-logic:1": {
+      "verdict": "confirmed",
+      "evidence": "https://en.wikipedia.org/wiki/Patrick%27s_Parabox",
+      "correction": "",
+      "note": "Released March 29, 2022.",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:sandbox-emergent-affordance:0": {
+      "verdict": "confirmed",
+      "evidence": "https://en.wikipedia.org/wiki/Minecraft",
+      "correction": "",
+      "note": "Public alpha May 17, 2009; full release November 18, 2011.",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:sandbox-emergent-affordance:1": {
+      "verdict": "confirmed",
+      "evidence": "https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_Tears_of_the_Kingdom",
+      "correction": "",
+      "note": "Switch, 2023.",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:seasonal-ladder-reset:0": {
+      "verdict": "unverifiable",
+      "evidence": "",
+      "correction": "",
+      "note": "没找到对应条目",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:seasonal-ladder-reset:1": {
+      "verdict": "confirmed",
+      "evidence": "https://en.wikipedia.org/wiki/Path_of_Exile",
+      "correction": "",
+      "note": "Released October 23, 2013.",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:shared-pool-draft:0": {
+      "verdict": "confirmed",
+      "evidence": "https://en.wikipedia.org/wiki/Magic:_The_Gathering",
+      "correction": "",
+      "note": "Magic released 1993; Booster Draft is a play format, not a game title.",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:shared-pool-draft:1": {
+      "verdict": "confirmed",
+      "evidence": "https://en.wikipedia.org/wiki/Teamfight_Tactics",
+      "correction": "",
+      "note": "Both released 2019 (Dota Auto Chess January, TFT June).",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:shrinking-zone:0": {
+      "verdict": "confirmed",
+      "evidence": "https://en.wikipedia.org/wiki/PUBG:_Battlegrounds",
+      "correction": "",
+      "note": "Wikipedia lead states 2017.",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:shrinking-zone:1": {
+      "verdict": "confirmed",
+      "evidence": "https://en.wikipedia.org/wiki/Apex_Legends",
+      "correction": "",
+      "note": "Released February 2019.",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:socket-combinatorics:0": {
+      "verdict": "confirmed",
+      "evidence": "https://en.wikipedia.org/wiki/Final_Fantasy_VII",
+      "correction": "",
+      "note": "PlayStation, 1997.",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:socket-combinatorics:1": {
+      "verdict": "confirmed",
+      "evidence": "https://en.wikipedia.org/wiki/Path_of_Exile",
+      "correction": "",
+      "note": "Released October 23, 2013.",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:socket-combinatorics:2": {
+      "verdict": "confirmed",
+      "evidence": "https://en.wikipedia.org/wiki/Noita_(video_game)",
+      "correction": "",
+      "note": "Early access September 24, 2019; 1.0 on October 15, 2020.",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:soft-pity-curve:0": {
+      "verdict": "corrected",
+      "evidence": "https://en.wikipedia.org/wiki/Granblue_Fantasy",
+      "correction": "2014",
+      "note": "Granblue Fantasy 2014 年 3 月在日本上线，不是 2016 年。",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:soft-pity-curve:1": {
+      "verdict": "confirmed",
+      "evidence": "https://en.wikipedia.org/wiki/Genshin_Impact",
+      "correction": "",
+      "note": "Wikipedia lead states 2020.",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:stamina-commitment:0": {
+      "verdict": "confirmed",
+      "evidence": "https://en.wikipedia.org/wiki/Demon%27s_Souls",
+      "correction": "",
+      "note": "Japan February 2009.",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:stamina-commitment:1": {
+      "verdict": "confirmed",
+      "evidence": "https://en.wikipedia.org/wiki/Nioh",
+      "correction": "",
+      "note": "Wikipedia lead states 2017.",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:stamina-commitment:2": {
+      "verdict": "confirmed",
+      "evidence": "https://en.wikipedia.org/wiki/Elden_Ring",
+      "correction": "",
+      "note": "Released February 25, 2022.",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:stress-affliction-spiral:0": {
+      "verdict": "confirmed",
+      "evidence": "https://en.wikipedia.org/wiki/Eternal_Darkness",
+      "correction": "",
+      "note": "GameCube, 2002.",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:stress-affliction-spiral:1": {
+      "verdict": "confirmed",
+      "evidence": "https://en.wikipedia.org/wiki/Darkest_Dungeon",
+      "correction": "",
+      "note": "Full release January 2016.",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:tactical-time-dilation:0": {
+      "verdict": "confirmed",
+      "evidence": "https://en.wikipedia.org/wiki/Max_Payne_(video_game)",
+      "correction": "",
+      "note": "Windows, July 2001.",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:tactical-time-dilation:1": {
+      "verdict": "confirmed",
+      "evidence": "https://en.wikipedia.org/wiki/Transistor_(video_game)",
+      "correction": "",
+      "note": "Released May 2014.",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:tactical-time-dilation:2": {
+      "verdict": "confirmed",
+      "evidence": "https://en.wikipedia.org/wiki/Final_Fantasy_VII_Remake",
+      "correction": "",
+      "note": "Wikipedia lead states 2020.",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:telegraphed-windup:0": {
+      "verdict": "partial",
+      "evidence": "https://en.wikipedia.org/wiki/Punch-Out!!_(1987_video_game)",
+      "correction": "红白机版 1987 年；街机版 1984 年",
+      "note": "口径问题：红白机版是 1987 年，街机原版是 1984 年。",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:telegraphed-windup:1": {
+      "verdict": "confirmed",
+      "evidence": "https://en.wikipedia.org/wiki/Sekiro:_Shadows_Die_Twice",
+      "correction": "",
+      "note": "Released March 2019.",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:turn-based-phase-split:0": {
+      "verdict": "confirmed",
+      "evidence": "https://en.wikipedia.org/wiki/UFO:_Enemy_Unknown",
+      "correction": "",
+      "note": "Wikipedia lead states 1994.",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:turn-based-phase-split:1": {
+      "verdict": "confirmed",
+      "evidence": "https://en.wikipedia.org/wiki/Final_Fantasy_X",
+      "correction": "",
+      "note": "Wikipedia lead states 2001.",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:turn-based-phase-split:2": {
+      "verdict": "confirmed",
+      "evidence": "https://en.wikipedia.org/wiki/Into_the_Breach",
+      "correction": "",
+      "note": "Released February 2018.",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:visible-enemy-intent:0": {
+      "verdict": "confirmed",
+      "evidence": "https://en.wikipedia.org/wiki/Slay_the_Spire",
+      "correction": "",
+      "note": "Early access late 2017; full release January 2019.",
+      "checkedAt": "2026-12-14"
+    },
+    "lineage:visible-enemy-intent:1": {
+      "verdict": "confirmed",
+      "evidence": "https://en.wikipedia.org/wiki/Into_the_Breach",
+      "correction": "",
+      "note": "Released February 2018.",
+      "checkedAt": "2026-12-14"
+    },
+    "primarySource:chemistry-state-engine:0": {
+      "verdict": "confirmed",
+      "evidence": "https://gdcvault.com/play/1024562",
+      "correction": "",
+      "note": "GDC Vault lists 'Change and Constant: Breaking Conventions with The Legend of Zelda: Breath of the Wild', Dohta/Fujibayashi/Takizawa, GDC 2017 (citation drops the first half of the title).",
+      "checkedAt": "2026-12-14"
+    },
+    "primarySource:chemistry-state-engine:1": {
+      "verdict": "confirmed",
+      "evidence": "https://gdcvault.com/play/1025695",
+      "correction": "",
+      "note": "GDC Vault lists 'Exploring the Tech and Design of Noita', Petri Purho (Nolla Games), GDC 2019.",
+      "checkedAt": "2026-12-14"
+    },
+    "primarySource:coyote-input-buffer:1": {
+      "verdict": "confirmed",
+      "evidence": "https://www.youtube.com/watch?v=hG9SzQxaCm8",
+      "correction": "",
+      "note": "GDC channel upload (Dec 2016) titled 'Math for Game Programmers: Building a Better Jump'; description names Kyle Pittman and the 2016 GDC talk.",
+      "checkedAt": "2026-12-14"
+    },
+    "primarySource:deckbuilding-cycle:0": {
+      "verdict": "confirmed",
+      "evidence": "https://gdcvault.com/play/1025731",
+      "correction": "",
+      "note": "GDC Vault lists 'Slay the Spire: Metrics Driven Design and Balance', Anthony Giovannetti (Mega Crit), GDC 2019.",
+      "checkedAt": "2026-12-14"
+    },
+    "primarySource:seasonal-ladder-reset:0": {
+      "verdict": "partial",
+      "evidence": "https://gdcvault.com/play/1025784",
+      "correction": "",
+      "note": "Talk confirmed (Chris Wilson, GDC 2019), but its claimed use of SteamDB concurrency graphs was not verified.",
+      "checkedAt": "2026-12-14"
+    },
+    "primarySource:socket-combinatorics:0": {
+      "verdict": "confirmed",
+      "evidence": "https://gdcvault.com/play/1025784",
+      "correction": "",
+      "note": "GDC Vault lists 'Designing Path of Exile to Be Played Forever', Chris Wilson (Grinding Gear Games), GDC 2019.",
+      "checkedAt": "2026-12-14"
+    }
+  }
 }

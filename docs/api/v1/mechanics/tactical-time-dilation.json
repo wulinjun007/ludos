@@ -63,7 +63,7 @@
   {
    "year": {
     "value": 2001,
-    "status": "pending"
+    "status": "confirmed"
    },
    "game": "Max Payne",
    "mutation": {
@@ -74,7 +74,7 @@
   {
    "year": {
     "value": 2014,
-    "status": "pending"
+    "status": "confirmed"
    },
    "game": "Transistor",
    "mutation": {
@@ -85,7 +85,7 @@
   {
    "year": {
     "value": 2020,
-    "status": "pending"
+    "status": "confirmed"
    },
    "game": "Final Fantasy VII Remake",
    "mutation": {

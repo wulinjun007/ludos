@@ -211,7 +211,11 @@ export function mechanicPage(m) {
 
       <section id="lineage" class="doc-sec">
         <h2 class="title1">出现与演变</h2>
-        <ol class="lineage">${(m.lineage ?? []).map((l, i) => html`<li><span class="yr">${l.year}</span><span class="game">${l.game}</span>${vtag("lineage", m.id, i)}<p>${l.mutation}${html` ${vtag("lineageMutation", m.id, i)}`}</p></li>`)}</ol>
+        <ol class="lineage">${(m.lineage ?? []).map((l, i) => {
+          const ys = statusOf("lineage", m.id, i);
+          const off = ys.key === "corrected" || ys.key === "wrong";
+          return html`<li><span class="yr${off ? " yr--off" : ""}">${l.year}</span><span class="game">${l.game}${ys.correction ? html`<span class="yr-fix${off ? "" : " yr-fix--note"}">${off ? "应为 " : ""}${ys.correction}</span>` : ""}</span>${vtag("lineage", m.id, i)}<p>${l.mutation}${html` ${vtag("lineageMutation", m.id, i)}`}</p></li>`;
+        })}</ol>
       </section>
 
       <section id="failure" class="doc-sec">

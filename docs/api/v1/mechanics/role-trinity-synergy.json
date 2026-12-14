@@ -52,7 +52,7 @@
   {
    "year": {
     "value": 1999,
-    "status": "pending"
+    "status": "corrected"
    },
    "game": "EverQuest / World of Warcraft",
    "mutation": {
@@ -63,7 +63,7 @@
   {
    "year": {
     "value": 2016,
-    "status": "pending"
+    "status": "confirmed"
    },
    "game": "Overwatch",
    "mutation": {

@@ -76,7 +76,7 @@
   {
    "year": {
     "value": 1994,
-    "status": "pending"
+    "status": "confirmed"
    },
    "game": "Donkey Kong Country",
    "mutation": {
@@ -87,7 +87,7 @@
   {
    "year": {
     "value": 2018,
-    "status": "pending"
+    "status": "confirmed"
    },
    "game": "Celeste",
    "mutation": {
@@ -111,9 +111,9 @@
   },
   {
    "text": "GDC 2016 Kyle Pittman《Math for Game Programmers: Building a Better Jump》",
-   "status": "pending",
+   "status": "confirmed",
    "correction": "",
-   "evidence": ""
+   "evidence": "https://www.youtube.com/watch?v=hG9SzQxaCm8"
   }
  ],
  "codeStub": "// Celeste-inspired Jump Grace + Input Buffer\nif (onGround) coyoteTimer = 0.10; else coyoteTimer -= dt;\nif (jumpPressed) bufferTimer = 0.10; else bufferTimer -= dt;\nif (coyoteTimer > 0 && bufferTimer > 0) { executeJump(); coyoteTimer = 0; bufferTimer = 0; }",
